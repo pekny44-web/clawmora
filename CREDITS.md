@@ -10,6 +10,7 @@ project. The material below keeps its own licence.
 | 100STYLE motion capture (Mason, Starke, Komura, 2022) | mocap/100style/ | free to use; the authors ask for credit in creative work (ianxmason.github.io/100style) |
 | Universal Animation Library clips (Quaternius) | mocap/ual/ | CC0 |
 | Narration voice: Kokoro-82M (hexgrad) via kokoro-onnx | tester/episodes/tom-ella/voice.wav | Apache 2.0 model weights |
+| Demo video music: "Gentle documentary bed" (OpenFilm library, music/gentle-documentary-bed-f9987b) | demo video only, not in the repo | CC0-1.0 |
 
 Not included: the Adobe Mixamo clips the engine can also read (`mixamo:` prefix). Their terms allow sharing the raw
 files inside a project team only, so they are not in this repository or its history.

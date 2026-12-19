@@ -10,7 +10,7 @@ W, H, FPS = 1920, 1080, 30
 BG = (0.07, 0.08, 0.11); FG = (0.88, 0.90, 0.93); DIM = (0.55, 0.58, 0.64)
 GREEN = (0.45, 0.82, 0.52); RED = (0.93, 0.36, 0.33); BLUE = (0.48, 0.74, 1.0); AMBER = (1.0, 0.76, 0.35)
 MONO, SANS = "DejaVu Sans Mono", "DejaVu Sans"
-REPO = "/home/claude/clawmora"
+REPO = "/home/claude/lukynmora"
 
 
 def enc(out, n_frames, draw, audio=None):
@@ -47,7 +47,9 @@ def chrome(c, label, sub=None):
     for k, col in enumerate([(0.93, 0.36, 0.33), (1.0, 0.76, 0.35), (0.45, 0.82, 0.52)]):
         c.set_source_rgb(*col); c.arc(46 + k * 34, 43, 10, 0, 2 * math.pi); c.fill()
     text(c, label, 170, 55, 30, FG, SANS, True)
-    if sub: text(c, sub, W - 40 - len(sub) * 13.2, 55, 22, DIM)
+    if sub:
+        c.select_font_face(SANS, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_NORMAL); c.set_font_size(22)
+        text(c, sub, W - 60 - c.text_extents(sub)[4], 55, 22, DIM)
 
 
 def ease(x): x = max(0.0, min(1.0, x)); return x * x * (3 - 2 * x)
@@ -71,14 +73,21 @@ def terminal(out, label, sub, blocks, secs, caption=None, size=26):
         for (lt, ln) in lines: ev.append((t + lt * k, "out", ln, 0));
         t += min(span, 1.2) + 0.7
     n = int(max(secs, t + 1.5) * FPS); lh = size * 1.45; top = 150; maxl = int((H - top - (110 if caption else 50)) / lh)
+    s0, c0 = surface(); c0.select_font_face(MONO); c0.set_font_size(size); cw = c0.text_extents("M" * 50)[4] / 50
+    maxc = int((W - 2 * 60) / cw)  # characters that fit between 60 px margins
+    def wrap(txt):
+        if len(txt) <= maxc: return [txt]
+        out_, rest = [txt[:maxc]], txt[maxc:]
+        while rest: out_.append("    " + rest[:maxc - 4]); rest = rest[maxc - 4:]
+        return out_
     def draw(i):
         s, c = surface(); now = i / FPS; chrome(c, label, sub); rows = []
         for (et, kind, txt, dt) in ev:
             if now < et: break
-            if kind == "cmd": rows.append((txt[:max(2, int(len(txt) * min(1, (now - et) / max(dt, .01))))], BLUE))
-            else: rows.append((txt, colour_of(txt)))
+            if kind == "cmd": rows += [(w_, BLUE) for w_ in wrap(txt[:max(2, int(len(txt) * min(1, (now - et) / max(dt, .01))))])]
+            else: rows += [(w_, colour_of(txt)) for w_ in wrap(txt)]
         rows = rows[-maxl:]
-        for j, (txt, col) in enumerate(rows): text(c, txt[:118], 60, top + j * lh, size, col, MONO)
+        for j, (txt, col) in enumerate(rows): text(c, txt, 60, top + j * lh, size, col, MONO)
         if caption:
             c.set_source_rgb(0.12, 0.13, 0.17); c.rectangle(0, H - 92, W, 92); c.fill(); text(c, caption, 60, H - 36, 28, FG)
         return to_bgr(s)
@@ -161,8 +170,8 @@ if __name__ == "__main__":
         sl = [l for l in open(REPO + "/tester/episodes/tom-ella/shotlist.md").read().splitlines() if l.startswith(("| 14 |", "| 15 |", "| 16 |"))]
         lg = open(REPO + "/tester/episodes/tom-ella/AGENT-LOG.md").read().splitlines()
         cause = [l for l in lg if l.startswith("3. Rows 25 and 27")][:1]
-        blocks = [{"show": "grep -E '^\\| 1[456] \\|' tester/episodes/tom-ella/shotlist.md | cut -c1-110", "lines": [[0.2 * k, l[:110]] for k, l in enumerate(sl)]},
-                  {"show": "grep -A0 'Rows 25 and 27' tester/episodes/tom-ella/AGENT-LOG.md | fold -w 108", "lines": [[0.15 * k, cause[0][j:j + 108]] for k, j in enumerate(range(0, min(len(cause[0]), 108 * 4), 108))]}]
+        blocks = [{"show": "grep -E '^\\| 1[456] \\|' tester/episodes/tom-ella/shotlist.md | cut -c1-220", "lines": [[0.2 * k, l[:220]] for k, l in enumerate(sl)]},
+                  {"show": "grep 'Rows 25 and 27' tester/episodes/tom-ella/AGENT-LOG.md", "lines": [[0.2, cause[0][:400] + " ..."]]}]
         terminal(out, "The agent's rows and its own log", "shotlist.md, AGENT-LOG.md", blocks, 12.0, size=24,
                  caption="It writes the rows, renders stills, finds the cause in the engine and logs every fix.")
     elif sc == "checks":
