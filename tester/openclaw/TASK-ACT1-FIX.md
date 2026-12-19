@@ -1,6 +1,6 @@
 # Fix round for the OpenClaw director agent: Tom & Ella, act 1 (rows 1-6, sentences 0-11)
 
-Your repo copy is /sandbox/reachmora; cd there in every exec call. The previous run wrote rows 1-6 in
+Your repo copy is /sandbox/clawmora; cd there in every exec call. The previous run wrote rows 1-6 in
 tester/episodes/tom-ella/shotlist.md and stopped before its final check and report. You may write ONLY
 tester/episodes/tom-ella/shotlist.md and tester/episodes/tom-ella/AGENT-LOG.md. Do not edit the engine or any other file.
 

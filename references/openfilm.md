@@ -1,6 +1,6 @@
-# OpenFilm x ReachMora (16 Dec 2026, trial; his option 2 "frame(t) live", his "Vše" 13:37)
+# OpenFilm x Clawmora (16 Dec 2026, trial; his option 2 "frame(t) live", his "Vše" 13:37)
 
-Split (his decision): ReachMora keeps the picture, scene text (ontext), gates and report; OpenFilm (github.com/openfilm/openfilm, MIT, `npx -y openfilm@latest`, tried 0.5.7) cuts, mixes, captions and exports.
+Split (his decision): Clawmora keeps the picture, scene text (ontext), gates and report; OpenFilm (github.com/openfilm/openfilm, MIT, `npx -y openfilm@latest`, tried 0.5.7) cuts, mixes, captions and exports.
 
 ## Run (cloud sandbox)
 1. Browser: its download host is blocked; use the installed one: `mkdir -p ~/pwb && ln -sfn /opt/pw-browsers/chromium_headless_shell-1243 ~/pwb/chromium_headless_shell-1248`, then `PLAYWRIGHT_BROWSERS_PATH=~/pwb` before every `npx -y openfilm@latest` command. Version mismatch: a newer OpenFilm may break it.
@@ -37,14 +37,14 @@ Split (his decision): ReachMora keeps the picture, scene text (ontext), gates an
 - Not checked: a whole 8.5-min film (Muse's 8 GB run needs `RM_OFCACHE` + gc, above); the real sound library (~/mt-lib) through this path.
 
 ## What else OpenFilm gives ComradeYou (17 Dec 2026, read in `openfilm skill openfilm/film openfilm/media`, 0.5.7)
-- Overlay pages: any web page with `window.film.frame(t)`, sized (`width`/`height`) and placed by the clip's style, on a track above the ReachMora rows. Tested: a growing bar chart over a paper card and the next scene (examples/openfilm-overlay/). This covers two engine gaps from STAV-ENGINE "Není": a mini map in a corner (tested: a ReachMora map shot of another project, served on its own port, cropped round the pin) and a time pill (tested). Templates and clip lines: examples/openfilm-overlay/.
+- Overlay pages: any web page with `window.film.frame(t)`, sized (`width`/`height`) and placed by the clip's style, on a track above the Clawmora rows. Tested: a growing bar chart over a paper card and the next scene (examples/openfilm-overlay/). This covers two engine gaps from STAV-ENGINE "Není": a mini map in a corner (tested: a Clawmora map shot of another project, served on its own port, cropped round the pin) and a time pill (tested). Templates and clip lines: examples/openfilm-overlay/.
 - Transitions: CSS animation per clip (`translate`, `scale`, `rotate`, `--clip-length`), a cross dissolve as two linked parts (`data-link`), fades per clip (`overrides` `fade`). Studio can resize or remove them later.
 - Sound: per-clip `volume`, volume over time (ducking) in `overrides`, fades; `film look --loudness=-14 --apply` sets the volumes. The engine mix already lands in range, so this is only for sounds added in OpenFilm.
 - Library (CC0, free): ~5,400 sound effects (`media get sfx-search`), music (`media get music-search`), 1,587 stickers incl. moving arrows, marks and badges (`media get sticker`). In this cloud the library host openfilm.dev is blocked (proxy 403), so searches come back empty; on Muse's PC it should work (not checked). Every sound that goes in gets a credits.md line.
 - Captions: a .vtt beside a sound becomes a caption track in Studio; we keep `scripts/srt_youtube.py` for the upload.
 - Canvas (storyboard board) and Studio need a computer; he has only a phone, so they are for Muse.
 - Timelines: other cuts side by side (a teaser); 9:16 exists but there are no Shorts (his word 9 Dec).
-- Not in OpenFilm: maps, focus pull with blur. Maps stay in ReachMora (references/maps.md).
+- Not in OpenFilm: maps, focus pull with blur. Maps stay in Clawmora (references/maps.md).
 
 ## Why bridge renders never resume, and the plan he chose (17 Dec 2026, 20:31)
 - Checked in OpenFilm 0.5.7 here: render chunks are reused only when the film made no external request (`plugins/film/lib/render.mjs` line 871, `canReuse: () => !site.usedExternal() && !pageColorFailed`; `render-resume.mjs` `chunkStore`, lines 272 and 285). Bridge pages fetch every frame from `127.0.0.1:<port>`, another origin, so OpenFilm drops the chunks by design and a crash or restart loses the whole render (seen here 17 Dec: whole tempelhof78 crashed at 309.7 s of 495.4 s, out of memory, cache 12K).

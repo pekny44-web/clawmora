@@ -1,4 +1,4 @@
-# ComradeYou A: the picture (ReachMora)
+# ComradeYou A: the picture (Clawmora)
 v1, 17 Dec 2026. Replaces INSTRUKCE "Visual system", POSTUP windows 4–9 and cy-direct.
 Tags: (F#) VYZKUM finding · (kept) v27 rule kept after a fault seen on real frames · (safety) · (tool) engine limit, STAV-ENGINE · (taste) the owner's choice · (craft) untested.
 Syntax: references/OVLADANI.md. Movement: cy-grammar. Words, sound rules, OpenFilm: B-KANAL.md.

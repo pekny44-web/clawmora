@@ -8,7 +8,7 @@ tags: openclawchallenge, ai, animation, security
 
 ## What it does
 
-I make narrated 2D animated videos with my own engine, ReachMora. The slowest step is the shot table: one row per
+I make narrated 2D animated videos with my own engine, Clawmora. The slowest step is the shot table: one row per
 sentence (or 2-3 sentences that are one action), with the set, framing, what changes on the cue word, the act, scale,
 props, on-screen text and sound. A finished table is what the engine builds the film from, and checks refuse a bad one.
 My last episode's table took countless correction rounds.
@@ -103,7 +103,7 @@ Repository: REPO_URL (branch `tester/tom-ella`).
 4. Check: `python3 -m engine lint-shots tester/episodes/tom-ella` and `build` on a copy.
 
 Disclosures:
-- Pre-existing work: the ReachMora 2D engine and its check tools, the episode script, the picture notes, the voice
+- Pre-existing work: the Clawmora 2D engine and its check tools, the episode script, the picture notes, the voice
   (Kokoro, an open-source TTS), and the standard table I wrote for an earlier episode. New for this entry (16-23 Dec):
   the OpenClaw workflow, task files, OpenShell policy and setup script, the 50-row table written by the agent, and 6
   engine additions made from the agent's LACK list.

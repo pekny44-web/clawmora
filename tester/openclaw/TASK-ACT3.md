@@ -1,6 +1,6 @@
 # Task for the OpenClaw director agent: Tom & Ella, act 3 (sentences 24-41)
 
-Your repo copy is /sandbox/reachmora; cd there in every exec call. You may write ONLY
+Your repo copy is /sandbox/clawmora; cd there in every exec call. You may write ONLY
 tester/episodes/tom-ella/shotlist.md (append rows after row 13; do not change rows 1-13, the header or Places) and
 tester/episodes/tom-ella/AGENT-LOG.md (append a section "## Act 3"). Do not edit the engine or any other file.
 If the engine cannot do something, write a LACK line (what, which file) instead of a workaround.

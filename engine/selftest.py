@@ -252,7 +252,7 @@ def make_project(P, only=None):
     if any(n_.startswith("depth_") for n_, _h, _s in sc): _street_plate(P)
     for name, hold, sp in sc: shots.append(dict(sp, kind=sp.get("kind", "wide"), hold=hold, name=name, whip=False, trans=None))
     for s in shots: s.pop("trans")
-    story = {"title": "ReachMora selftest", "look": "period", "cast": CAST, "shots": shots, "steps": None}
+    story = {"title": "Clawmora selftest", "look": "period", "cast": CAST, "shots": shots, "steps": None}
     json.dump(story, open(os.path.join(P, "story.json"), "w"), indent=1)
     open(os.path.join(P, "script.txt"), "w").write("Test.\n")
     json.dump({"sentences": [{"i": 0, "text": "Test.", "start": .1, "end": .4, "words": [{"w": "Test.", "n": "test", "t": .1}]}],
@@ -597,7 +597,7 @@ class _Report:
 
     def write(self, final=False):
         el = time.monotonic() - self.t0; bad = sum(self.fails(s) for s in self.scenes)
-        L = [f"ReachMora selftest  started {self.started}  elapsed {el:.0f}s  args {self.args}"]
+        L = [f"Clawmora selftest  started {self.started}  elapsed {el:.0f}s  args {self.args}"]
         if self.killed: L.append(f"KILLED by {self.killed} during scene '{self.running}' after {el:.0f}s - scenes below are the ones that finished")
         elif self.running: L.append(f"RUNNING scene '{self.running}' ...")
         L.append("")

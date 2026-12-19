@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# One-time setup for the ReachMora 2D long-form engine (Linux/macOS sandbox or local machine).
+# One-time setup for the Clawmora 2D long-form engine (Linux/macOS sandbox or local machine).
 # Installs Python packages and the offline speech model used to time the picture to the voiceover.
 set -e
 PY=${PYTHON:-python3}

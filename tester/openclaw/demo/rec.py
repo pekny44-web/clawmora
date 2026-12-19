@@ -4,7 +4,7 @@ out, cmds = sys.argv[1], json.load(open(sys.argv[2]))
 env = dict(os.environ, PATH="/opt/node24/whl/nodejs_wheel/bin:/opt/openclaw/node_modules/.bin:/opt/oshell/usr/bin:" + os.environ["PATH"], NO_COLOR="1")
 rec = []
 for c in cmds:
-    t0 = time.time(); p = subprocess.Popen(c["run"], shell=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, env=env, cwd=c.get("cwd", "/root/.openclaw/workspace/reachmora"))
+    t0 = time.time(); p = subprocess.Popen(c["run"], shell=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, env=env, cwd=c.get("cwd", "/root/.openclaw/workspace/clawmora"))
     lines = []
     for ln in p.stdout:
         ln = ln.rstrip("\n")

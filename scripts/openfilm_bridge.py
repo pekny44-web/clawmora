@@ -1,6 +1,6 @@
-"""OpenFilm x ReachMora bridge (16 Dec 2026, his "Vše" 13:37; trial on tempelhof78 rows 82-91, references/openfilm.md).
+"""OpenFilm x Clawmora bridge (16 Dec 2026, his "Vše" 13:37; trial on tempelhof78 rows 82-91, references/openfilm.md).
 
-OpenFilm cuts, mixes and exports; every picture comes from the ReachMora engine: a shot page's frame(t) fetches a JPEG of
+OpenFilm cuts, mixes and exports; every picture comes from the Clawmora engine: a shot page's frame(t) fetches a JPEG of
 that shot at t from this server. One server process per CPU core (the engine is single-threaded); a page picks its port
 by the frame number, so `film render --workers N` keeps N servers busy.
 
@@ -67,7 +67,7 @@ def serve(P, port):
     print("ready", port, flush=True); HTTPServer(("127.0.0.1", port), H).serve_forever()
 
 
-RM_JS = """// written by scripts/openfilm_bridge.py: each frame comes from the ReachMora engine (one server per port)
+RM_JS = """// written by scripts/openfilm_bridge.py: each frame comes from the Clawmora engine (one server per port)
 const PORTS = %s;
 export function shotPage(shot, duration) {
   const ctx = document.getElementById("c").getContext("2d");
@@ -85,7 +85,7 @@ export function shotPage(shot, duration) {
 PAGE = """<!doctype html>
 <html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head>
 <body><canvas id="c" width="1920" height="1080"></canvas>
-<script type="module">import { shotPage } from "./rm.js"; shotPage(%d, %s); // ReachMora row %d</script></body></html>
+<script type="module">import { shotPage } from "./rm.js"; shotPage(%d, %s); // Clawmora row %d</script></body></html>
 """
 
 

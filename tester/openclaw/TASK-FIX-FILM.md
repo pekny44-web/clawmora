@@ -1,6 +1,6 @@
 # Fix round for the OpenClaw director agent: Tom & Ella, whole film (50 rows)
 
-Your repo copy is /sandbox/reachmora; cd there in every exec call. You may write ONLY
+Your repo copy is /sandbox/clawmora; cd there in every exec call. You may write ONLY
 tester/episodes/tom-ella/shotlist.md (only the rows listed below) and tester/episodes/tom-ella/AGENT-LOG.md
 (append "## Fix round, whole film"). Do not edit the engine or any other file. If the engine cannot do something,
 write a LACK line (what, which file) instead of a workaround.

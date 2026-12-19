@@ -1,5 +1,5 @@
 import os
-"""ReachMora 2D long-form kit: helpers, lighting, grade, puppet characters.
+"""Clawmora 2D long-form kit: helpers, lighting, grade, puppet characters.
 Flat cel-shaded round-head puppets with one uniform ink line, navy night lighting,
 bloom, vignette. Everything is drawn with skia-python."""
 import math, os, random, weakref

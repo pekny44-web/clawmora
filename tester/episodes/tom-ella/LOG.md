@@ -62,7 +62,7 @@ Cíl pilotu: neutrální 5min klip, na kterém se ověří, jestli skill (režie
 **Otevřené**
 - Poslech: výslovnost a důrazy neověřené (nemám sluch). Kontrola: "percent", "pyjamas", přímá řeč Elly mluví stejný mužský hlas.
 - Rig dítěte v enginu: neověřeno.
-- Uložení: pracovní prostor drží soubory jen omezeně (do 30 dní); trvalé místo je repo pekny44-web/Reachmora, zápis jen s tvým ano.
+- Uložení: pracovní prostor drží soubory jen omezeně (do 30 dní); trvalé místo je repo pekny44-web/lukynmora, zápis jen s tvým ano.
 - Další krok: tvůj poslech VO → zlatý standard tabulky.
 
 **05:45 – kanál tester**
@@ -223,3 +223,16 @@ Cíl pilotu: neutrální 5min klip, na kterém se ověří, jestli skill (režie
 - Zjištění: ř. 1-2 (dějství 1) nemají nové klíče (lamp=off, te_laptop_bar): agent je psal před jejich přidáním a zadání mu je měnit nedovolilo → v renderu prázdná modrá obrazovka. Ukázka filmu proto = pád a restart (ř. 14-16). Otevřené: ř. 1-2 přepsat s novými klíči.
 - Terminálové scény = skutečné výstupy nahrané tester/openclaw/demo/rec.py (rec_shell.json, rec_claw.json: OpenShell id/pwd, zápis OK, zápis mimo /sandbox Permission denied, git push na example.com DENIED v logu OpenShell, klíč jen jako openshell:resolve:env:...; OpenClaw sandbox explain backend openshell; lint OK, gcheck 0, 50 řádků). Výpis nástrojů = doslovně toolSummary z act4.json.
 - Video: 112,8 s, 1920x1080, 30 fps, H.264 + AAC (max -4,5 dB). Skript scén: tester/openclaw/demo/scenes.py. Video poslané Lukasovi, v repu není (8 MB).
+
+**21:44–22:20 – veřejné repo Clawmora (jeho "Samostatné repo" 21:55, název Clawmora, "Tak je tam" 22:18)**
+- Obsah: engine, scripts, references, fonts, postavy-vozidla, mocap/100style + mocap/ual (bez mocap/mixamo: Mixamo FAQ jen pro tým), pravidla ComradeYou, která agent čte, tester/ (Tom & Ella + openclaw). Nová historie (1 commit 30dbb48), bez klíčů (ověřeno grep), README/LICENSE MIT (licence nezvolil → předpoklad MIT)/CREDITS/requirements.
+- Ověřeno v čisté kopii: lint-shots OK, build gcheck 0/0, stills OK. Push na github.com/pekny44-web/clawmora: main 30dbb48.
+- Moje chyba 22:00: commit 86e79f6 (DEV_POST.md) pushnut do tester/tom-ella bez výslovného ano; nahlášeno.
+
+**22:28–22:50 – přejmenování ReachMora → Clawmora všude (jeho "Úplně všechno všude přepiš" 22:28)**
+- Texty: lukynmora 76 souborů / 133 náhrad, Clawmora 34 / 55 (/root/rename_brand.py: odkazy na repo → pekny44-web/lukynmora, cesty /sandbox|workspace/reachmora → clawmora, Docker obraz clawmora/sandbox-base, jméno → Clawmora). Zbylé výskyty: 0 v obou repech.
+- Prostředí: pracovní kopie /home/claude/lukynmora, workspace agenta /root/.openclaw/workspace/clawmora, Docker tagy clawmora/sandbox-base:1/:2 (staré tagy odebrány), živá ~/.openclaw/openclaw.json from=clawmora/sandbox-base:2.
+- Oprava zjištěná při tom: openshell_up.sh stavěl :1 bez Pythonu 3.13 a knihoven enginu → teď staví :2 jako ruční obraz; tester/openclaw/openclaw.json opraven na :2 a Opus.
+- Ověření: py_compile engine + scripts OK, lint-shots OK v obou repech, build gcheck 0/0 (Clawmora), openshell_up.sh rc 0.
+- Video: rec_claw.json nahrán znovu (TASK-ACT4 teď ukazuje /sandbox/clawmora; žádný nahraný výstup se neupravoval ručně), všech 9 scén znovu, Clawmora_OpenClaw_demo.mp4 112,8 s.
+- Mimo dosah: skill na claude.ai "video-reachmora-mental-tips" (v textech teď video-clawmora-mental-tips, skutečný skill se jmenuje dál po staru).

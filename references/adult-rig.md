@@ -395,7 +395,7 @@ V enginu:
 - Grade `festive` (grade_sections) for holiday episodes; `SFX_TRIM` puts crowd laughs and distant applause under the voice.
 
 ## v8 (1. 12. 2026): baked zip
-- v8 = v7 + reachmora-full-engine.patch + reachmora-etapa0.patch (selftest, jumps, ENGINE_HASH) + short-9x16-engine.patch
+- v8 = v7 + clawmora-full-engine.patch + clawmora-etapa0.patch (selftest, jumps, ENGINE_HASH) + short-9x16-engine.patch
   (`--res 2160` 4K source for 9:16 Shorts, `HANDHELD2` = knit scarf in both hands, `elbow_world_front`).
 - `OW, OH`: 720 / 1440 / 2160 / 1080 (`--res`).
 - Audio: `loudness` limits 4x oversampled (true peak) at -1.9 dBFS; `mux` measures the encoded file and re-limits only the audio

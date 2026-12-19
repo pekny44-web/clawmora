@@ -41,14 +41,16 @@ if ! openshell status 2>/dev/null | grep -q Connected; then
 fi
 
 # 4. Local Ubuntu 24.04 base image (same release as the workspace; replaces nvcr.io/nvidia/base/ubuntu:24.04)
-if ! docker image inspect reachmora/sandbox-base:1 >/dev/null 2>&1; then
+if ! docker image inspect clawmora/sandbox-base:2 >/dev/null 2>&1; then
   mkdir -p "$BASE"; cp "$HERE/sandbox-base.Dockerfile" "$BASE/Dockerfile"
-  (cd / && tar --exclude='usr/lib/node_modules' --exclude='usr/lib/jvm' -cf "$BASE/rootfs.tar" usr/bin usr/sbin usr/lib usr/lib64 etc bin lib lib64 sbin 2>/dev/null || true)
-  docker build --network none -t reachmora/sandbox-base:1 "$BASE"
+  # system paths + the workspace's Python 3.13 with the engine's packages (skia, numpy, cv2, soundfile) + fonts
+  (cd / && tar --exclude='usr/lib/node_modules' --exclude='usr/lib/jvm' -cf "$BASE/rootfs.tar" usr/bin usr/sbin usr/lib usr/lib64 etc bin lib lib64 sbin \
+     usr/local/bin/python3.13 usr/local/bin/python3 usr/local/lib/python3.13 usr/share/fonts usr/share/fontconfig $(cd / && ls -d usr/local/lib/libpython* 2>/dev/null) 2>/dev/null || true)
+  docker build --network none -t clawmora/sandbox-base:2 "$BASE"
 fi
 
 # 5. Sandbox with the policy
-openshell sandbox get "$NAME" >/dev/null 2>&1 || openshell sandbox create --name "$NAME" --from reachmora/sandbox-base:1 \
+openshell sandbox get "$NAME" >/dev/null 2>&1 || openshell sandbox create --name "$NAME" --from clawmora/sandbox-base:2 \
   --policy "$HERE/policy.yaml" --no-tty --no-auto-providers --detach
 # 6. Anthropic provider (key never enters the sandbox: the workload sees a placeholder, the supervisor injects it for api.anthropic.com only)
 openshell provider profile import -f "$HERE/anthropic-profile.yaml" --global >/dev/null 2>&1 || true

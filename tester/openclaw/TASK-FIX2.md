@@ -1,6 +1,6 @@
 # Fix round 2 for the OpenClaw director agent: Tom & Ella, rows 9, 11, 18, 40, 47
 
-Your repo copy is /sandbox/reachmora; cd there in every exec call. You may write ONLY
+Your repo copy is /sandbox/clawmora; cd there in every exec call. You may write ONLY
 tester/episodes/tom-ella/shotlist.md (only the rows listed below) and tester/episodes/tom-ella/AGENT-LOG.md
 (append "## Fix round 2"), and contact sheets copied to tester/openclaw/agent_sheets/ (so your image tool can see them). Do not edit the engine or any other file. If the engine cannot do something,
 write a LACK line (what, which file) instead of a workaround.

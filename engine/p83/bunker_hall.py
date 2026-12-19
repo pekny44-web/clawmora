@@ -43,7 +43,7 @@ def set_bunker_hall(c,o):
         for i in range(24,0,-1): E(x,y,r*i/24,r*i/24,col,0,a/19)
     def bg(col):R(-900,0,3720,1090,col,0)
     def chair(x,f=1050,col='#503932'):
-        if not o.get('chairs', 0): return  # ReachMora 18 Dec: the engine draws chairs for sitters (profile); chairs=1 = Astra's chairs
+        if not o.get('chairs', 0): return  # Clawmora 18 Dec: the engine draws chairs for sitters (profile); chairs=1 = Astra's chairs
         for j in [-67,49]:R(x+j,f-335,18,335,'#382e2a')
         R(x-80,f-348,160,169,col,5,15)
         R(x-66,f-332,132,137,None,3,12)
@@ -118,7 +118,7 @@ def set_bunker_hall(c,o):
             L([(256+r*math.cos(t),202+r*math.sin(t)) for r in [38,46]],ink,3)
         L([(260,174),(256,202),(297,202)],ink,5)
         R(758,96,404,148,ink,4,8)
-        pan=alarm and (o.get('panel',1) not in (0,'0',0.0) or os.environ.get('RM_PANEL_OLD')=='1')  # ReachMora 18 Dec: panel=0 = siren on, СТАРТ still dark (Astra's note: dark until row 3)
+        pan=alarm and (o.get('panel',1) not in (0,'0',0.0) or os.environ.get('RM_PANEL_OLD')=='1')  # Clawmora 18 Dec: panel=0 = siren on, СТАРТ still dark (Astra's note: dark until row 3)
         R(768,106,384,128,'#df2119' if pan else '#411e22',0)
         if pan:T(960,204,'СТАРТ',94,'#fff6dd')
         R(1673,111,78,54,red if alarm else '#61292a',4,17)

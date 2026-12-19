@@ -32,4 +32,4 @@ Zdroje: https://dev.to/challenges/openclaw-2026-12-16 a https://dev.to/page/open
 - 3 vítězové tracků: 1 000 USD v kreditech Requesty, DEV++, odznak; Best Overall +2 000 USD Requesty.
 
 ## Rozpor k vyřešení (Lukas)
-- Chat 19. 12. 09:28: "skill do soutěže = vyplnění tabulky záběrů". Musin příspěvek (19. 12.) = ReachMora render guard. Jeden příspěvek na účastníka: buď jedno, nebo obojí jako jeden workflow.
+- Chat 19. 12. 09:28: "skill do soutěže = vyplnění tabulky záběrů". Musin příspěvek (19. 12.) = Clawmora render guard. Jeden příspěvek na účastníka: buď jedno, nebo obojí jako jeden workflow.

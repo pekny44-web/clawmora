@@ -1,4 +1,4 @@
-"""ReachMora 2D long-form engine CLI.  python3 -m engine <command> <project_dir> [options]
+"""Clawmora 2D long-form engine CLI.  python3 -m engine <command> <project_dir> [options]
 
   sentences <P> [--minutes M]   number the sentences of P/script.txt (use these indices in story.json)
   join      <P> a.mp3 b.mp3 ..  join voiceover parts into P/voice.wav (0.45 s pauses)

@@ -80,7 +80,7 @@ The full agent run (Linux, Docker, Node 24, an Anthropic API key):
    (sha256-checked), starts the gateway, builds the local Ubuntu 24.04 base image and creates a sandbox with the policy.
 2. Install OpenClaw 2026.12.16 and the `@openclaw/openshell-sandbox` plugin, use `tester/openclaw/openclaw.json` as
    `~/.openclaw/openclaw.json`, copy `policy.yaml` to `~/.openclaw/policy.yaml`, then `openclaw gateway run`.
-3. Copy this repository into the agent workspace (`~/.openclaw/workspace/reachmora`) and run an act:
+3. Copy this repository into the agent workspace (`~/.openclaw/workspace/clawmora`) and run an act:
    `openclaw agent --agent main --model anthropic/claude-opus-5-5 --message-file tester/openclaw/TASK-ACT1.md`.
 
 ## Repository layout

@@ -1,6 +1,6 @@
 # Task for the OpenClaw director agent: Tom & Ella, act 1 (sentences 0-11)
 
-You are the shot-table director for a short animated film rendered by the ReachMora engine.
+You are the shot-table director for a short animated film rendered by the Clawmora engine.
 Your working copy of the repo is the current directory. You may write ONLY these two files:
 - tester/episodes/tom-ella/shotlist.md (append the table and rows; keep the header and Places as they are)
 - tester/episodes/tom-ella/AGENT-LOG.md (your decisions and checks, newest last)

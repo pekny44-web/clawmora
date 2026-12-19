@@ -1,9 +1,9 @@
-SERPUKHOV-15 | 26 September 1983 | ReachMora handoff
+SERPUKHOV-15 | 26 September 1983 | Clawmora handoff
 Six standalone files. Import set_NAME(c, o) from NAME.py, draw_look(c, o)
 from looks.py. No shared module or asset paths. Requires skia-python and
 a Cyrillic-capable system font (tested with DejaVu Sans / Sans Mono).
 No people, audio or motion. No existing engine sets imported or traced.
-Python 3.12 / skia-python 144.1 CPU previews. No ReachMora integration run.
+Python 3.12 / skia-python 144.1 CPU previews. No Clawmora integration run.
 The brief supplies the factual boundary. No new historical verification.
 All design details, positions, proportions, light cues, objects and colours
 beyond the facts below are illustrative estimates, including dated props.

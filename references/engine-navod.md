@@ -1,4 +1,4 @@
-# ReachMora engine map
+# Clawmora engine map
 
 > 11 Dec 2026 (W7.1, Fable D2): cut to the engine map. The old generic manual (stages 4.0-4.7, hard rules, style bible) contradicted comradeyou/INSTRUKCE.md (camera, chapter cards) and is in git history (4b0a18f). Commands: references/OVLADANI.md. ComradeYou process: comradeyou/B-KANAL.md (picture: A-OBRAZ.md).
 
@@ -14,4 +14,4 @@
 - **Performance rule:** CPU skia is very slow at full-frame gradients, blend modes, colour filters, blur filters and rotated image draws (hundreds of ms per frame). Anything static goes into the per-shot caches built in `Shot.prepare()` (background, light map, glow map). Full-frame effects run in numpy (`finish`, `multiply_into`, `add_into`, `hblur` in `kit.py`). Per-frame drawing should be vector shapes and axis-aligned image blits only. Frame buffers are premultiplied native-format numpy arrays (`np_surface`); other formats trigger a slow conversion.
 
 ---
-*ReachMora 2D Long-Form. Made by ReachMora. Third-party credits: `CREDITS.md`.*
+*Clawmora 2D Long-Form. Made by Clawmora. Third-party credits: `CREDITS.md`.*

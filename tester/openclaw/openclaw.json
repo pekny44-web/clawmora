@@ -2,7 +2,7 @@
   "agents": {
     "defaults": {
       "model": {
-        "primary": "anthropic/claude-haiku-5-5"
+        "primary": "anthropic/claude-opus-5-5"
       },
       "sandbox": {
         "mode": "all",
@@ -37,7 +37,7 @@
         "enabled": true,
         "config": {
           "command": "/opt/oshell/usr/bin/openshell",
-          "from": "reachmora/sandbox-base:1",
+          "from": "clawmora/sandbox-base:2",
           "mode": "mirror",
           "policy": "/root/.openclaw/policy.yaml",
           "autoProviders": false,

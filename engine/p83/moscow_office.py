@@ -42,7 +42,7 @@ def set_moscow_office(c,o):
         for i in range(24,0,-1): E(x,y,r*i/24,r*i/24,col,0,a/19)
     def bg(col):R(-900,0,3720,1090,col,0)
     def chair(x,f=1050,col='#503932'):
-        if not o.get('chairs', 0): return  # ReachMora 18 Dec: the engine draws chairs for sitters (profile); chairs=1 = Astra's chairs
+        if not o.get('chairs', 0): return  # Clawmora 18 Dec: the engine draws chairs for sitters (profile); chairs=1 = Astra's chairs
         for j in [-67,49]:R(x+j,f-335,18,335,'#382e2a')
         R(x-80,f-348,160,169,col,5,15)
         R(x-66,f-332,132,137,None,3,12)
