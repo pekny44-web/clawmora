@@ -42,7 +42,7 @@ the agent used them in the next act without being told where they were beyond th
 
 ## Demo
 
-{% embed VIDEO_URL %}
+{% embed https://youtu.be/gR14PJRhwmo %}
 
 The terminal scenes are real output, recorded by a script that ran each command and stored every line with its time
 (`tester/openclaw/demo/rec_*.json`), then drawn into the video.
