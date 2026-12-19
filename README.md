@@ -4,7 +4,7 @@
 with every tool call sandboxed by NVIDIA OpenShell.**
 
 Entry for the [OpenClaw Challenge: Round 2](https://dev.to/challenges/openclaw-2026-12-16) (Workshop Wonders,
-North Pole Security). Demo video: https://youtu.be/gR14PJRhwmo · Post: DEV_POST_URL
+North Pole Security). Demo video: https://youtu.be/gR14PJRhwmo · Post: https://dev.to/lukas_hudek/an-openclaw-director-agent-that-turns-a-narrated-script-into-a-checked-50-shot-table-sandboxed-by-28mb
 
 ![All 50 shots of the pilot film, built from the agent's table](tester/openclaw/evidence/2026-12-19_full_film_sheet_2.jpg)
 
