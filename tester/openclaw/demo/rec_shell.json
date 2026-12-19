@@ -1,0 +1,147 @@
+[
+ {
+  "show": "openshell sandbox list",
+  "rc": 0,
+  "lines": [
+   [
+    0.04,
+    "NAME                 CREATED              PHASE"
+   ],
+   [
+    0.04,
+    "rg                   2026-12-19 08:59:12  Error"
+   ],
+   [
+    0.04,
+    "rgai                 2026-12-19 09:31:24  Ready"
+   ],
+   [
+    0.04,
+    "oc-4x169p3edrceswfj  2026-12-19 10:33:39  Ready"
+   ],
+   [
+    0.04,
+    "oc-5djzd3ld90b1cvl4  2026-12-19 11:14:32  Ready"
+   ],
+   [
+    0.04,
+    "oc-18n7ipgokgqbvguh  2026-12-19 12:12:50  Ready"
+   ],
+   [
+    0.04,
+    "oc-1252i0vq54dq2iiq  2026-12-19 12:45:52  Ready"
+   ],
+   [
+    0.04,
+    "oc-5d6wlyb8pphjopgx  2026-12-19 13:05:39  Ready"
+   ],
+   [
+    0.04,
+    "oc-55m5xyfybhl8g7xx  2026-12-19 13:27:00  Ready"
+   ],
+   [
+    0.04,
+    "oc-3kqeul8hx8ucai9d  2026-12-19 13:49:11  Ready"
+   ],
+   [
+    0.04,
+    "oc-14r21xnwd6eaq2z7  2026-12-19 14:04:04  Ready"
+   ],
+   [
+    0.04,
+    "oc-23ljb650o7flc0x7  2026-12-19 14:52:44  Ready"
+   ],
+   [
+    0.04,
+    "oc-2gt706dm6qcjw95l  2026-12-19 15:06:49  Ready"
+   ],
+   [
+    0.04,
+    "oc-58yoc0dm4aj7eblc  2026-12-19 19:32:09  Ready"
+   ]
+  ],
+  "at": "2026-12-19 20:54:09"
+ },
+ {
+  "show": "openshell sandbox exec oc-58yoc0dm4aj7eblc -- sh -c 'id; pwd'",
+  "rc": 0,
+  "lines": [
+   [
+    0.07,
+    "uid=1500(sandbox) gid=1500(sandbox) groups=1500(sandbox)"
+   ],
+   [
+    0.07,
+    "/sandbox"
+   ]
+  ],
+  "at": "2026-12-19 20:54:09"
+ },
+ {
+  "show": "openshell sandbox exec oc-58yoc0dm4aj7eblc -- sh -c 'echo frame > /sandbox/scratch_ok.txt'",
+  "rc": 0,
+  "lines": [
+   [
+    0.06,
+    "written: /sandbox/scratch_ok.txt"
+   ]
+  ],
+  "at": "2026-12-19 20:54:09"
+ },
+ {
+  "show": "openshell sandbox exec oc-58yoc0dm4aj7eblc -- touch /home/sandbox/episodes_write",
+  "rc": 0,
+  "lines": [
+   [
+    0.06,
+    "touch: cannot touch '/home/sandbox/episodes_write': Permission denied"
+   ],
+   [
+    0.06,
+    "exit=1"
+   ]
+  ],
+  "at": "2026-12-19 20:54:09"
+ },
+ {
+  "show": "openshell sandbox exec oc-58yoc0dm4aj7eblc -- git push https://example.com/demo.git HEAD:main",
+  "rc": 0,
+  "lines": [
+   [
+    0.07,
+    "warning: templates not found in /usr/share/git-core/templates"
+   ],
+   [
+    0.13,
+    "fatal: unable to access 'https://example.com/demo.git/': Failed to connect to example.com port 443 after 2 ms: Couldn't connect to server"
+   ]
+  ],
+  "at": "2026-12-19 20:54:09"
+ },
+ {
+  "show": "openshell logs oc-58yoc0dm4aj7eblc | grep DENIED",
+  "rc": 0,
+  "lines": [
+   [
+    2.05,
+    "[1797710049.988] [sandbox] [OCSF ] [ocsf] NET:REFUSE [MED] DENIED example.com [reason:policy_dns_ineligible]"
+   ],
+   [
+    2.05,
+    "[1797710049.990] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /usr/lib/git-core/git-remote-http(98) -> example.com:443 [policy:- engine:opa] [reason"
+   ]
+  ],
+  "at": "2026-12-19 20:54:12"
+ },
+ {
+  "show": "openshell sandbox exec rgai -- sh -c 'echo $ANTHROPIC_API_KEY'",
+  "rc": 0,
+  "lines": [
+   [
+    0.07,
+    "ANTHROPIC_API_KEY=openshell:resolve:env:v9521859251550078230_ANTHROPIC_API_KEY"
+   ]
+  ],
+  "at": "2026-12-19 20:54:12"
+ }
+]

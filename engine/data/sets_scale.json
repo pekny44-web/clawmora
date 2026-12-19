@@ -1,0 +1,189 @@
+{
+ "_doc": "Pixels per metre of side-on sets (world px, 1920x1080 design space). Read by engine/scale.py. Sets not listed fall back to their info['doors'] (door = 2.05 m), else 'no scale'.",
+ "panel_stairwell": {
+  "px_per_m": 320,
+  "note": "curtain_car.py PM; flat door 2.05 m = 656 px, floor y 1050"
+ },
+ "bus_stop": {
+  "px_per_m": 320,
+  "note": "curtain_car.py PM, floor y 1050"
+ },
+ "estate_court": {
+  "px_per_m": 320,
+  "note": "curtain_car.py PM, floor y 1050"
+ },
+ "berlin_stairwell": {
+  "px_per_m": 320,
+  "note": "side-on, floor y 1050 (module docstring)"
+ },
+ "berlin_kitchen": {
+  "px_per_m": 320,
+  "note": "side-on, floor y 1050 (module docstring)"
+ },
+ "reading_room92": {
+  "px_per_m": 320,
+  "note": "side-on, floor y 1050 (module docstring)"
+ },
+ "berlin_front92": {
+  "px_per_m": 320,
+  "note": "side-on, floor y 1050 (module docstring)"
+ },
+ "village_room": {
+  "px_per_m": 320,
+  "note": "side-on, floor y 1050 (module docstring)"
+ },
+ "panel_kitchen": {
+  "px_per_m": 320,
+  "note": "side-on, floor y 1050 (module docstring)"
+ },
+ "factory_hall": {
+  "px_per_m": 200,
+  "note": "curtain_hall.py: side-on, floor y 1050, horizon 730"
+ },
+ "state_shop": {
+  "px_per_m": 320,
+  "views": [
+   "inside"
+  ],
+  "note": "curtain_estate.py view inside (default); view outside not measured"
+ },
+ "cellar64": {
+  "px_per_m": 320,
+  "note": "curtain_tunnel64.py PPM; bakery cellar West 1964, floor y 1050"
+ },
+ "yard64": {
+  "px_per_m": 320,
+  "note": "curtain_tunnel64.py PPM; East courtyard 1964, floor y 1050"
+ },
+ "tunnel64": {
+  "px_per_m": 320,
+  "note": "curtain_tunnel64.py PPM; crawlway side-on, 0.9 m = 288 px, floor y 1050"
+ },
+ "wall61": {
+  "px_per_m": 320,
+  "note": "side-on, floor y 1050 (engine/curtain_wall.py)"
+ },
+ "border53": {
+  "px_per_m": 320,
+  "note": "side-on, figures on floor y 1050 at the forest edge; the fences are farther planes (engine/curtain_border53.py); horizon 655 = the ground plane the near fence (base 900, x0.62) sits on: a figure with feet at y is drawn x(y-655)/395 (12 Dec, recipes ground= / xwide)",
+  "horizon": 655
+ },
+ "woods53": {
+  "px_per_m": 320,
+  "note": "side-on, floor y 1050 (engine/curtain_village53.py); horizon 760 = where the meadow grass shrinks to nothing: feet at y -> x(y-760)/290 (12 Dec, recipes ground= / xwide)",
+  "horizon": 760
+ },
+ "village53": {
+  "px_per_m": 320,
+  "note": "side-on, floor y 1050 (engine/curtain_village53.py)"
+ },
+ "lodge53": {
+  "px_per_m": 320,
+  "note": "side-on, floor y 1050 (engine/curtain_village53.py)"
+ },
+ "courtroom": {
+  "px_per_m": 240,
+  "note": "13 Dec (Hranice row 86): side-on, floor y 1040; the defendant table top 860-900 with legs to 1040 = 180 px for a 0.75 m table -> 240 px/m (engine/court.py)"
+ },
+ "sonar62": {
+  "px_per_m": 320,
+  "note": "curtain_sub62.py PPM; B-59 1962, floor y 1050"
+ },
+ "control62": {
+  "px_per_m": 320,
+  "note": "curtain_sub62.py PPM; B-59 1962, floor y 1050"
+ },
+ "radio62": {
+  "px_per_m": 320,
+  "note": "curtain_sub62.py PPM; B-59 1962, floor y 1050"
+ },
+ "diesel62": {
+  "px_per_m": 320,
+  "note": "curtain_sub62.py PPM; B-59 1962, floor y 1050"
+ },
+ "crew62": {
+  "px_per_m": 320,
+  "note": "curtain_sub62.py PPM; B-59 1962, floor y 1050"
+ },
+ "torpedo62": {
+  "px_per_m": 320,
+  "note": "curtain_sub62.py PPM; B-59 1962, floor y 1050"
+ },
+ "shaft62": {
+  "px_per_m": 320,
+  "note": "curtain_sub62.py PPM; B-59 1962, floor y 1050"
+ },
+ "sea62": {
+  "px_per_m": 320,
+  "note": "curtain_sub62.py PPM; B-59 1962, floor y 1050"
+ },
+ "tower62": {
+  "px_per_m": 320,
+  "note": "curtain_sub62.py PPM; B-59 1962, floor y 1050"
+ },
+ "usbridge62": {
+  "px_per_m": 320,
+  "note": "curtain_sub62.py PPM; B-59 1962, floor y 1050"
+ },
+ "office62": {
+  "px_per_m": 320,
+  "note": "curtain_sub62.py PPM; B-59 1962, floor y 1050"
+ },
+ "cabin78": {
+  "px_per_m": 320,
+  "note": "curtain_t78.py PPM; Tu-134 cabin, seat 0.45 m, pitch 0.8 m, floor y 1050"
+ },
+ "cockpit78": {
+  "px_per_m": 320,
+  "note": "curtain_t78.py PPM; Tu-134 flight deck, door 1.85 m, floor y 1050"
+ },
+ "hall78": {
+  "px_per_m": 320,
+  "note": "curtain_t78.py PPM; Tempelhof hall, bench 0.45 m, floor y 1050"
+ },
+ "market78": {
+  "px_per_m": 320,
+  "note": "curtain_t78.py PPM; Sopot flea market, table 0.8 m, floor y 1050"
+ },
+ "train78": {
+  "px_per_m": 320,
+  "note": "curtain_t78.py PPM; train compartment, bench 0.45 m, floor y 1050"
+ },
+ "cell78": {
+  "px_per_m": 320,
+  "note": "curtain_t78.py PPM; prison cell, door 2.05 m, floor y 1050"
+ },
+ "airport78": {
+  "px_per_m": 320,
+  "note": "curtain_t78.py PPM; Gdańsk airport hall, counter 1.0 m, floor y 1050"
+ },
+ "sky78": {
+  "px_per_m": 320,
+  "note": "curtain_t78.py; airliner in flight, no figures"
+ },
+ "cafe78": {
+  "px_per_m": 320,
+  "note": "curtain_t78.py PPM; West Berlin Kneipe 1978 (Muse kavarna.webp), bar 1.05 m, table 0.75 m, door 2.05 m, floor y 1050"
+ },
+ "school_office": {
+  "px_per_m": 320,
+  "note": "16 Dec 2026 (tempelhof78 rows 10, 30, 35): engine/persp.py scale at the floor line y 1050 = 320 px/m (stills ruler); listed so the recipe camera (gbuild.camera) gets px/m"
+ },
+ "flat_kitchen": {"px_per_m": 320, "note": "19 Dec 2026 tester tom-ella: engine kitchen at true scale (engine/tom_ella/kitchen.py), floor line y 1066, seat 930 = 0.42 m, counter 0.83 m"},
+ "flat_hall": {"px_per_m": 320, "note": "Tom and Ella, y 1050, doorway threshold y 940"},
+ "home": {"px_per_m": 495, "note": "19 Dec 2026 tester tom-ella: measured at the sofa plane (floor y 1045): seat cushion top y 822 = 0.45 m (SOFA_K 1.35), back top y 660 = 0.78 m"},
+ "bedroom": {"px_per_m": 370, "note": "19 Dec 2026 tester tom-ella: measured at the bed (floor y 1035): mattress top y 830 = 0.55 m"},
+ "warehouse": {"px_per_m": 320, "note": "Tom and Ella, y 1050"},
+ "bunker_hall": {
+  "px_per_m": 320,
+  "note": "18 Dec 2026 petrov83 (Astra, engine/curtain_p83.py): floor y 1050, 320 px/m, door 2.05 m = 656 px"
+ },
+ "moscow_office": {
+  "px_per_m": 320,
+  "note": "18 Dec 2026 petrov83 (Astra, engine/curtain_p83.py): floor y 1050, 320 px/m, door 2.05 m = 656 px"
+ },
+ "fryazino_flat": {
+  "px_per_m": 320,
+  "note": "18 Dec 2026 petrov83 (Astra, engine/curtain_p83.py): floor y 1050, 320 px/m, door 2.05 m = 656 px"
+ }
+}

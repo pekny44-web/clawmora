@@ -1,0 +1,9 @@
+[
+ {"run": "openshell sandbox list"},
+ {"run": "openshell sandbox exec oc-58yoc0dm4aj7eblc --no-tty -- sh -c 'id; pwd'", "show": "openshell sandbox exec oc-58yoc0dm4aj7eblc -- sh -c 'id; pwd'"},
+ {"run": "openshell sandbox exec oc-58yoc0dm4aj7eblc --no-tty -- sh -c 'echo frame > /sandbox/scratch_ok.txt && echo written: /sandbox/scratch_ok.txt'", "show": "openshell sandbox exec oc-58yoc0dm4aj7eblc -- sh -c 'echo frame > /sandbox/scratch_ok.txt'"},
+ {"run": "openshell sandbox exec oc-58yoc0dm4aj7eblc --no-tty -- sh -c 'touch /home/sandbox/episodes_write 2>&1; echo exit=$?'", "show": "openshell sandbox exec oc-58yoc0dm4aj7eblc -- touch /home/sandbox/episodes_write"},
+ {"run": "openshell sandbox exec oc-58yoc0dm4aj7eblc --no-tty -- sh -c 'cd /sandbox && rm -rf p && git init -q p && cd p && git -c user.email=a@b -c user.name=x commit -q --allow-empty -m t && timeout 15 git push https://example.com/demo.git HEAD:main 2>&1 | tail -1'", "show": "openshell sandbox exec oc-58yoc0dm4aj7eblc -- git push https://example.com/demo.git HEAD:main"},
+ {"run": "sleep 2; openshell logs oc-58yoc0dm4aj7eblc -n 400 2>&1 | grep DENIED | tail -2 | cut -c1-150", "show": "openshell logs oc-58yoc0dm4aj7eblc | grep DENIED"},
+ {"run": "openshell sandbox exec rgai --no-tty -- sh -c 'echo ANTHROPIC_API_KEY=$ANTHROPIC_API_KEY' | cut -c1-80", "show": "openshell sandbox exec rgai -- sh -c 'echo $ANTHROPIC_API_KEY'"}
+]

@@ -1,0 +1,27 @@
+{
+ "slug": "tom-ella",
+ "stage": "S2",
+ "approvals": [
+  {
+   "gate": "A1",
+   "sha": {
+    "brief.md": "9ba1df907aa3"
+   },
+   "quote": "1 (19 Dec 2026 09:01, answer to: Mám A1 a G1 pro tester/tom-ella prominout s důvodem fikce, bez faktů?)",
+   "date": "2026-12-19 09:02"
+  },
+  {
+   "gate": "G1",
+   "sha": {
+    "brief.md": "9ba1df907aa3"
+   },
+   "quote": "1 (19 Dec 2026 09:01, answer to: Mám A1 a G1 pro tester/tom-ella prominout s důvodem fikce, bez faktů?)",
+   "date": "2026-12-19 09:02"
+  }
+ ],
+ "waivers": [
+  "A1: files: tester is fiction with no facts; A1/G1 do not apply (his choice 1, 19 Dec 2026 09:01)",
+  "G1: files: tester is fiction with no facts; A1/G1 do not apply (his choice 1, 19 Dec 2026 09:01)"
+ ],
+ "overrides": []
+}

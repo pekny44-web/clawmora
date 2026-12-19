@@ -1,0 +1,91 @@
+SERPUKHOV-15 | 26 September 1983 | ReachMora handoff
+Six standalone files. Import set_NAME(c, o) from NAME.py, draw_look(c, o)
+from looks.py. No shared module or asset paths. Requires skia-python and
+a Cyrillic-capable system font (tested with DejaVu Sans / Sans Mono).
+No people, audio or motion. No existing engine sets imported or traced.
+Python 3.12 / skia-python 144.1 CPU previews. No ReachMora integration run.
+The brief supplies the factual boundary. No new historical verification.
+All design details, positions, proportions, light cues, objects and colours
+beyond the facts below are illustrative estimates, including dated props.
+
+Coordinates
+1920x1080 camera. World [-900,2820] x [0,1090]. Floor starts at 1050,
+leaving 10 px below crop. Interiors at 320 px/m, elevations projected flat.
+Exterior floor is a metadata convention only. No walkable spots outside.
+Sharp geometry describes nominal edges before centred outline strokes.
+desk, phone and table = left edge on supporting top line. chair and seats
+are centres. lights and bulbs are suggested cues. A light wash is already
+painted for standalone previews. Check strength before adding engine glow.
+Seed defaults to 15. Static sets may ignore it. time='day' is constant for
+field, ministry, flat. First value listed below is default unless noted.
+Preview names encode arguments. Identical pixels deduplicated. pan_left and
+pan_right show x=-900 and +900 camera origins using first preview options.
+
+bunker_hall | view wide/reverse/side, alarm 0/1, count 0..5
+Brief facts: main hall, US-base video monitoring, siren, large red backlit
+launch indication, direct telephone, M-10 processing. СТАРТ is single-paper
+wording only. No representation of authentic UI, circuitry or deployment.
+Wide checks in pixels: wall (96,58)-(1824,730), panel (768,106)-(1152,234),
+lamp centre (1712,138), clock (256,202) diameter 112 set to 00:15.
+Desk 672..1120 at 714, phone 720..790.4, platform 608..1312 at 954.
+Duty chair 937. Seat the officer at eye y=570 and keep hand clear of phone.
+Foreground console x=80,1392 width 384 top y=682 ledge y=810.
+Door height 656. Side racks 256x640, reel diameter 96.
+Hall dimensions 18x12x4.5 m are staging assumptions only. Pan strip covers
+11.625 m horizontally. No ceiling or complete plan inferred. Wall joints,
+12 CRT housings, nine schematic dots per US silhouette, lamps, rotary dials,
+venting, chair upholstery, wood and metal finishes, rack sequence, tape paths,
+door placement, light spill and exact clock style invented. Only upper left
+of central CRT pair shows count. count independent of alarm for cue timing.
+Reverse/side have no visible map so count produces identical images there.
+Reverse mirrors desk, phone, chair and consoles. Two foreground chairs
+pulled alongside so controls remain visible. Console faces turned toward
+camera for requested visibility. Far row at 66 percent scale for depth,
+four seats first in seats list, feet y=805. In wide these are in pan wings
+to avoid obscuring display. Side is a cutaway with desk retained for scale,
+racks replacing background and operator rows. Red spill comes from offscreen.
+No attempt to specify actual computer room or alarm lamp location.
+
+orbit_limb | view side/pov, sat 1 in side and 0 in pov by default,
+glint 0/1, dot 0/1. sat coordinate is available even when hidden.
+Brief facts: almost 32,000 km altitude, grazing look toward US missile
+fields against space. Compressed illustration. Body scale, orientation,
+twin panels, tube, stars, blue layers, stylised foreshortened North American
+land mass, cloud streaks and instrument framing invented. POV with sat=1
+is a diagram overlay. Dot represents a hypothetical detection only.
+Independent flash and dot switches allow comparison. No actual launch.
+
+us_field | sun_alt=20 degrees (examples 5,20,45), glint 0/1
+High-cloud sunlight explanation is a theory. No known solar elevation
+assumed. Parameter drives mast shadows with capped illustrative lengths,
+no fixed sun disc. Aerial scale compressed. All five sites including pan
+wings are fictional. Road, fences, pads, lids, masts, farm strips, hill
+contours, cloud altitude and glint position are schematic. No coordinates.
+
+moscow_office | variant office/commission
+Staged Soviet ministry interior for the named meetings. All furnishings
+inferred: wood panels from y=410, covered map with pleated textile, tall
+windows and drapes, wheel safe, four side phones plus desk phone, padded
+chairs, green surfaces. T return projected lower and offset to the right
+for side-on readability. Commission has seven seats including higher chair
+at left end and invented satellite miniature. No seating attribution.
+
+fryazino_flat | variant room/door, year 1998/2013
+Brief fact: Petrov lived in Fryazino after 1984. No claim about actual
+possessions or renovation. Wallpaper repeats, hanging diamond rug, lacquer
+unit, plate pattern, radiator, patterned cloth, panel joints and enclosed
+balconies, staircase pipes, chipped two-tone paint, meter box, studded door,
+bare bulb invented. 2013 changes TV, door finish and bell. Door variant
+has table=None and chairs=[] by design. Room entrance in left pan wing.
+
+looks | kind map/orbit/chart/meter/order/reprimand/findings/kommersant/ieee/bbc
+Navy #071927, phosphor #87EDB2, danger #FC483B, orbit #F4F4EE on black,
+paper #E5E0CC, violet #735483, ink #101A21, press #F0EEE3.
+map labels=[(x,y,text),...] in frame pixels, count=0..5. Unlabelled
+default. Orbit ellipse and tangent schematic only. Chart values=[0..1,...]
+and meter value=0..1. Samples and threshold invented, no telemetry.
+Paper lines=[str,...] prewrapped, up to 14 document lines or 22 per press
+column. No lines gives grey placeholder rules. Generic Russian document
+categories and empty stamp rings are props only. Press headline=string
+defaults to the subject name, NOT a historical headline. Source/year in
+plain type. No copied text, masthead, signature, seal or facsimile.

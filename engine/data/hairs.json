@@ -1,0 +1,532 @@
+{
+ "note": "8. 12. 2026: hairstyles and beards for rm-char figures (engine/hair3d.py, references/char-format.md). Hair = a cap on a 3-D head (a surface of revolution fitted to the char's own head drawing), turned with the head and projected, so front, 3/4, profile and back agree. phi = degrees round the head (0 = the face, 90 = the side, ear from ~94 back to ~120, 180 = the nape), y = head radii below the skull centre (- = up; the crown is at about -1.05, the ear top at ~.42, the nape at ~1.2). bottom / top = [[phi, y], ...] for phi 0..180 (both sides the same). t = hair thickness (head radii), flare = extra thickness toward the bottom, hang = straight sides below the ears (bob), curl = curls (outline waves + curl marks), domain = [phi_from, phi_to] where there is hair (bald), dome = a lit bald crown, hide = char parts not drawn (ears under a bob).",
+ "hair": {
+  "kratke": {
+   "note": "short crop (men)",
+   "t": 0.07,
+   "bottom": [
+    [
+     0,
+     -0.42
+    ],
+    [
+     30,
+     -0.38
+    ],
+    [
+     52,
+     -0.22
+    ],
+    [
+     68,
+     0.0
+    ],
+    [
+     78,
+     0.3
+    ],
+    [
+     84,
+     0.62
+    ],
+    [
+     121,
+     0.66
+    ],
+    [
+     129,
+     0.9
+    ],
+    [
+     145,
+     1.28
+    ],
+    [
+     180,
+     1.42
+    ]
+   ],
+   "strands": 9,
+   "sheen": 0.35
+  },
+  "plesh": {
+   "note": "balding: a horseshoe of short hair round the back, bare crown (men)",
+   "t": 0.05,
+   "domain": [
+    80,
+    280
+   ],
+   "top": [
+    [
+     80,
+     0.36
+    ],
+    [
+     95,
+     0.2
+    ],
+    [
+     120,
+     0.05
+    ],
+    [
+     150,
+     -0.2
+    ],
+    [
+     180,
+     -0.32
+    ]
+   ],
+   "bottom": [
+    [
+     80,
+     0.55
+    ],
+    [
+     86,
+     0.62
+    ],
+    [
+     89,
+     0.62
+    ],
+    [
+     92,
+     0.42
+    ],
+    [
+     121,
+     0.42
+    ],
+    [
+     130,
+     0.9
+    ],
+    [
+     150,
+     1.28
+    ],
+    [
+     180,
+     1.42
+    ]
+   ],
+   "strands": 6,
+   "sheen": 0.25,
+   "dome": true
+  },
+  "trvala": {
+   "note": "short perm (women)",
+   "t": 0.24,
+   "curl": 0.045,
+   "curl_n": [
+    12,
+    9
+   ],
+   "bottom": [
+    [
+     0,
+     -0.55
+    ],
+    [
+     35,
+     -0.48
+    ],
+    [
+     55,
+     -0.25
+    ],
+    [
+     72,
+     0.25
+    ],
+    [
+     86,
+     0.55
+    ],
+    [
+     104,
+     0.62
+    ],
+    [
+     124,
+     1.0
+    ],
+    [
+     150,
+     1.15
+    ],
+    [
+     180,
+     1.2
+    ]
+   ],
+   "curls": true,
+   "sheen": 0.3
+  },
+  "mikada": {
+   "note": "chin-length bob with a fringe (women)",
+   "t": 0.1,
+   "flare": 0.08,
+   "hang": true,
+   "bottom": [
+    [
+     0,
+     -0.3
+    ],
+    [
+     45,
+     -0.25
+    ],
+    [
+     58,
+     -0.08
+    ],
+    [
+     68,
+     1.3
+    ],
+    [
+     120,
+     1.4
+    ],
+    [
+     180,
+     1.45
+    ]
+   ],
+   "strands": 11,
+   "sheen": 0.35,
+   "hide": [
+    "ear",
+    "earin",
+    "ear2",
+    "earin2"
+   ]
+  },
+  "ustupujici": {
+   "note": "18. 12. petrov83: receding, high bare temples, short (Astra: Savin)",
+   "t": 0.06,
+   "bottom": [
+    [
+     0,
+     -0.7
+    ],
+    [
+     18,
+     -0.78
+    ],
+    [
+     34,
+     -0.9
+    ],
+    [
+     52,
+     -0.5
+    ],
+    [
+     68,
+     0.0
+    ],
+    [
+     78,
+     0.3
+    ],
+    [
+     84,
+     0.62
+    ],
+    [
+     121,
+     0.66
+    ],
+    [
+     129,
+     0.9
+    ],
+    [
+     145,
+     1.28
+    ],
+    [
+     180,
+     1.42
+    ]
+   ],
+   "strands": 7,
+   "sheen": 0.3
+  },
+  "sceseane": {
+   "note": "18. 12. petrov83: combed back, fuller crest over the forehead (Astra: Varennikov, interviewer)",
+   "t": 0.13,
+   "flare": -0.04,
+   "bottom": [
+    [
+     0,
+     -0.5
+    ],
+    [
+     30,
+     -0.45
+    ],
+    [
+     52,
+     -0.24
+    ],
+    [
+     68,
+     0.0
+    ],
+    [
+     78,
+     0.3
+    ],
+    [
+     84,
+     0.62
+    ],
+    [
+     121,
+     0.66
+    ],
+    [
+     129,
+     0.9
+    ],
+    [
+     145,
+     1.28
+    ],
+    [
+     180,
+     1.42
+    ]
+   ],
+   "strands": 12,
+   "sheen": 0.4
+  }
+ },
+ "beard": {
+  "plnovous": {
+   "note": "full beard",
+   "grow": 1.1,
+   "alpha": 1.0,
+   "ink": 2.5
+  },
+  "kratky": {
+   "note": "short trimmed beard",
+   "grow": 1.03,
+   "alpha": 1.0,
+   "ink": 2.0
+  },
+  "strniste": {
+   "note": "stubble",
+   "grow": 1.0,
+   "alpha": 0.3,
+   "ink": 0,
+   "color": "#2c2e36"
+  },
+  "knir": {
+   "note": "18. 12. petrov83: dense moustache in two wings with a parting under the nose, tips a touch down (Astra: Votintsev, docs/astra/petrov83-mimika/votintsev.png)",
+   "moustache": true,
+   "wide": 0,
+   "thick": 0.75,
+   "ink": 2.0,
+   "split": 5,
+   "droop": 4
+  },
+  "knir_deleny": {
+   "note": "18. 12. petrov83: slim divided moustache (Astra: Savin)",
+   "moustache": true,
+   "wide": 2,
+   "thick": 0.55,
+   "split": 7,
+   "ink": 1.5
+  },
+  "knir_svisly": {
+   "note": "18. 12. petrov83: downturned moustache, ends down past the lip (Astra: press2)",
+   "moustache": true,
+   "wide": 5,
+   "thick": 0.8,
+   "droop": 18,
+   "ink": 2.0
+  }
+ },
+ "hat": {
+  "_doc": "12. 12. 2026 (Hranice cast, his 'Opravit' 19:09): hats for charfmt figures, cast \"hat\": <name>, colours colors.hat / hat2. Drawn by engine/hair3d.hat over the head at every angle. Units = head radii from the skull centre (y down, - = up). crown = [[y, r_front_back, r_side], ...] from the top down to the band; band = y of the hat's lower edge; ribbon = height of a darker band above it; peak = visor length (front only), brim = brim width all round, droop = how far the visor / brim front dips; flaps = ear flaps down to this y; crease = a ridge line front to back; fur = the crown's lower part in hat2 up to this y.",
+  "flatcap": {
+   "note": "flat cap (postman 1953, reference postman_front)",
+   "col": "#6a5a44",
+   "col2": "#4e4232",
+   "crown": [
+    [
+     -1.24,
+     1.02,
+     0.98
+    ],
+    [
+     -1.14,
+     1.16,
+     1.06
+    ],
+    [
+     -0.5,
+     1.12,
+     1.06
+    ]
+   ],
+   "band": -0.26,
+   "peak": 0.42,
+   "droop": 0.24
+  },
+  "felt": {
+   "note": "felt hat with a brim and ribbon (forester, reference forester_front)",
+   "col": "#5e6a3e",
+   "col2": "#3a3a2c",
+   "crown": [
+    [
+     -1.64,
+     0.62,
+     0.58
+    ],
+    [
+     -1.52,
+     0.92,
+     0.88
+    ],
+    [
+     -1.1,
+     1.1,
+     1.06
+    ],
+    [
+     -0.5,
+     1.12,
+     1.08
+    ]
+   ],
+   "band": -0.36,
+   "ribbon": 0.2,
+   "brim": 0.5,
+   "droop": 0.12
+  },
+  "peaked": {
+   "note": "service cap with a flat top and a black visor, no badge (border guard 1953, reference soldier_front)",
+   "col": "#6e6c50",
+   "col2": "#22221e",
+   "crown": [
+    [
+     -1.66,
+     1.42,
+     1.3
+    ],
+    [
+     -1.54,
+     1.44,
+     1.32
+    ],
+    [
+     -1.12,
+     1.12,
+     1.07
+    ],
+    [
+     -0.46,
+     1.1,
+     1.06
+    ]
+   ],
+   "band": -0.3,
+   "ribbon": 0.24,
+   "peak": 0.62,
+   "droop": 0.34
+  },
+  "sidecap": {
+   "note": "garrison side cap, long front to back, narrow over the ears, no badge (conscript, reference towerboy_front)",
+   "col": "#6e6c50",
+   "col2": "#55543e",
+   "crown": [
+    [
+     -1.38,
+     0.95,
+     0.32
+    ],
+    [
+     -1.24,
+     1.1,
+     0.8
+    ],
+    [
+     -0.9,
+     1.12,
+     1.05
+    ],
+    [
+     -0.5,
+     1.1,
+     1.06
+    ]
+   ],
+   "band": -0.38,
+   "ribbon": 0.22,
+   "crease": true
+  },
+  "ushanka": {
+   "note": "fur cap with ear flaps (worker, December 1989, reference worker1_front)",
+   "col": "#5a5650",
+   "col2": "#7a6e60",
+   "crown": [
+    [
+     -1.45,
+     0.9,
+     0.88
+    ],
+    [
+     -1.3,
+     1.22,
+     1.2
+    ],
+    [
+     -0.6,
+     1.3,
+     1.3
+    ]
+   ],
+   "band": -0.12,
+   "fur": -0.62,
+   "flaps": 0.62
+  },
+  "furazhka": {
+   "note": "Soviet officer's service / field cap 1983 (furazhka): wide crown overhanging the band, lower than 'peaked', black visor, no badge (version A); after Astra's sheets docs/astra/petrov83-cast/sheets/*_A.png, 18. 12.",
+   "col": "#6e6c50",
+   "col2": "#22221e",
+   "crown": [
+    [
+     -1.48,
+     1.62,
+     1.46
+    ],
+    [
+     -1.4,
+     1.66,
+     1.5
+    ],
+    [
+     -1.1,
+     1.2,
+     1.12
+    ],
+    [
+     -0.46,
+     1.1,
+     1.06
+    ]
+   ],
+   "band": -0.3,
+   "ribbon": 0.24,
+   "peak": 0.62,
+   "droop": 0.34
+  }
+ }
+}

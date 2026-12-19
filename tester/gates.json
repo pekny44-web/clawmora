@@ -1,0 +1,506 @@
+{
+ "_doc": "TESTER channel: copy of comradeyou/gates.json (HEAD 5373787, 19 Dec 2026); only voice.kokoro changed to am_michael. Numbers measured by the engine (one home for numbers). 'shots' = lint-shots on shotlist.md; 'script' = lint-script (common + per format short / mid / long), reconciled by Fable 8 Dec (sources per key: _src). 'shots' per format and the source of each number: docs/archive/fable/FABLE-MUSTRY-SKRIPTY-2026-12-08.md section 1. Keys read only by F1 / lint-shots, not lint-script: goal_by_s, chapter_promise_within_s, sets_max. The measurement record behind the benchmark numbers: docs/archive/mustr-rozbor-afghanistan.md.",
+ "_src": {
+  "_doc": "Source of each key (engine/gatesrc.py). \"warn…\" = guidance, never blocks; a key with no entry can only warn. Class rule and rows: docs/fable/FABLE-PROCES-2026-12-08.md §2 (8 Dec).",
+  "animatic.black_max_s": "template:directing (comradeyou/sablony/sablona-rezie-animace-mustr.md) \"Black / text-only cards: 0\"",
+  "animatic.flat_std": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "animatic.photos_max": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "animatic.static_max_s": "template:directing (comradeyou/sablony/sablona-rezie-animace-mustr.md) \"Nothing static longer than 2-3 s\"",
+  "animatic.still_diff": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "delivery.files": "owner 8 Dec 22:12 (delivery files)",
+  "delivery.max_mb": "owner 8 Dec 22:12 (delivery files)",
+  "mix.gap_max_s": "template:directing (comradeyou/sablony/sablona-rezie-animace-mustr.md) \"Silence > 1.5 s … 0 unplanned\"",
+  "mix.lra_max": "Fable §2 row 6",
+  "mix.lra_warn": "warn: template:directing (comradeyou/sablony/sablona-rezie-animace-mustr.md) \"LRA ≤ 4 LU\"; Fable §2 row 6",
+  "mix.lufs": "template:directing (comradeyou/sablony/sablona-rezie-animace-mustr.md) \"−14 ±1 LUFS\"",
+  "mix.silence_db": "template:directing (comradeyou/sablony/sablona-rezie-animace-mustr.md) \"below −35 dB\"; Fable §2 row 7",
+  "mix.true_peak_max": "template:directing (comradeyou/sablony/sablona-rezie-animace-mustr.md) \"TP ≤ −1 dBTP\"",
+  "script.banned_anywhere": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "script.banned_hero_scope": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "script.suspect_hero_scope": "his decision 12 Dec 2026 10:58 (split from banned_hero_scope: words with a common non-feeling sense, e.g. by heart, holds his breath, the inner fence, a notice; WARN, the writer judges)",
+  "script.banned_openers_regex": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "script.case_card_s": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "script.case_cards": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "script.chapter_promise_within_s": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "script.chapter_s": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "script.chapters": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "script.costly_choices_min": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "script.digits_allowed_regex": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "script.duration_s": "template:script (comradeyou/scenaristika/mustr/sablona-scenar-mustr.md) runtime window (\"cut words, not pictures\"); Fable §2",
+  "script.forbidden_chars": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "script.gap_max_s": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "script.generic_you_max": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "script.goal_by_s": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "script.hedge_words": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "script.hero_gap_max_s": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates | must equal shots.max_no_hero_s per format (Muse audit 11 Dec)",
+  "script.hero_named_by_s": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "script.hook_first_sentence_words_max": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "script.number_gap_max_s": "warn: no template source (Fable §2)",
+  "script.punch_max_words": "warn: template:script (comradeyou/scenaristika/mustr/sablona-scenar-mustr.md) \"1 in 6 is a punch of ≤6 words\"",
+  "script.punch_share_min": "warn: template:script (comradeyou/scenaristika/mustr/sablona-scenar-mustr.md) \"1 in 6\"",
+  "script.questions_max": "warn: template:script (comradeyou/scenaristika/mustr/sablona-scenar-mustr.md) \"max 2\" + you_max (INSTRUKCE); Fable §2 row 3",
+  "script.sentence_words_avg": "warn: template:script (comradeyou/scenaristika/mustr/sablona-scenar-mustr.md) \"Sentences average ~15 words\"; Fable §2 row 2",
+  "script.sentence_words_max": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "script.sets_max": "warn: no template source (Fable §2)",
+  "script.side_share_max": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "script.signature_lookback": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "script.signature_min_diff": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "script.trials": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "script.warn_you_scope": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "script.weak_links": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "script.words": "warn: Fable §2 row 1: duration is the gate",
+  "script.wpm_kokoro": "warn: estimate only before the voice exists; re-measure on every recording (Fable §2 row 1)",
+  "script.you_max": "his word 17 Dec 11:44 (\"víc drželi dokumentu a nedostávaly se tam you scény, který sama nerozumíš a blbě se animuji, události, činy\"): 0 in every format = no \"you\" scenes; was 2-3 (Fable 8 Dec). you_scene_s, you_share_max, you_sentence_words_max and warn_you_scope stay only because engine/scriptlint.py reads them",
+  "script.you_scene_s": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "script.you_sentence_words_max": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "script.you_share_max": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "shots.avg_shot_s": "template:directing (comradeyou/sablony/sablona-rezie-animace-mustr.md) \"avg ~5-6 s\"",
+  "shots.card_pct_max": "template:directing (comradeyou/sablony/sablona-rezie-animace-mustr.md) \"Black / text-only cards: 0\" + INSTRUKCE; Fable §2 row 8",
+  "shots.chapter_scene_pct": "his word 13 Dec 16:28 / 16:53, was [50, 75]; earlier: Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "shots.chapter_transition_s": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "shots.crossfade_s": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "shots.cue_every_s": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "shots.cue_sync_s": "template:directing (comradeyou/sablony/sablona-rezie-animace-mustr.md) \"ON its cue word (±0.2 s)\"",
+  "shots.file_layer_every_s": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "shots.file_layers_min": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "shots.file_run_max_s": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates",
+  "shots.file_shot_max_s": "template:directing (comradeyou/sablony/sablona-rezie-animace-mustr.md) long MAP shot \"10-15 s\"",
+  "shots.hard_cuts_per_min_max": "template:directing (comradeyou/sablony/sablona-rezie-animace-mustr.md) \"max ~1 per minute\"",
+  "shots.max_no_hero_s": "Fable 8 Dec (docs/archive/fable/FABLE-MUSTRY-SKRIPTY; FABLE-SCENARISTIKA in git history), not re-checked against the templates | must equal script.hero_gap_max_s per format (Muse audit 11 Dec)",
+  "shots.max_per_plate": "template:directing (comradeyou/sablony/sablona-rezie-animace-mustr.md) \"One plate serves max 3 shots\"",
+  "shots.new_image_max_s": "template:directing (comradeyou/sablony/sablona-rezie-animace-mustr.md) \"A new distinct picture at least every ~8 s\"",
+  "shots.opening_avg_shot_s": "warn: no template source (Fable §2)",
+  "shots.opening_s": "warn: no template source (Fable §2)",
+  "shots.pose_verbs": "template:directing (comradeyou/sablony/sablona-rezie-animace-mustr.md) + template:script (comradeyou/scenaristika/mustr/sablona-scenar-mustr.md) \"The visual verb describes a change\"; 9 Dec audit: 'sits' removed (the sit recipe is an action); an aftermath shot needs no figure, only a timed prop (engine/stagecheck.py NOTHING)",
+  "shots.push_in_pct_max": "project choice (directing template: \"project choice, not measured\"); Fable §2 row 9",
+  "shots.scene_pct": "his word 13 Dec 16:28 / 16:53 (Hranice: the old 55-70 band made lint-shots refuse more than 70 % SCENE, so >= 30 % paper was forced): drawn scene is the default, paper the exception; was [55, 70] (Fable §2 row 5)",
+  "shots.shot_s": "template:directing (comradeyou/sablony/sablona-rezie-animace-mustr.md) \"range 1-13 s\"",
+  "shots.shots_target": "warn: template:directing (comradeyou/sablony/sablona-rezie-animace-mustr.md) \"~85-100\" per 8:30 (density)",
+  "script.six": "his word 9 Dec 16:26 (format ~6 min, 'Přidat formát ~6 min do gates.json'); numbers interpolated between SHORT and MID by the assistant, not measured",
+  "shots.six": "his word 9 Dec 16:26 (format ~6 min, 'Přidat formát ~6 min do gates.json'); numbers interpolated between SHORT and MID by the assistant, not measured",
+  "shots.empty_start_max_s": "audit 9 Dec 'Tunnel 57' (his word 22:22 'kompletní změny podle návrhu'): empty set before the walk-in",
+  "shots.overlap_min_m": "audit 9 Dec 'Tunnel 57' (his word 22:22 'kompletní změny podle návrhu'): figures inside each other",
+  "shots.same_frame_run_max": "audit 9 Dec 'Tunnel 57' (his word 22:22 'kompletní změny podle návrhu'): six identical yard shots in a row",
+  "shots.end_s": "audit 9 Dec 'Tunnel 57' (his word 22:22 'kompletní změny podle návrhu'): no paper ending",
+  "shots.end_scene_pct_min": "audit 9 Dec 'Tunnel 57' (his word 22:22 'kompletní změny podle návrhu'): no paper ending",
+  "pilot.max_s": "audit 9 Dec 'Tunnel 57' (his word 22:22 'kompletní změny podle návrhu'): 45 s pilot = first 25 s + 20 s of the climax",
+  "pilot.needs_mix": "audit 9 Dec 'Tunnel 57' (his word 22:22 'kompletní změny podle návrhu'): pilot heard with sound",
+  "voice.kokoro": "his word 9 Dec 15:55 'af_nova is fine' (tunel-57 notes.md, in git at e179ed4) + audit 9 Dec: one source for the voice",
+  "voice.by": "audit 9 Dec 'Tunnel 57' (his word 22:22 'kompletní změny podle návrhu'): staccato one-call-per-sentence reading",
+  "voice.beat_gap_s": "vo_kokoro.py default since 9 Dec",
+  "grammar.size_bands": "his word 12 Dec 14:47 (blocks in gcheck B1-B4, Fable 12 Dec docs/fable/FABLE-GRAMATIKA-DO-VIDEA-2026-12-12.md): numbers are Muse's first guess, recalibrate on Hranice; gcheck B1-B4 / B9 block on his word 12 Dec 14:38 \"Nepotřebuju gramatiku na shot list když ji potom nedáš do videa\" (his \"Jj\" 17:04)",
+  "grammar.legible_min_pct": "his word 12 Dec 14:47 (blocks in gcheck B1-B4, Fable 12 Dec docs/fable/FABLE-GRAMATIKA-DO-VIDEA-2026-12-12.md): numbers are Muse's first guess, recalibrate on Hranice; gcheck B1-B4 / B9 block on his word 12 Dec 14:38 \"Nepotřebuju gramatiku na shot list když ji potom nedáš do videa\" (his \"Jj\" 17:04)",
+  "grammar.uniform_zoom_share_max": "warn: Muse proposal (branch muse/gramatika-zaberu-kamery, GRAMATIKA-ZABERU-KAMERY.md §2.1 / §2.4 / §7), not confirmed by him; measured by engine/grammar.py (W3.1, 11 Dec), never blocks",
+  "grammar.wide_share_max": "warn: Muse proposal (branch muse/gramatika-zaberu-kamery, GRAMATIKA-ZABERU-KAMERY.md §2.1 / §2.4 / §7), not confirmed by him; measured by engine/grammar.py (W3.1, 11 Dec), never blocks",
+  "grammar.coverage.acts_min": "warn: Fable proposal 11 Dec from Tunnel 57, his \"Vše\" 18:39; guesses from one episode, recalibrate after the next",
+  "grammar.coverage.interactions_min": "warn: Fable proposal 11 Dec from Tunnel 57, his \"Vše\" 18:39; guesses from one episode, recalibrate after the next",
+  "grammar.coverage.poses_min": "warn: Fable proposal 11 Dec from Tunnel 57, his \"Vše\" 18:39; guesses from one episode, recalibrate after the next",
+  "grammar.coverage.camera_written_min": "warn: Fable proposal 11 Dec from Tunnel 57, his \"Vše\" 18:39; guesses from one episode, recalibrate after the next",
+  "grammar.coverage.action_shot_pct_min": "warn: Fable proposal 11 Dec from Tunnel 57, his \"Vše\" 18:39; guesses from one episode, recalibrate after the next",
+  "grammar.coverage.mocap_shot_pct_min": "warn: Fable proposal 11 Dec from Tunnel 57, his \"Vše\" 18:39; guesses from one episode, recalibrate after the next",
+  "grammar.neighbour_diff_min": "his word 12 Dec 15:27 (Fable cy-grammar check item 4): neighbouring SCENE shots differ in >= 2 of size, side, third; lint-shots (engine/shotlint.py); gcheck B1-B4 / B9 block on his word 12 Dec 14:38 \"Nepotřebuju gramatiku na shot list když ji potom nedáš do videa\" (his \"Jj\" 17:04)",
+  "grammar.size_aims": "warn: first-video aims (Muse 12 Dec, POSTUP until 15:20, now cy-grammar §2); rewrite with him after the first video"
+ },
+ "shots": {
+  "common": {
+   "scene_pct": [
+    85,
+    100
+   ],
+   "avg_shot_s": [
+    4,
+    7
+   ],
+   "shot_s": [
+    1,
+    13
+   ],
+   "file_shot_max_s": 15,
+   "max_per_plate": 3,
+   "new_image_max_s": 8,
+   "cue_every_s": 3,
+   "file_layer_every_s": 3,
+   "file_layers_min": 2,
+   "file_run_max_s": 30,
+   "card_pct_max": 0,
+   "opening_s": 30,
+   "opening_avg_shot_s": [
+    3,
+    5
+   ],
+   "hard_cuts_per_min_max": 1,
+   "cue_sync_s": 0.2,
+   "crossfade_s": [
+    0.5,
+    1.0
+   ],
+   "push_in_pct_max": 3,
+   "pose_verbs": [
+    "stands",
+    "looks",
+    "watches",
+    "waits",
+    "thinks",
+    "is"
+   ],
+   "empty_start_max_s": 1.0,
+   "overlap_min_m": 0.45,
+   "same_frame_run_max": 2,
+   "end_s": 30,
+   "end_scene_pct_min": 60
+  },
+  "short": {
+   "shots_target": 55,
+   "max_no_hero_s": 45
+  },
+  "mid": {
+   "shots_target": 95,
+   "max_no_hero_s": 90
+  },
+  "long": {
+   "shots_target": 340,
+   "max_no_hero_s": 90,
+   "chapter_scene_pct": [
+    80,
+    100
+   ],
+   "chapter_transition_s": [
+    2.5,
+    4
+   ]
+  },
+  "six": {
+   "shots_target": 70,
+   "max_no_hero_s": 60
+  }
+ },
+ "script": {
+  "common": {
+   "wpm_kokoro": 150,
+   "sentence_words_avg": [
+    9,
+    15
+   ],
+   "sentence_words_max": 24,
+   "punch_max_words": 6,
+   "punch_share_min": 0.17,
+   "hook_first_sentence_words_max": 12,
+   "you_scene_s": [
+    10,
+    25
+   ],
+   "you_share_max": 0.15,
+   "you_sentence_words_max": 10,
+   "case_card_s": [
+    20,
+    45
+   ],
+   "side_share_max": 0.2,
+   "number_gap_max_s": 75,
+   "gap_max_s": 1.5,
+   "digits_allowed_regex": "^(1[89]|20)\\d\\d$",
+   "forbidden_chars": [
+    "%",
+    "&",
+    "/",
+    "#",
+    "*",
+    "[",
+    "]",
+    "<",
+    ">"
+   ],
+   "banned_hero_scope": [
+    "feeling",
+    "anxious",
+    "anxiety",
+    "overwhelmed",
+    "trauma",
+    "healing",
+    "heal",
+    "cope"
+   ],
+   "suspect_hero_scope": [
+    "feel",
+    "feels",
+    "felt",
+    "heart",
+    "breathe",
+    "breath",
+    "notice",
+    "notices",
+    "inner",
+    "deep down"
+   ],
+   "warn_you_scope": [
+    "mind",
+    "stress",
+    "safe",
+    "worth",
+    "deserve",
+    "journey",
+    "let go"
+   ],
+   "banned_anywhere": [
+    "in this video",
+    "let's dive in",
+    "next up",
+    "today we know",
+    "it's okay",
+    "you're not alone",
+    "ai-generated"
+   ],
+   "banned_openers_regex": "^(hi|hello|welcome|today|in this video|let's)\\b",
+   "weak_links": [
+    "and then",
+    "meanwhile",
+    "also",
+    "next"
+   ],
+   "hedge_words": [
+    "about",
+    "around",
+    "roughly",
+    "almost",
+    "estimate",
+    "estimates",
+    "some",
+    "at least",
+    "up to",
+    "closer to",
+    "may",
+    "accounts",
+    "recollection",
+    "recollections",
+    "telling",
+    "appears",
+    "joke"
+   ],
+   "signature_lookback": 2,
+   "signature_min_diff": 2,
+   "generic_you_max": 3
+  },
+  "short": {
+   "duration_s": [
+    270,
+    330
+   ],
+   "words": [
+    620,
+    755
+   ],
+   "trials": [
+    1,
+    2
+   ],
+   "you_max": 0,
+   "hero_named_by_s": 35,
+   "goal_by_s": 45,
+   "hero_gap_max_s": 45,
+   "costly_choices_min": 1,
+   "case_cards": [
+    0,
+    1
+   ],
+   "questions_max": 4,
+   "sets_max": 3
+  },
+  "mid": {
+   "duration_s": [
+    490,
+    545
+   ],
+   "words": [
+    1120,
+    1250
+   ],
+   "trials": [
+    3,
+    4
+   ],
+   "you_max": 0,
+   "hero_named_by_s": 45,
+   "goal_by_s": 60,
+   "hero_gap_max_s": 90,
+   "costly_choices_min": 3,
+   "case_cards": [
+    0,
+    2
+   ],
+   "questions_max": 5,
+   "sets_max": 6
+  },
+  "long": {
+   "duration_s": [
+    1740,
+    1980
+   ],
+   "words": [
+    3900,
+    4400
+   ],
+   "trials": [
+    5,
+    6
+   ],
+   "chapters": [
+    5,
+    6
+   ],
+   "chapter_s": [
+    240,
+    320
+   ],
+   "chapter_promise_within_s": 15,
+   "you_max": 0,
+   "hero_named_by_s": 45,
+   "goal_by_s": 75,
+   "hero_gap_max_s": 90,
+   "costly_choices_min": 5,
+   "case_cards": [
+    3,
+    5
+   ],
+   "questions_max": 5,
+   "sets_max": 15
+  },
+  "six": {
+   "duration_s": [
+    330,
+    420
+   ],
+   "words": [
+    755,
+    960
+   ],
+   "trials": [
+    2,
+    3
+   ],
+   "you_max": 0,
+   "hero_named_by_s": 40,
+   "goal_by_s": 50,
+   "hero_gap_max_s": 60,
+   "costly_choices_min": 2,
+   "case_cards": [
+    0,
+    1
+   ],
+   "questions_max": 4,
+   "sets_max": 4
+  }
+ },
+ "animatic": {
+  "_doc": "engine report (engine/report.py) on story.json + out/animatic.mp4; shares, shot length, plates and hero gap come from 'shots' (same numbers as the shot list). Old INSTRUKCE ANIMATIC CHECK.",
+  "photos_max": 8,
+  "black_max_s": 1.5,
+  "flat_std": 6,
+  "static_max_s": 3,
+  "still_diff": 0.35
+ },
+ "mix": {
+  "_doc": "engine report --video on the 720p / final file (INSTRUKCE Sound): integrated LUFS, true peak, LRA, silent gaps of the whole bed.",
+  "lufs": [
+   -15,
+   -13
+  ],
+  "true_peak_max": -1,
+  "lra_max": 6,
+  "gap_max_s": 1.5,
+  "silence_db": -35,
+  "lra_warn": 4
+ },
+ "delivery": {
+  "_doc": "engine report --delivery: the video file and the two record files only. Packaging is the user's (8 Dec 22:12).",
+  "files": [
+   "credits.md",
+   "README.md"
+  ],
+  "max_mb": 370
+ },
+ "pilot": {
+  "_doc": "A3 pilot (engine/pilot.py): the hook + one stretch of the climax, with music and SFX (`animatic --keys --mix`).",
+  "max_s": 45,
+  "needs_mix": true
+ },
+ "voice": {
+  "_doc": "One home for the Kokoro voice (scripts/vo_kokoro.py reads it; brief.md 'Voice:' overrides per episode). by = 'beat': one Kokoro call per beat (blank-line block) so the intonation carries across sentences; 'sentence' = one call per sentence, Kokoro's own silence kept (channel default since 12 Dec, his \"takto to budeme dělat\": by beat ran 194 wpm with 0.17 s between sentences).",
+  "kokoro": "am_michael",
+  "by": "sentence",
+  "beat_gap_s": 0.75
+ },
+ "grammar": {
+  "_doc": "engine/grammar.py via `plan` (GRAMMAR lines, work/grammar.json) and `report` (rows): played-shot size from the kind + the hero's height on screen at the cut, runs (shots.same_frame_run_max), zoom origin, G1-G6 + G10 (static time = animatic.static_max_s). references/camera.md 'Gramatika záběrů - měření'. size_bands, legible_min_pct and neighbour_diff_min may block (his word 12 Dec 14:47 / 15:27): lint-shots checks the cells, engine/gcheck.py B1-B10 checks the built story (12 Dec, task 7).",
+  "size_bands": [
+   25,
+   55,
+   75,
+   110
+  ],
+  "legible_min_pct": 20,
+  "uniform_zoom_share_max": 25,
+  "wide_share_max": {
+   "short": 30,
+   "six": 30,
+   "mid": 35,
+   "long": 40
+  },
+  "coverage": {
+   "acts_min": {
+    "short": 3,
+    "six": 4,
+    "mid": 4,
+    "long": 5
+   },
+   "interactions_min": {
+    "short": 1,
+    "six": 1,
+    "mid": 2,
+    "long": 3
+   },
+   "poses_min": {
+    "short": 12,
+    "six": 14,
+    "mid": 16,
+    "long": 20
+   },
+   "camera_written_min": {
+    "short": 2,
+    "six": 2,
+    "mid": 3,
+    "long": 3
+   },
+   "action_shot_pct_min": {
+    "short": 50,
+    "six": 50,
+    "mid": 50,
+    "long": 50
+   },
+   "mocap_shot_pct_min": {
+    "short": 10,
+    "six": 10,
+    "mid": 10,
+    "long": 10
+   }
+  },
+  "neighbour_diff_min": 2,
+  "size_aims": {
+   "mlong": [
+    20,
+    30
+   ],
+   "medium": [
+    20,
+    35
+   ],
+   "close": [
+    10,
+    15
+   ],
+   "insert_ots_pov": [
+    5,
+    10
+   ]
+  }
+ }
+}

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+work/
+out/
+*.part.mp4
+.env

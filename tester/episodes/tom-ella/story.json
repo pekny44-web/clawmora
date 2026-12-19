@@ -1,0 +1,51 @@
+{
+ "title": "Tom & Ella (tester pilot)",
+ "cast": {
+  "tom": {
+   "rig": "adult",
+   "skin": "light",
+   "char": "muz_ref",
+   "coat": "sako",
+   "hairdo": "kratke",
+   "colors": {
+    "hair": "#614a3a",
+    "cloth": "#5f6141",
+    "legs": "#72543b",
+    "shoes": "#6a4029"
+   }
+  },
+  "ella": {
+   "rig": "adult",
+   "skin": "light",
+   "char": "divka_ref",
+   "hairdo": "mikada",
+   "age": "child",
+   "head_k": 1.6,
+   "char_width": 1.08,
+   "face_id": "ella",
+   "colors": {
+    "hair": "#705742",
+    "cloth": "#797f59",
+    "legs": "#7c5d44",
+    "shoes": "#775038"
+   }
+  },
+  "ella_pj": {
+   "rig": "adult",
+   "skin": "light",
+   "char": "divka_pyzamo",
+   "coat": "pyzamo",
+   "hairdo": "mikada",
+   "age": "child",
+   "head_k": 1.6,
+   "char_width": 1.08,
+   "face_id": "ella",
+   "colors": {
+    "hair": "#705742",
+    "cloth": "#A9CBE6",
+    "legs": "#A9CBE6",
+    "shoes": "#E8A6B4"
+   }
+  }
+ }
+}

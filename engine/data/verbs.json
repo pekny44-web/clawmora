@@ -1,0 +1,569 @@
+{
+ "_doc": "Verbs of the shot list's act column -> movement (12 Dec 2026, Fable grammar task 5, engine/gbuild.py verbs). One table. A verb names a class; the class says which recipes can draw it. clip: a vetted library clip {clip, from, to, loop} or null = the engine cannot draw it yet (ERROR + lacks list) unless the row's act recipe gives clip=. pose: a kit.POSES name, reach_side = reach_r / reach_l toward the side the figure faces, null = a face turn only. Two-word verbs first wins over one word. RM_VERBS_OLD=1 = no verb checks. Vetted 12 Dec on looked-at strips (border53, 320 px/m): crouches, stands up (from kneeling), crawls. Provisional (his 16:53 \"Jj\": decide in the video, pilot of task 9): climbs, digs, falls, drops down; no candidate: slides, presses, backs. tears = a hand action (pose hold).",
+ "classes": {
+  "walk": {
+   "recipes": [
+    "walk_in",
+    "across",
+    "act",
+    "sit"
+   ],
+   "verbs": [
+    "walks",
+    "steps",
+    "follows",
+    "leads",
+    "rides",
+    "crosses",
+    "passes",
+    "goes",
+    "comes",
+    "leaves",
+    "runs",
+    "moves"
+   ]
+  },
+  "sit": {
+   "recipes": [
+    "sit"
+   ],
+   "verbs": [
+    "sits",
+    "sits down",
+    "sit down"
+   ]
+  },
+  "pair": {
+   "recipes": [
+    "deal",
+    "pair"
+   ],
+   "verbs": [
+    "hands",
+    "gives",
+    "shakes",
+    "hugs",
+    "embraces"
+   ]
+  },
+  "clip": {
+   "recipes": [
+    "act"
+   ],
+   "verbs": {
+    "crouches": {
+     "clip": "cmu:22_14",
+     "from": 0.8,
+     "to": 1.8,
+     "speed": 0.7
+    },
+    "stands up": {
+     "clip": "mixamo:Standing_Up",
+     "from": 0.0,
+     "to": 5.2
+    },
+    "climbs": {
+     "world": "stairs",
+     "clip": "cmu:01_02",
+     "from": 4.2,
+     "to": 7.4,
+     "provisional": true
+    },
+    "crawls": {
+     "clip": "cmu:111_03",
+     "from": 3.0,
+     "to": 12.0
+    },
+    "slides": null,
+    "presses": null,
+    "digs": {
+     "clip": "cmu:79_04",
+     "from": 0.0,
+     "to": 7.6,
+     "provisional": true
+    },
+    "backs": null,
+    "backs away": null,
+    "drops down": {
+     "clip": "cmu:77_09",
+     "from": 1.6,
+     "to": 2.6,
+     "provisional": true
+    },
+    "falls": {
+     "clip": "cmu:90_16",
+     "from": 0.0,
+     "to": 6.0,
+     "provisional": true
+    }
+   }
+  },
+  "pose": {
+   "recipes": [
+    "works",
+    "close",
+    "deal",
+    "pair",
+    "act",
+    "walk_in",
+    "across",
+    "sit"
+   ],
+   "verbs": {
+    "looks": null,
+    "nods": null,
+    "points": "point",
+    "grips": "hold",
+    "rubs": "wring",
+    "counts": "hold",
+    "reaches": "reach_side",
+    "holds": "hold",
+    "lifts": "present",
+    "shows": "present",
+    "reads": "hold",
+    "touches": "reach_side",
+    "turns": null,
+    "watches": null,
+    "eyes": null,
+    "waits": null,
+    "stops": null,
+    "hears": null,
+    "pales": null,
+    "tears": "hold",
+    "tells": "tell_side",
+    "explains to": "tell_side",
+    "argues": "argue_side",
+    "pleads": "plead_side",
+    "recoils": "recoil_side",
+    "codes": "table"
+   }
+  },
+  "flinch": {
+   "recipes": [
+    "works",
+    "close",
+    "deal",
+    "pair",
+    "act"
+   ],
+   "verbs": [
+    "flinches",
+    "flinches back"
+   ]
+  }
+ },
+ "mixamo": {
+  "_doc": "14 Dec 2026 (his Mixamo pack, 34 clips; references/mocap-verbs.md): clip verbs from Mixamo, laid over classes.clip.verbs (a verb here wins; RM_MIXVERBS_OLD=1 = this block is ignored). Extra keys: hit = the clip second the action lands on, played so that it falls on the cue word; inplace = an in-place walk cycle travels; loop = run mode. Looked at on strips 14 Dec (muz_a, 3/4 view): punches, strikes, throws, hurls, gets up, rises, repairs, fixes read clearly. provisional = it reads on the strip but he judges it in the video. digs and falls replace the CMU clips (79_04 read as scratching the head, 90_16 flipped the drawing in the air); both stay provisional as he decided 12 Dec. Idle clips (kneels, types, carries) are a state from the cut, not an action on the word.",
+  "verbs": {
+   "reaches out": {"clip": "ual:Interact", "from": 0.2, "to": 1.9, "hit": 0.84, "provisional": true},
+   "grabs": {"clip": "ual:PickUp_Table", "from": 0.0, "to": 0.8, "hit": 0.32, "provisional": true},
+   "hurries": {"clip": "100style:Rushed_FW", "from": 1.4, "to": 2.9, "loop": true, "turn": 0, "depth": 0, "provisional": true},
+   "stomps": {"clip": "100style:Angry_FW", "from": 1.6, "to": 3.0, "loop": true, "turn": 0, "depth": 0, "provisional": true},
+   "punches": {
+    "clip": "mixamo:Punching",
+    "from": 0.0,
+    "to": 1.04,
+    "hit": 0.56
+   },
+   "strikes": {
+    "clip": "mixamo:Punching",
+    "from": 0.0,
+    "to": 1.04,
+    "hit": 0.56
+   },
+   "throws": {
+    "clip": "mixamo:Throw",
+    "from": 0.0,
+    "to": 2.2,
+    "hit": 0.9
+   },
+   "hurls": {
+    "clip": "mixamo:Throw",
+    "from": 0.0,
+    "to": 2.2,
+    "hit": 0.9
+   },
+   "falls": {
+    "clip": "mixamo:Falling_Down",
+    "from": 0.0,
+    "to": 2.28,
+    "hit": 0.9,
+    "provisional": true
+   },
+   "collapses": {
+    "clip": "mixamo:Falling_Down",
+    "from": 0.0,
+    "to": 2.28,
+    "hit": 0.9,
+    "provisional": true
+   },
+   "gets up": {
+    "clip": "mixamo:Standing_Up",
+    "from": 0.0,
+    "to": 5.2
+   },
+   "rises": {
+    "clip": "mixamo:Standing_Up",
+    "from": 0.0,
+    "to": 5.2
+   },
+   "digs": {
+    "clip": "mixamo:Digging",
+    "from": 0.0,
+    "to": 4.84,
+    "hit": 1.4,
+    "provisional": true
+   },
+   "repairs": {
+    "clip": "mixamo:Working_On_Device",
+    "from": 0.0,
+    "to": 6.44
+   },
+   "fixes": {
+    "clip": "mixamo:Working_On_Device",
+    "from": 0.0,
+    "to": 6.44
+   },
+   "presses": {
+    "clip": "mixamo:Button_Pushing",
+    "from": 0.4,
+    "to": 2.9,
+    "hit": 1.5,
+    "provisional": true
+   },
+   "picks up": {
+    "clip": "mixamo:Picking_Up",
+    "from": 0.6,
+    "to": 6.0,
+    "hit": 2.7,
+    "provisional": true
+   },
+   "carries": {
+    "clip": "mixamo:Carrying",
+    "from": 0.0,
+    "to": 10.0,
+    "provisional": true
+   },
+   "pulls": {
+    "clip": "mixamo:Pull_Heavy_Object",
+    "loop": true,
+    "provisional": true
+   },
+   "drags": {
+    "clip": "mixamo:Pull_Heavy_Object",
+    "loop": true,
+    "provisional": true
+   },
+   "dodges": {
+    "clip": "mixamo:Dodging_Right",
+    "from": 0.0,
+    "to": 1.44,
+    "hit": 0.5,
+    "provisional": true
+   },
+   "kneels": {
+    "clip": "mixamo:Kneeling_Idle",
+    "from": 0.0,
+    "to": 4.28,
+    "provisional": true
+   },
+   "types": {
+    "world": "typewriter",
+    "clip": "mixamo:Typing",
+    "from": 0.0,
+    "to": 16.4,
+    "provisional": true
+   },
+   "searches": {
+    "clip": "mixamo:Searching_Files_High",
+    "from": 1.0,
+    "to": 8.6,
+    "provisional": true
+   },
+   "rummages": {
+    "clip": "mixamo:Searching_Files_High",
+    "from": 1.0,
+    "to": 8.6,
+    "provisional": true
+   },
+   "waves": {
+    "clip": "mixamo:Waving",
+    "loop": true,
+    "provisional": true
+   },
+   "explains": {
+    "clip": "mixamo:Talking",
+    "from": 1.0,
+    "to": 9.5,
+    "provisional": true
+   },
+   "talks": {
+    "clip": "mixamo:Talking",
+    "from": 1.0,
+    "to": 9.5,
+    "provisional": true
+   },
+   "sneaks": {
+    "clip": "mixamo:Crouched_Walking",
+    "loop": true,
+    "inplace": true,
+    "provisional": true
+   },
+   "creeps": {
+    "clip": "mixamo:Crouched_Walking",
+    "loop": true,
+    "inplace": true,
+    "provisional": true
+   },
+   "sprints": {
+    "clip": "mixamo:Running",
+    "loop": true,
+    "inplace": true,
+    "provisional": true
+   },
+   "salutes": {
+    "clip": "mixamo:Salute",
+    "from": 0.2,
+    "to": 2.4,
+    "hit": 0.9,
+    "provisional": true
+   },
+   "phones": {
+    "clip": "mixamo:Talking_On_Phone",
+    "from": 3.0,
+    "to": 30.0,
+    "holding": "handset",
+    "provisional": true
+   },
+   "drinks": {
+    "clip": "mixamo:Drinking",
+    "from": 1.0,
+    "to": 7.5,
+    "hit": 3.6,
+    "holding": "cup",
+    "provisional": true
+   },
+   "jumps": {
+    "clip": "mixamo:Jumping",
+    "from": 0.0,
+    "to": 1.9,
+    "hit": 0.85,
+    "provisional": true
+   },
+   "jumps down": {
+    "world": "ledge",
+    "clip": "mixamo:Landing",
+    "from": 0.25,
+    "to": 2.1,
+    "hit": 0.55,
+    "provisional": true
+   },
+   "raises hands": {
+    "clip": "mixamo:Hanging_Idle",
+    "loop": true,
+    "provisional": true
+   },
+   "surrenders": {
+    "clip": "mixamo:Hanging_Idle",
+    "loop": true,
+    "provisional": true
+   },
+   "staggers back": {
+    "clip": "mixamo:Stumble_Backwards",
+    "from": 0.2,
+    "to": 3.36,
+    "hit": 1.45,
+    "provisional": true
+   },
+   "lunges": {
+    "clip": "mixamo:Boxing",
+    "from": 0.0,
+    "to": 2.1,
+    "hit": 0.6,
+    "provisional": true
+   },
+   "heaves": {
+    "clip": "mixamo:Lifting_Object",
+    "from": 0.6,
+    "to": 10.0,
+    "speed": 1.5,
+    "hit": 1.8,
+    "provisional": true
+   },
+   "weeps": {
+    "clip": "mixamo:Crying",
+    "from": 0.5,
+    "to": 6.0,
+    "provisional": true
+   },
+   "cries": {
+    "clip": "mixamo:Crying",
+    "from": 0.5,
+    "to": 6.0,
+    "provisional": true
+   },
+   "limps": {
+    "clip": "mixamo:Injured_Walk",
+    "loop": true,
+    "inplace": true,
+    "provisional": true
+   },
+   "writes": {
+    "world": "desk",
+    "clip": "mixamo:Writing",
+    "loop": true,
+    "provisional": true
+   },
+   "drives": {
+    "refuse": "a car with him inside: a vehicle with \"driver\" (side view, it moves) or the set car_inside (the driver's view); references/vehicles.md",
+    "world": "wheel",
+    "clip": "mixamo:Driving",
+    "loop": true,
+    "provisional": true
+   },
+   "plants": {
+    "clip": "mixamo:Dig_And_Plant_Seeds",
+    "from": 0.4,
+    "to": 5.2,
+    "provisional": true
+   },
+   "claps": {
+    "clip": "mixamo:Clapping",
+    "loop": true,
+    "provisional": true
+   },
+   "bows": {
+    "clip": "mixamo:Quick_Formal_Bow",
+    "from": 0.3,
+    "to": 2.0,
+    "hit": 0.76,
+    "provisional": true
+   },
+   "laughs": {
+    "clip": "mixamo:Laughing",
+    "from": 2.0,
+    "to": 7.0,
+    "provisional": true
+   },
+   "aims": {
+    "clip": "mixamo:Rifle_Aiming_Idle",
+    "loop": true,
+    "holding": "rifle",
+    "provisional": true
+   },
+   "fires": {
+    "muzzle": "0.1",
+    "clip": "mixamo:Firing_Rifle",
+    "from": 0.0,
+    "to": 0.3,
+    "hit": 0.1,
+    "holding": "rifle",
+    "provisional": true
+   },
+   "reloads": {
+    "clip": "mixamo:Reloading",
+    "from": 0.3,
+    "to": 3.1,
+    "holding": "rifle",
+    "provisional": true
+   },
+   "patrols": {
+    "clip": "mixamo:Rifle_Walk",
+    "loop": true,
+    "inplace": true,
+    "holding": "rifle",
+    "provisional": true
+   },
+   "storms": {
+    "muzzle": "every=0.97@0.05",
+    "clip": "mixamo:Shoot_Rifle",
+    "loop": true,
+    "inplace": true,
+    "holding": "rifle",
+    "provisional": true
+   },
+   "fires kneeling": {
+    "muzzle": "every=1.07@0.07",
+    "clip": "mixamo:Fire_Rifle",
+    "loop": true,
+    "holding": "rifle",
+    "provisional": true
+   },
+   "fires crouching": {
+    "muzzle": "every=0.13",
+    "clip": "mixamo:Crouch_Rapid_Fire",
+    "loop": true,
+    "holding": "rifle",
+    "provisional": true
+   },
+   "aims kneeling": {
+    "clip": "mixamo:Idle_Crouching_Aiming",
+    "loop": true,
+    "holding": "rifle",
+    "provisional": true
+   },
+   "threatens": {
+    "clip": "mixamo:Pistol_Idle",
+    "loop": true,
+    "holding": "pistol",
+    "provisional": true
+   },
+   "shoots": {
+    "muzzle": "1.0,1.33,1.63",
+    "clip": "mixamo:Shooting_Pistol",
+    "from": 0.7,
+    "to": 1.8,
+    "turn": false,
+    "holding": "pistol",
+    "provisional": true
+   },
+   "brandishes": {
+    "clip": "mixamo:Pistol_Idle",
+    "loop": true,
+    "holding": "pistol",
+    "provisional": true
+   },
+   "blocks": {
+    "clip": "mixamo:Block",
+    "from": 1.8,
+    "to": 2.84,
+    "hit": 2.28,
+    "provisional": true
+   },
+   "squares up": {
+    "clip": "mixamo:Block",
+    "from": 0.0,
+    "to": 2.88,
+    "loop": true,
+    "provisional": true
+   },
+   "springs up": {
+    "clip": "mixamo:Pushing",
+    "from": 1.0,
+    "to": 2.8,
+    "hit": 2.12,
+    "provisional": true
+   },
+   "switches": {
+    "clip": "mixamo:Pulling_Lever",
+    "from": 0.4,
+    "to": 4.6,
+    "hit": 1.8,
+    "world": "lever",
+    "provisional": true
+   },
+   "unpacks": {
+    "clip": "mixamo:Opening_A_Lid",
+    "from": 0.8,
+    "to": 6.4,
+    "world": "chest",
+    "world_open": [
+     2.6,
+     4.6,
+     85
+    ],
+    "provisional": true
+   }
+  }
+ }
+}

@@ -1,0 +1,3976 @@
+{
+ "duration": 248.509,
+ "method": "asr",
+ "matched": 0.952,
+ "sentences": [
+  {
+   "i": 0,
+   "text": "At three in the morning, the only light in the flat is a laptop.",
+   "start": 0,
+   "end": 3.64,
+   "words": [
+    {
+     "w": "At",
+     "n": "at",
+     "t": 0.0
+    },
+    {
+     "w": "three",
+     "n": "three",
+     "t": 0.26
+    },
+    {
+     "w": "in",
+     "n": "in",
+     "t": 0.56
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 0.72
+    },
+    {
+     "w": "morning,",
+     "n": "morning",
+     "t": 0.8
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 1.36
+    },
+    {
+     "w": "only",
+     "n": "only",
+     "t": 1.52
+    },
+    {
+     "w": "light",
+     "n": "light",
+     "t": 1.76
+    },
+    {
+     "w": "in",
+     "n": "in",
+     "t": 2.16
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 2.32
+    },
+    {
+     "w": "flat",
+     "n": "flat",
+     "t": 2.48
+    },
+    {
+     "w": "is",
+     "n": "is",
+     "t": 2.8
+    },
+    {
+     "w": "a",
+     "n": "a",
+     "t": 2.96
+    },
+    {
+     "w": "laptop.",
+     "n": "laptop",
+     "t": 3.12
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "Tom has been awake for twenty hours.",
+   "start": 4.02,
+   "end": 6.29,
+   "words": [
+    {
+     "w": "Tom",
+     "n": "tom",
+     "t": 4.08
+    },
+    {
+     "w": "has",
+     "n": "has",
+     "t": 4.48
+    },
+    {
+     "w": "been",
+     "n": "been",
+     "t": 4.72
+    },
+    {
+     "w": "awake",
+     "n": "awake",
+     "t": 4.88
+    },
+    {
+     "w": "for",
+     "n": "for",
+     "t": 5.2
+    },
+    {
+     "w": "twenty",
+     "n": "twenty",
+     "t": 5.52
+    },
+    {
+     "w": "hours.",
+     "n": "hours",
+     "t": 5.84
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "On the screen, a bar crawls forward.",
+   "start": 6.74,
+   "end": 9.11,
+   "words": [
+    {
+     "w": "On",
+     "n": "on",
+     "t": 6.8
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 7.04
+    },
+    {
+     "w": "screen,",
+     "n": "screen",
+     "t": 7.2
+    },
+    {
+     "w": "a",
+     "n": "a",
+     "t": 7.68
+    },
+    {
+     "w": "bar",
+     "n": "bar",
+     "t": 7.84
+    },
+    {
+     "w": "crawls",
+     "n": "crawls",
+     "t": 8.16
+    },
+    {
+     "w": "forward.",
+     "n": "forward",
+     "t": 8.96
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "Forty-one percent.",
+   "start": 9.7,
+   "end": 10.94,
+   "words": [
+    {
+     "w": "Forty-one",
+     "n": "fortyone",
+     "t": 9.76
+    },
+    {
+     "w": "percent.",
+     "n": "percent",
+     "t": 10.56
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "Down the hall, his daughter Ella is asleep.",
+   "start": 11.3,
+   "end": 13.92,
+   "words": [
+    {
+     "w": "Down",
+     "n": "down",
+     "t": 11.36
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 11.68
+    },
+    {
+     "w": "hall,",
+     "n": "hall",
+     "t": 11.84
+    },
+    {
+     "w": "his",
+     "n": "his",
+     "t": 12.24
+    },
+    {
+     "w": "daughter",
+     "n": "daughter",
+     "t": 12.48
+    },
+    {
+     "w": "Ella",
+     "n": "ella",
+     "t": 12.8
+    },
+    {
+     "w": "is",
+     "n": "is",
+     "t": 13.28
+    },
+    {
+     "w": "asleep.",
+     "n": "asleep",
+     "t": 13.44
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "She is seven.",
+   "start": 14.26,
+   "end": 15.377,
+   "words": [
+    {
+     "w": "She",
+     "n": "she",
+     "t": 14.32
+    },
+    {
+     "w": "is",
+     "n": "is",
+     "t": 14.773
+    },
+    {
+     "w": "seven.",
+     "n": "seven",
+     "t": 15.227
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "Tom believes something simple.",
+   "start": 15.62,
+   "end": 17.41,
+   "words": [
+    {
+     "w": "Tom",
+     "n": "tom",
+     "t": 15.68
+    },
+    {
+     "w": "believes",
+     "n": "believes",
+     "t": 16.08
+    },
+    {
+     "w": "something",
+     "n": "something",
+     "t": 16.64
+    },
+    {
+     "w": "simple.",
+     "n": "simple",
+     "t": 16.96
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "If he builds the right machine, her life will be easier than his.",
+   "start": 17.78,
+   "end": 22.02,
+   "words": [
+    {
+     "w": "If",
+     "n": "if",
+     "t": 17.84
+    },
+    {
+     "w": "he",
+     "n": "he",
+     "t": 18.08
+    },
+    {
+     "w": "builds",
+     "n": "builds",
+     "t": 18.24
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 18.64
+    },
+    {
+     "w": "right",
+     "n": "right",
+     "t": 18.8
+    },
+    {
+     "w": "machine,",
+     "n": "machine",
+     "t": 19.04
+    },
+    {
+     "w": "her",
+     "n": "her",
+     "t": 19.99
+    },
+    {
+     "w": "life",
+     "n": "life",
+     "t": 20.31
+    },
+    {
+     "w": "will",
+     "n": "will",
+     "t": 20.55
+    },
+    {
+     "w": "be",
+     "n": "be",
+     "t": 20.79
+    },
+    {
+     "w": "easier",
+     "n": "easier",
+     "t": 20.95
+    },
+    {
+     "w": "than",
+     "n": "than",
+     "t": 21.43
+    },
+    {
+     "w": "his.",
+     "n": "his",
+     "t": 21.75
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "No night shifts.",
+   "start": 22.33,
+   "end": 23.57,
+   "words": [
+    {
+     "w": "No",
+     "n": "no",
+     "t": 22.39
+    },
+    {
+     "w": "night",
+     "n": "night",
+     "t": 22.63
+    },
+    {
+     "w": "shifts.",
+     "n": "shifts",
+     "t": 23.03
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "No forms she can't read.",
+   "start": 24.01,
+   "end": 25.72,
+   "words": [
+    {
+     "w": "No",
+     "n": "no",
+     "t": 24.07
+    },
+    {
+     "w": "forms",
+     "n": "forms",
+     "t": 24.31
+    },
+    {
+     "w": "she",
+     "n": "she",
+     "t": 24.79
+    },
+    {
+     "w": "can't",
+     "n": "can't",
+     "t": 25.03
+    },
+    {
+     "w": "read.",
+     "n": "read",
+     "t": 25.51
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "text": "No doors closed because nobody explained the rules.",
+   "start": 26.09,
+   "end": 29.52,
+   "words": [
+    {
+     "w": "No",
+     "n": "no",
+     "t": 26.15
+    },
+    {
+     "w": "doors",
+     "n": "doors",
+     "t": 26.39
+    },
+    {
+     "w": "closed",
+     "n": "closed",
+     "t": 26.95
+    },
+    {
+     "w": "because",
+     "n": "because",
+     "t": 27.51
+    },
+    {
+     "w": "nobody",
+     "n": "nobody",
+     "t": 27.83
+    },
+    {
+     "w": "explained",
+     "n": "explained",
+     "t": 28.31
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 28.87
+    },
+    {
+     "w": "rules.",
+     "n": "rules",
+     "t": 29.03
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "text": "So every night, he builds.",
+   "start": 29.85,
+   "end": 31.43,
+   "words": [
+    {
+     "w": "So",
+     "n": "so",
+     "t": 29.91
+    },
+    {
+     "w": "every",
+     "n": "every",
+     "t": 30.15
+    },
+    {
+     "w": "night,",
+     "n": "night",
+     "t": 30.39
+    },
+    {
+     "w": "he",
+     "n": "he",
+     "t": 30.79
+    },
+    {
+     "w": "builds.",
+     "n": "builds",
+     "t": 30.95
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "text": "His days belong to a warehouse.",
+   "start": 32.17,
+   "end": 34.28,
+   "words": [
+    {
+     "w": "His",
+     "n": "his",
+     "t": 32.23
+    },
+    {
+     "w": "days",
+     "n": "days",
+     "t": 32.55
+    },
+    {
+     "w": "belong",
+     "n": "belong",
+     "t": 32.95
+    },
+    {
+     "w": "to",
+     "n": "to",
+     "t": 33.35
+    },
+    {
+     "w": "a",
+     "n": "a",
+     "t": 33.51
+    },
+    {
+     "w": "warehouse.",
+     "n": "warehouse",
+     "t": 33.59
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "text": "His nights belong to the code.",
+   "start": 34.57,
+   "end": 36.4,
+   "words": [
+    {
+     "w": "His",
+     "n": "his",
+     "t": 34.63
+    },
+    {
+     "w": "nights",
+     "n": "nights",
+     "t": 34.87
+    },
+    {
+     "w": "belong",
+     "n": "belong",
+     "t": 35.35
+    },
+    {
+     "w": "to",
+     "n": "to",
+     "t": 35.67
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 35.75
+    },
+    {
+     "w": "code.",
+     "n": "code",
+     "t": 35.91
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "text": "Ella gets the minutes in between.",
+   "start": 36.89,
+   "end": 38.88,
+   "words": [
+    {
+     "w": "Ella",
+     "n": "ella",
+     "t": 36.95
+    },
+    {
+     "w": "gets",
+     "n": "gets",
+     "t": 37.43
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 37.67
+    },
+    {
+     "w": "minutes",
+     "n": "minutes",
+     "t": 37.75
+    },
+    {
+     "w": "in",
+     "n": "in",
+     "t": 38.23
+    },
+    {
+     "w": "between.",
+     "n": "between",
+     "t": 38.47
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "text": "Breakfast in four minutes.",
+   "start": 39.25,
+   "end": 40.94,
+   "words": [
+    {
+     "w": "Breakfast",
+     "n": "breakfast",
+     "t": 39.31
+    },
+    {
+     "w": "in",
+     "n": "in",
+     "t": 39.95
+    },
+    {
+     "w": "four",
+     "n": "four",
+     "t": 40.19
+    },
+    {
+     "w": "minutes.",
+     "n": "minutes",
+     "t": 40.43
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "text": "A story in two.",
+   "start": 41.25,
+   "end": 42.62,
+   "words": [
+    {
+     "w": "A",
+     "n": "a",
+     "t": 41.31
+    },
+    {
+     "w": "story",
+     "n": "story",
+     "t": 41.55
+    },
+    {
+     "w": "in",
+     "n": "in",
+     "t": 42.03
+    },
+    {
+     "w": "two.",
+     "n": "two",
+     "t": 42.27
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "text": "A goodnight through a half-open door.",
+   "start": 42.93,
+   "end": 45.03,
+   "words": [
+    {
+     "w": "A",
+     "n": "a",
+     "t": 42.99
+    },
+    {
+     "w": "goodnight",
+     "n": "goodnight",
+     "t": 43.39
+    },
+    {
+     "w": "through",
+     "n": "through",
+     "t": 43.79
+    },
+    {
+     "w": "a",
+     "n": "a",
+     "t": 43.95
+    },
+    {
+     "w": "half-open",
+     "n": "halfopen",
+     "t": 44.03
+    },
+    {
+     "w": "door.",
+     "n": "door",
+     "t": 44.75
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "text": "\"Five more minutes,\" she asks.",
+   "start": 45.41,
+   "end": 47.25,
+   "words": [
+    {
+     "w": "\"Five",
+     "n": "five",
+     "t": 45.47
+    },
+    {
+     "w": "more",
+     "n": "more",
+     "t": 45.87
+    },
+    {
+     "w": "minutes,\"",
+     "n": "minutes",
+     "t": 46.11
+    },
+    {
+     "w": "she",
+     "n": "she",
+     "t": 46.67
+    },
+    {
+     "w": "asks.",
+     "n": "asks",
+     "t": 46.91
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "text": "\"Soon,\" he says, \"when it's finished.\"",
+   "start": 47.73,
+   "end": 49.68,
+   "words": [
+    {
+     "w": "\"Soon,\"",
+     "n": "soon",
+     "t": 47.79
+    },
+    {
+     "w": "he",
+     "n": "he",
+     "t": 48.27
+    },
+    {
+     "w": "says,",
+     "n": "says",
+     "t": 48.43
+    },
+    {
+     "w": "\"when",
+     "n": "when",
+     "t": 48.75
+    },
+    {
+     "w": "it's",
+     "n": "it's",
+     "t": 48.91
+    },
+    {
+     "w": "finished.\"",
+     "n": "finished",
+     "t": 49.23
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "text": "He means it.",
+   "start": 50.21,
+   "end": 51.22,
+   "words": [
+    {
+     "w": "He",
+     "n": "he",
+     "t": 50.27
+    },
+    {
+     "w": "means",
+     "n": "means",
+     "t": 50.51
+    },
+    {
+     "w": "it.",
+     "n": "it",
+     "t": 51.07
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "text": "He always means it.",
+   "start": 51.65,
+   "end": 52.98,
+   "words": [
+    {
+     "w": "He",
+     "n": "he",
+     "t": 51.71
+    },
+    {
+     "w": "always",
+     "n": "always",
+     "t": 52.03
+    },
+    {
+     "w": "means",
+     "n": "means",
+     "t": 52.35
+    },
+    {
+     "w": "it.",
+     "n": "it",
+     "t": 52.83
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "text": "On the fridge hangs her drawing: a square robot with a frying pan.",
+   "start": 53.25,
+   "end": 57.81,
+   "words": [
+    {
+     "w": "On",
+     "n": "on",
+     "t": 53.31
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 53.55
+    },
+    {
+     "w": "fridge",
+     "n": "fridge",
+     "t": 53.71
+    },
+    {
+     "w": "hangs",
+     "n": "hangs",
+     "t": 54.11
+    },
+    {
+     "w": "her",
+     "n": "her",
+     "t": 54.43
+    },
+    {
+     "w": "drawing:",
+     "n": "drawing",
+     "t": 54.59
+    },
+    {
+     "w": "a",
+     "n": "a",
+     "t": 55.39
+    },
+    {
+     "w": "square",
+     "n": "square",
+     "t": 55.63
+    },
+    {
+     "w": "robot",
+     "n": "robot",
+     "t": 56.03
+    },
+    {
+     "w": "with",
+     "n": "with",
+     "t": 56.59
+    },
+    {
+     "w": "a",
+     "n": "a",
+     "t": 56.75
+    },
+    {
+     "w": "frying",
+     "n": "frying",
+     "t": 56.91
+    },
+    {
+     "w": "pan.",
+     "n": "pan",
+     "t": 57.47
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "text": "He has never asked what it does.",
+   "start": 58.21,
+   "end": 60.08,
+   "words": [
+    {
+     "w": "He",
+     "n": "he",
+     "t": 58.27
+    },
+    {
+     "w": "has",
+     "n": "has",
+     "t": 58.43
+    },
+    {
+     "w": "never",
+     "n": "never",
+     "t": 58.67
+    },
+    {
+     "w": "asked",
+     "n": "asked",
+     "t": 58.91
+    },
+    {
+     "w": "what",
+     "n": "what",
+     "t": 59.31
+    },
+    {
+     "w": "it",
+     "n": "it",
+     "t": 59.55
+    },
+    {
+     "w": "does.",
+     "n": "does",
+     "t": 59.71
+    }
+   ]
+  },
+  {
+   "i": 24,
+   "text": "But one night, the machine fails.",
+   "start": 60.67,
+   "end": 62.85,
+   "words": [
+    {
+     "w": "But",
+     "n": "but",
+     "t": 60.73
+    },
+    {
+     "w": "one",
+     "n": "one",
+     "t": 61.05
+    },
+    {
+     "w": "night,",
+     "n": "night",
+     "t": 61.37
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 61.69
+    },
+    {
+     "w": "machine",
+     "n": "machine",
+     "t": 61.85
+    },
+    {
+     "w": "fails.",
+     "n": "fails",
+     "t": 62.65
+    }
+   ]
+  },
+  {
+   "i": 25,
+   "text": "Ninety-three percent.",
+   "start": 63.39,
+   "end": 64.59,
+   "words": [
+    {
+     "w": "Ninety-three",
+     "n": "ninetythree",
+     "t": 63.45
+    },
+    {
+     "w": "percent.",
+     "n": "percent",
+     "t": 64.25
+    }
+   ]
+  },
+  {
+   "i": 26,
+   "text": "Then a red line.",
+   "start": 64.99,
+   "end": 66.18,
+   "words": [
+    {
+     "w": "Then",
+     "n": "then",
+     "t": 65.05
+    },
+    {
+     "w": "a",
+     "n": "a",
+     "t": 65.29
+    },
+    {
+     "w": "red",
+     "n": "red",
+     "t": 65.53
+    },
+    {
+     "w": "line.",
+     "n": "line",
+     "t": 65.93
+    }
+   ]
+  },
+  {
+   "i": 27,
+   "text": "Then nothing.",
+   "start": 66.67,
+   "end": 67.58,
+   "words": [
+    {
+     "w": "Then",
+     "n": "then",
+     "t": 66.73
+    },
+    {
+     "w": "nothing.",
+     "n": "nothing",
+     "t": 67.13
+    }
+   ]
+  },
+  {
+   "i": 28,
+   "text": "Six weeks of nights, gone in one second.",
+   "start": 67.95,
+   "end": 70.56,
+   "words": [
+    {
+     "w": "Six",
+     "n": "six",
+     "t": 68.01
+    },
+    {
+     "w": "weeks",
+     "n": "weeks",
+     "t": 68.33
+    },
+    {
+     "w": "of",
+     "n": "of",
+     "t": 68.65
+    },
+    {
+     "w": "nights,",
+     "n": "nights",
+     "t": 68.81
+    },
+    {
+     "w": "gone",
+     "n": "gone",
+     "t": 69.37
+    },
+    {
+     "w": "in",
+     "n": "in",
+     "t": 69.77
+    },
+    {
+     "w": "one",
+     "n": "one",
+     "t": 69.93
+    },
+    {
+     "w": "second.",
+     "n": "second",
+     "t": 70.17
+    }
+   ]
+  },
+  {
+   "i": 29,
+   "text": "Tom sits very still.",
+   "start": 70.91,
+   "end": 72.5,
+   "words": [
+    {
+     "w": "Tom",
+     "n": "tom",
+     "t": 70.97
+    },
+    {
+     "w": "sits",
+     "n": "sits",
+     "t": 71.45
+    },
+    {
+     "w": "very",
+     "n": "very",
+     "t": 72.01
+    },
+    {
+     "w": "still.",
+     "n": "still",
+     "t": 72.33
+    }
+   ]
+  },
+  {
+   "i": 30,
+   "text": "Then he does the thing he swore he wouldn't.",
+   "start": 72.91,
+   "end": 75.13,
+   "words": [
+    {
+     "w": "Then",
+     "n": "then",
+     "t": 72.97
+    },
+    {
+     "w": "he",
+     "n": "he",
+     "t": 73.21
+    },
+    {
+     "w": "does",
+     "n": "does",
+     "t": 73.37
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 73.61
+    },
+    {
+     "w": "thing",
+     "n": "thing",
+     "t": 73.77
+    },
+    {
+     "w": "he",
+     "n": "he",
+     "t": 74.01
+    },
+    {
+     "w": "swore",
+     "n": "swore",
+     "t": 74.17
+    },
+    {
+     "w": "he",
+     "n": "he",
+     "t": 74.65
+    },
+    {
+     "w": "wouldn't.",
+     "n": "wouldn't",
+     "t": 74.81
+    }
+   ]
+  },
+  {
+   "i": 31,
+   "text": "He starts again from zero, and watches every step himself.",
+   "start": 75.47,
+   "end": 79.38,
+   "words": [
+    {
+     "w": "He",
+     "n": "he",
+     "t": 75.53
+    },
+    {
+     "w": "starts",
+     "n": "starts",
+     "t": 75.69
+    },
+    {
+     "w": "again",
+     "n": "again",
+     "t": 76.17
+    },
+    {
+     "w": "from",
+     "n": "from",
+     "t": 76.57
+    },
+    {
+     "w": "zero,",
+     "n": "zero",
+     "t": 76.97
+    },
+    {
+     "w": "and",
+     "n": "and",
+     "t": 77.37
+    },
+    {
+     "w": "watches",
+     "n": "watches",
+     "t": 77.61
+    },
+    {
+     "w": "every",
+     "n": "every",
+     "t": 78.17
+    },
+    {
+     "w": "step",
+     "n": "step",
+     "t": 78.41
+    },
+    {
+     "w": "himself.",
+     "n": "himself",
+     "t": 78.81
+    }
+   ]
+  },
+  {
+   "i": 32,
+   "text": "Because of that, he stops sleeping at all.",
+   "start": 79.71,
+   "end": 81.98,
+   "words": [
+    {
+     "w": "Because",
+     "n": "because",
+     "t": 79.77
+    },
+    {
+     "w": "of",
+     "n": "of",
+     "t": 80.01
+    },
+    {
+     "w": "that,",
+     "n": "that",
+     "t": 80.17
+    },
+    {
+     "w": "he",
+     "n": "he",
+     "t": 80.49
+    },
+    {
+     "w": "stops",
+     "n": "stops",
+     "t": 80.65
+    },
+    {
+     "w": "sleeping",
+     "n": "sleeping",
+     "t": 80.97
+    },
+    {
+     "w": "at",
+     "n": "at",
+     "t": 81.45
+    },
+    {
+     "w": "all.",
+     "n": "all",
+     "t": 81.61
+    }
+   ]
+  },
+  {
+   "i": 33,
+   "text": "Because of that, breakfast becomes a cereal box left on the table.",
+   "start": 82.23,
+   "end": 86.65,
+   "words": [
+    {
+     "w": "Because",
+     "n": "because",
+     "t": 82.29
+    },
+    {
+     "w": "of",
+     "n": "of",
+     "t": 82.77
+    },
+    {
+     "w": "that,",
+     "n": "that",
+     "t": 83.01
+    },
+    {
+     "w": "breakfast",
+     "n": "breakfast",
+     "t": 83.57
+    },
+    {
+     "w": "becomes",
+     "n": "becomes",
+     "t": 84.21
+    },
+    {
+     "w": "a",
+     "n": "a",
+     "t": 84.53
+    },
+    {
+     "w": "cereal",
+     "n": "cereal",
+     "t": 84.69
+    },
+    {
+     "w": "box",
+     "n": "box",
+     "t": 85.25
+    },
+    {
+     "w": "left",
+     "n": "left",
+     "t": 85.73
+    },
+    {
+     "w": "on",
+     "n": "on",
+     "t": 85.97
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 86.13
+    },
+    {
+     "w": "table.",
+     "n": "table",
+     "t": 86.29
+    }
+   ]
+  },
+  {
+   "i": 34,
+   "text": "Because of that, Ella stops asking for five more minutes.",
+   "start": 86.95,
+   "end": 90.45,
+   "words": [
+    {
+     "w": "Because",
+     "n": "because",
+     "t": 87.01
+    },
+    {
+     "w": "of",
+     "n": "of",
+     "t": 87.25
+    },
+    {
+     "w": "that,",
+     "n": "that",
+     "t": 87.49
+    },
+    {
+     "w": "Ella",
+     "n": "ella",
+     "t": 87.89
+    },
+    {
+     "w": "stops",
+     "n": "stops",
+     "t": 88.37
+    },
+    {
+     "w": "asking",
+     "n": "asking",
+     "t": 88.77
+    },
+    {
+     "w": "for",
+     "n": "for",
+     "t": 89.17
+    },
+    {
+     "w": "five",
+     "n": "five",
+     "t": 89.33
+    },
+    {
+     "w": "more",
+     "n": "more",
+     "t": 89.73
+    },
+    {
+     "w": "minutes.",
+     "n": "minutes",
+     "t": 89.97
+    }
+   ]
+  },
+  {
+   "i": 35,
+   "text": "Late one evening, she stands in the doorway in her pyjamas.",
+   "start": 90.79,
+   "end": 94.57,
+   "words": [
+    {
+     "w": "Late",
+     "n": "late",
+     "t": 90.85
+    },
+    {
+     "w": "one",
+     "n": "one",
+     "t": 91.25
+    },
+    {
+     "w": "evening,",
+     "n": "evening",
+     "t": 91.57
+    },
+    {
+     "w": "she",
+     "n": "she",
+     "t": 92.21
+    },
+    {
+     "w": "stands",
+     "n": "stands",
+     "t": 92.45
+    },
+    {
+     "w": "in",
+     "n": "in",
+     "t": 92.77
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 92.93
+    },
+    {
+     "w": "doorway",
+     "n": "doorway",
+     "t": 93.09
+    },
+    {
+     "w": "in",
+     "n": "in",
+     "t": 93.57
+    },
+    {
+     "w": "her",
+     "n": "her",
+     "t": 93.73
+    },
+    {
+     "w": "pyjamas.",
+     "n": "pyjamas",
+     "t": 94.33
+    }
+   ]
+  },
+  {
+   "i": 36,
+   "text": "She doesn't ask for anything.",
+   "start": 94.87,
+   "end": 96.56,
+   "words": [
+    {
+     "w": "She",
+     "n": "she",
+     "t": 94.93
+    },
+    {
+     "w": "doesn't",
+     "n": "doesn't",
+     "t": 95.09
+    },
+    {
+     "w": "ask",
+     "n": "ask",
+     "t": 95.57
+    },
+    {
+     "w": "for",
+     "n": "for",
+     "t": 95.81
+    },
+    {
+     "w": "anything.",
+     "n": "anything",
+     "t": 96.13
+    }
+   ]
+  },
+  {
+   "i": 37,
+   "text": "She just watches the screen, the way he does.",
+   "start": 97.11,
+   "end": 99.83,
+   "words": [
+    {
+     "w": "She",
+     "n": "she",
+     "t": 97.17
+    },
+    {
+     "w": "just",
+     "n": "just",
+     "t": 97.33
+    },
+    {
+     "w": "watches",
+     "n": "watches",
+     "t": 97.57
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 98.05
+    },
+    {
+     "w": "screen,",
+     "n": "screen",
+     "t": 98.29
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 98.93
+    },
+    {
+     "w": "way",
+     "n": "way",
+     "t": 99.09
+    },
+    {
+     "w": "he",
+     "n": "he",
+     "t": 99.33
+    },
+    {
+     "w": "does.",
+     "n": "does",
+     "t": 99.57
+    }
+   ]
+  },
+  {
+   "i": 38,
+   "text": "Then she goes back to bed without a word.",
+   "start": 100.15,
+   "end": 102.62,
+   "words": [
+    {
+     "w": "Then",
+     "n": "then",
+     "t": 100.21
+    },
+    {
+     "w": "she",
+     "n": "she",
+     "t": 100.45
+    },
+    {
+     "w": "goes",
+     "n": "goes",
+     "t": 100.69
+    },
+    {
+     "w": "back",
+     "n": "back",
+     "t": 100.93
+    },
+    {
+     "w": "to",
+     "n": "to",
+     "t": 101.09
+    },
+    {
+     "w": "bed",
+     "n": "bed",
+     "t": 101.33
+    },
+    {
+     "w": "without",
+     "n": "without",
+     "t": 101.73
+    },
+    {
+     "w": "a",
+     "n": "a",
+     "t": 102.05
+    },
+    {
+     "w": "word.",
+     "n": "word",
+     "t": 102.21
+    }
+   ]
+  },
+  {
+   "i": 39,
+   "text": "Tom tells himself that is a good sign.",
+   "start": 102.93,
+   "end": 105.45,
+   "words": [
+    {
+     "w": "Tom",
+     "n": "tom",
+     "t": 102.99
+    },
+    {
+     "w": "tells",
+     "n": "tells",
+     "t": 103.47
+    },
+    {
+     "w": "himself",
+     "n": "himself",
+     "t": 103.79
+    },
+    {
+     "w": "that",
+     "n": "that",
+     "t": 104.19
+    },
+    {
+     "w": "is",
+     "n": "is",
+     "t": 104.43
+    },
+    {
+     "w": "a",
+     "n": "a",
+     "t": 104.67
+    },
+    {
+     "w": "good",
+     "n": "good",
+     "t": 104.83
+    },
+    {
+     "w": "sign.",
+     "n": "sign",
+     "t": 105.07
+    }
+   ]
+  },
+  {
+   "i": 40,
+   "text": "She is learning to wait.",
+   "start": 105.97,
+   "end": 107.43,
+   "words": [
+    {
+     "w": "She",
+     "n": "she",
+     "t": 106.03
+    },
+    {
+     "w": "is",
+     "n": "is",
+     "t": 106.19
+    },
+    {
+     "w": "learning",
+     "n": "learning",
+     "t": 106.43
+    },
+    {
+     "w": "to",
+     "n": "to",
+     "t": 106.83
+    },
+    {
+     "w": "wait.",
+     "n": "wait",
+     "t": 106.99
+    }
+   ]
+  },
+  {
+   "i": 41,
+   "text": "It is not a good sign.",
+   "start": 107.89,
+   "end": 109.41,
+   "words": [
+    {
+     "w": "It",
+     "n": "it",
+     "t": 107.95
+    },
+    {
+     "w": "is",
+     "n": "is",
+     "t": 108.11
+    },
+    {
+     "w": "not",
+     "n": "not",
+     "t": 108.35
+    },
+    {
+     "w": "a",
+     "n": "a",
+     "t": 108.59
+    },
+    {
+     "w": "good",
+     "n": "good",
+     "t": 108.83
+    },
+    {
+     "w": "sign.",
+     "n": "sign",
+     "t": 109.07
+    }
+   ]
+  },
+  {
+   "i": 42,
+   "text": "On Friday evening, she leaves the drawing on his keyboard.",
+   "start": 110.29,
+   "end": 114.06,
+   "words": [
+    {
+     "w": "On",
+     "n": "on",
+     "t": 110.35
+    },
+    {
+     "w": "Friday",
+     "n": "friday",
+     "t": 110.67
+    },
+    {
+     "w": "evening,",
+     "n": "evening",
+     "t": 111.23
+    },
+    {
+     "w": "she",
+     "n": "she",
+     "t": 111.95
+    },
+    {
+     "w": "leaves",
+     "n": "leaves",
+     "t": 112.11
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 112.51
+    },
+    {
+     "w": "drawing",
+     "n": "drawing",
+     "t": 112.67
+    },
+    {
+     "w": "on",
+     "n": "on",
+     "t": 113.15
+    },
+    {
+     "w": "his",
+     "n": "his",
+     "t": 113.31
+    },
+    {
+     "w": "keyboard.",
+     "n": "keyboard",
+     "t": 113.47
+    }
+   ]
+  },
+  {
+   "i": 43,
+   "text": "The robot has a speech bubble now.",
+   "start": 114.29,
+   "end": 116.58,
+   "words": [
+    {
+     "w": "The",
+     "n": "the",
+     "t": 114.35
+    },
+    {
+     "w": "robot",
+     "n": "robot",
+     "t": 114.51
+    },
+    {
+     "w": "has",
+     "n": "has",
+     "t": 115.15
+    },
+    {
+     "w": "a",
+     "n": "a",
+     "t": 115.31
+    },
+    {
+     "w": "speech",
+     "n": "speech",
+     "t": 115.47
+    },
+    {
+     "w": "bubble",
+     "n": "bubble",
+     "t": 115.79
+    },
+    {
+     "w": "now.",
+     "n": "now",
+     "t": 116.35
+    }
+   ]
+  },
+  {
+   "i": 44,
+   "text": "In big crooked letters, it says: \"I make pancakes, Daddy plays.\"",
+   "start": 116.85,
+   "end": 121.07,
+   "words": [
+    {
+     "w": "In",
+     "n": "in",
+     "t": 116.91
+    },
+    {
+     "w": "big",
+     "n": "big",
+     "t": 117.15
+    },
+    {
+     "w": "crooked",
+     "n": "crooked",
+     "t": 117.39
+    },
+    {
+     "w": "letters,",
+     "n": "letters",
+     "t": 117.79
+    },
+    {
+     "w": "it",
+     "n": "it",
+     "t": 118.27
+    },
+    {
+     "w": "says:",
+     "n": "says",
+     "t": 118.43
+    },
+    {
+     "w": "\"I",
+     "n": "i",
+     "t": 118.99
+    },
+    {
+     "w": "make",
+     "n": "make",
+     "t": 119.23
+    },
+    {
+     "w": "pancakes,",
+     "n": "pancakes",
+     "t": 119.47
+    },
+    {
+     "w": "Daddy",
+     "n": "daddy",
+     "t": 120.19
+    },
+    {
+     "w": "plays.\"",
+     "n": "plays",
+     "t": 120.59
+    }
+   ]
+  },
+  {
+   "i": 45,
+   "text": "Tom reads it twice.",
+   "start": 121.33,
+   "end": 122.76,
+   "words": [
+    {
+     "w": "Tom",
+     "n": "tom",
+     "t": 121.39
+    },
+    {
+     "w": "reads",
+     "n": "reads",
+     "t": 121.79
+    },
+    {
+     "w": "it",
+     "n": "it",
+     "t": 122.11
+    },
+    {
+     "w": "twice.",
+     "n": "twice",
+     "t": 122.27
+    }
+   ]
+  },
+  {
+   "i": 46,
+   "text": "She doesn't want a better future.",
+   "start": 123.06,
+   "end": 125.09,
+   "words": [
+    {
+     "w": "She",
+     "n": "she",
+     "t": 123.12
+    },
+    {
+     "w": "doesn't",
+     "n": "doesn't",
+     "t": 123.44
+    },
+    {
+     "w": "want",
+     "n": "want",
+     "t": 123.76
+    },
+    {
+     "w": "a",
+     "n": "a",
+     "t": 124.0
+    },
+    {
+     "w": "better",
+     "n": "better",
+     "t": 124.24
+    },
+    {
+     "w": "future.",
+     "n": "future",
+     "t": 124.56
+    }
+   ]
+  },
+  {
+   "i": 47,
+   "text": "She wants a Saturday.",
+   "start": 125.54,
+   "end": 126.96,
+   "words": [
+    {
+     "w": "She",
+     "n": "she",
+     "t": 125.6
+    },
+    {
+     "w": "wants",
+     "n": "wants",
+     "t": 125.76
+    },
+    {
+     "w": "a",
+     "n": "a",
+     "t": 126.08
+    },
+    {
+     "w": "Saturday.",
+     "n": "saturday",
+     "t": 126.32
+    }
+   ]
+  },
+  {
+   "i": 48,
+   "text": "And here is the part he didn't see.",
+   "start": 127.46,
+   "end": 129.5,
+   "words": [
+    {
+     "w": "And",
+     "n": "and",
+     "t": 127.52
+    },
+    {
+     "w": "here",
+     "n": "here",
+     "t": 127.76
+    },
+    {
+     "w": "is",
+     "n": "is",
+     "t": 128.0
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 128.24
+    },
+    {
+     "w": "part",
+     "n": "part",
+     "t": 128.4
+    },
+    {
+     "w": "he",
+     "n": "he",
+     "t": 128.64
+    },
+    {
+     "w": "didn't",
+     "n": "didn't",
+     "t": 128.8
+    },
+    {
+     "w": "see.",
+     "n": "see",
+     "t": 129.28
+    }
+   ]
+  },
+  {
+   "i": 49,
+   "text": "He was right about the machine.",
+   "start": 129.86,
+   "end": 131.66,
+   "words": [
+    {
+     "w": "He",
+     "n": "he",
+     "t": 129.92
+    },
+    {
+     "w": "was",
+     "n": "was",
+     "t": 130.08
+    },
+    {
+     "w": "right",
+     "n": "right",
+     "t": 130.32
+    },
+    {
+     "w": "about",
+     "n": "about",
+     "t": 130.64
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 130.88
+    },
+    {
+     "w": "machine.",
+     "n": "machine",
+     "t": 131.04
+    }
+   ]
+  },
+  {
+   "i": 50,
+   "text": "He was wrong about the order.",
+   "start": 132.1,
+   "end": 133.76,
+   "words": [
+    {
+     "w": "He",
+     "n": "he",
+     "t": 132.16
+    },
+    {
+     "w": "was",
+     "n": "was",
+     "t": 132.32
+    },
+    {
+     "w": "wrong",
+     "n": "wrong",
+     "t": 132.48
+    },
+    {
+     "w": "about",
+     "n": "about",
+     "t": 132.88
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 133.12
+    },
+    {
+     "w": "order.",
+     "n": "order",
+     "t": 133.28
+    }
+   ]
+  },
+  {
+   "i": 51,
+   "text": "He thought the future had to be finished before he could be here.",
+   "start": 134.1,
+   "end": 137.46,
+   "words": [
+    {
+     "w": "He",
+     "n": "he",
+     "t": 134.16
+    },
+    {
+     "w": "thought",
+     "n": "thought",
+     "t": 134.32
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 134.56
+    },
+    {
+     "w": "future",
+     "n": "future",
+     "t": 134.72
+    },
+    {
+     "w": "had",
+     "n": "had",
+     "t": 135.36
+    },
+    {
+     "w": "to",
+     "n": "to",
+     "t": 135.52
+    },
+    {
+     "w": "be",
+     "n": "be",
+     "t": 135.68
+    },
+    {
+     "w": "finished",
+     "n": "finished",
+     "t": 135.84
+    },
+    {
+     "w": "before",
+     "n": "before",
+     "t": 136.32
+    },
+    {
+     "w": "he",
+     "n": "he",
+     "t": 136.64
+    },
+    {
+     "w": "could",
+     "n": "could",
+     "t": 136.8
+    },
+    {
+     "w": "be",
+     "n": "be",
+     "t": 137.04
+    },
+    {
+     "w": "here.",
+     "n": "here",
+     "t": 137.28
+    }
+   ]
+  },
+  {
+   "i": 52,
+   "text": "So that night, he builds something smaller.",
+   "start": 138.18,
+   "end": 140.49,
+   "words": [
+    {
+     "w": "So",
+     "n": "so",
+     "t": 138.24
+    },
+    {
+     "w": "that",
+     "n": "that",
+     "t": 138.48
+    },
+    {
+     "w": "night,",
+     "n": "night",
+     "t": 138.64
+    },
+    {
+     "w": "he",
+     "n": "he",
+     "t": 139.04
+    },
+    {
+     "w": "builds",
+     "n": "builds",
+     "t": 139.2
+    },
+    {
+     "w": "something",
+     "n": "something",
+     "t": 139.6
+    },
+    {
+     "w": "smaller.",
+     "n": "smaller",
+     "t": 140.0
+    }
+   ]
+  },
+  {
+   "i": 53,
+   "text": "Not a bigger machine.",
+   "start": 140.98,
+   "end": 142.39,
+   "words": [
+    {
+     "w": "Not",
+     "n": "not",
+     "t": 141.04
+    },
+    {
+     "w": "a",
+     "n": "a",
+     "t": 141.28
+    },
+    {
+     "w": "bigger",
+     "n": "bigger",
+     "t": 141.44
+    },
+    {
+     "w": "machine.",
+     "n": "machine",
+     "t": 141.76
+    }
+   ]
+  },
+  {
+   "i": 54,
+   "text": "A watchman for the one he has.",
+   "start": 142.78,
+   "end": 144.56,
+   "words": [
+    {
+     "w": "A",
+     "n": "a",
+     "t": 142.84
+    },
+    {
+     "w": "watchman",
+     "n": "watchman",
+     "t": 143.08
+    },
+    {
+     "w": "for",
+     "n": "for",
+     "t": 143.64
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 143.8
+    },
+    {
+     "w": "one",
+     "n": "one",
+     "t": 143.88
+    },
+    {
+     "w": "he",
+     "n": "he",
+     "t": 144.04
+    },
+    {
+     "w": "has.",
+     "n": "has",
+     "t": 144.28
+    }
+   ]
+  },
+  {
+   "i": 55,
+   "text": "It works step by step, and it saves every finished step.",
+   "start": 144.86,
+   "end": 148.44,
+   "words": [
+    {
+     "w": "It",
+     "n": "it",
+     "t": 144.92
+    },
+    {
+     "w": "works",
+     "n": "works",
+     "t": 145.08
+    },
+    {
+     "w": "step",
+     "n": "step",
+     "t": 145.48
+    },
+    {
+     "w": "by",
+     "n": "by",
+     "t": 145.72
+    },
+    {
+     "w": "step,",
+     "n": "step",
+     "t": 145.96
+    },
+    {
+     "w": "and",
+     "n": "and",
+     "t": 146.52
+    },
+    {
+     "w": "it",
+     "n": "it",
+     "t": 146.68
+    },
+    {
+     "w": "saves",
+     "n": "saves",
+     "t": 146.84
+    },
+    {
+     "w": "every",
+     "n": "every",
+     "t": 147.32
+    },
+    {
+     "w": "finished",
+     "n": "finished",
+     "t": 147.56
+    },
+    {
+     "w": "step.",
+     "n": "step",
+     "t": 148.12
+    }
+   ]
+  },
+  {
+   "i": 56,
+   "text": "If something breaks, it doesn't start over.",
+   "start": 148.78,
+   "end": 151.38,
+   "words": [
+    {
+     "w": "If",
+     "n": "if",
+     "t": 148.84
+    },
+    {
+     "w": "something",
+     "n": "something",
+     "t": 149.08
+    },
+    {
+     "w": "breaks,",
+     "n": "breaks",
+     "t": 149.56
+    },
+    {
+     "w": "it",
+     "n": "it",
+     "t": 150.2
+    },
+    {
+     "w": "doesn't",
+     "n": "doesn't",
+     "t": 150.36
+    },
+    {
+     "w": "start",
+     "n": "start",
+     "t": 150.76
+    },
+    {
+     "w": "over.",
+     "n": "over",
+     "t": 151.08
+    }
+   ]
+  },
+  {
+   "i": 57,
+   "text": "It picks up where it stopped.",
+   "start": 151.82,
+   "end": 153.37,
+   "words": [
+    {
+     "w": "It",
+     "n": "it",
+     "t": 151.88
+    },
+    {
+     "w": "picks",
+     "n": "picks",
+     "t": 152.04
+    },
+    {
+     "w": "up",
+     "n": "up",
+     "t": 152.36
+    },
+    {
+     "w": "where",
+     "n": "where",
+     "t": 152.52
+    },
+    {
+     "w": "it",
+     "n": "it",
+     "t": 152.76
+    },
+    {
+     "w": "stopped.",
+     "n": "stopped",
+     "t": 152.92
+    }
+   ]
+  },
+  {
+   "i": 58,
+   "text": "Every fifteen minutes, it writes him one short line: still fine.",
+   "start": 153.82,
+   "end": 157.94,
+   "words": [
+    {
+     "w": "Every",
+     "n": "every",
+     "t": 153.88
+    },
+    {
+     "w": "fifteen",
+     "n": "fifteen",
+     "t": 154.2
+    },
+    {
+     "w": "minutes,",
+     "n": "minutes",
+     "t": 154.68
+    },
+    {
+     "w": "it",
+     "n": "it",
+     "t": 155.08
+    },
+    {
+     "w": "writes",
+     "n": "writes",
+     "t": 155.24
+    },
+    {
+     "w": "him",
+     "n": "him",
+     "t": 155.64
+    },
+    {
+     "w": "one",
+     "n": "one",
+     "t": 155.8
+    },
+    {
+     "w": "short",
+     "n": "short",
+     "t": 156.04
+    },
+    {
+     "w": "line:",
+     "n": "line",
+     "t": 156.36
+    },
+    {
+     "w": "still",
+     "n": "still",
+     "t": 157.08
+    },
+    {
+     "w": "fine.",
+     "n": "fine",
+     "t": 157.48
+    }
+   ]
+  },
+  {
+   "i": 59,
+   "text": "And it may not touch anything that matters.",
+   "start": 158.46,
+   "end": 160.86,
+   "words": [
+    {
+     "w": "And",
+     "n": "and",
+     "t": 158.52
+    },
+    {
+     "w": "it",
+     "n": "it",
+     "t": 158.68
+    },
+    {
+     "w": "may",
+     "n": "may",
+     "t": 158.84
+    },
+    {
+     "w": "not",
+     "n": "not",
+     "t": 159.0
+    },
+    {
+     "w": "touch",
+     "n": "touch",
+     "t": 159.24
+    },
+    {
+     "w": "anything",
+     "n": "anything",
+     "t": 159.64
+    },
+    {
+     "w": "that",
+     "n": "that",
+     "t": 160.04
+    },
+    {
+     "w": "matters.",
+     "n": "matters",
+     "t": 160.28
+    }
+   ]
+  },
+  {
+   "i": 60,
+   "text": "Only its own small room.",
+   "start": 161.42,
+   "end": 163.1,
+   "words": [
+    {
+     "w": "Only",
+     "n": "only",
+     "t": 161.48
+    },
+    {
+     "w": "its",
+     "n": "its",
+     "t": 161.8
+    },
+    {
+     "w": "own",
+     "n": "own",
+     "t": 162.04
+    },
+    {
+     "w": "small",
+     "n": "small",
+     "t": 162.36
+    },
+    {
+     "w": "room.",
+     "n": "room",
+     "t": 162.68
+    }
+   ]
+  },
+  {
+   "i": 61,
+   "text": "Tom tries to break it on purpose.",
+   "start": 163.5,
+   "end": 165.6,
+   "words": [
+    {
+     "w": "Tom",
+     "n": "tom",
+     "t": 163.56
+    },
+    {
+     "w": "tries",
+     "n": "tries",
+     "t": 163.96
+    },
+    {
+     "w": "to",
+     "n": "to",
+     "t": 164.28
+    },
+    {
+     "w": "break",
+     "n": "break",
+     "t": 164.44
+    },
+    {
+     "w": "it",
+     "n": "it",
+     "t": 164.76
+    },
+    {
+     "w": "on",
+     "n": "on",
+     "t": 164.92
+    },
+    {
+     "w": "purpose.",
+     "n": "purpose",
+     "t": 165.08
+    }
+   ]
+  },
+  {
+   "i": 62,
+   "text": "He pulls the plug in the middle of step four.",
+   "start": 166.06,
+   "end": 168.883,
+   "words": [
+    {
+     "w": "He",
+     "n": "he",
+     "t": 166.12
+    },
+    {
+     "w": "pulls",
+     "n": "pulls",
+     "t": 166.28
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 166.68
+    },
+    {
+     "w": "plug",
+     "n": "plug",
+     "t": 166.84
+    },
+    {
+     "w": "in",
+     "n": "in",
+     "t": 167.4
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 167.56
+    },
+    {
+     "w": "middle",
+     "n": "middle",
+     "t": 167.64
+    },
+    {
+     "w": "of",
+     "n": "of",
+     "t": 167.88
+    },
+    {
+     "w": "step",
+     "n": "step",
+     "t": 168.307
+    },
+    {
+     "w": "four.",
+     "n": "four",
+     "t": 168.733
+    }
+   ]
+  },
+  {
+   "i": 63,
+   "text": "He plugs it back in.",
+   "start": 169.1,
+   "end": 170.5,
+   "words": [
+    {
+     "w": "He",
+     "n": "he",
+     "t": 169.16
+    },
+    {
+     "w": "plugs",
+     "n": "plugs",
+     "t": 169.32
+    },
+    {
+     "w": "it",
+     "n": "it",
+     "t": 169.8
+    },
+    {
+     "w": "back",
+     "n": "back",
+     "t": 169.96
+    },
+    {
+     "w": "in.",
+     "n": "in",
+     "t": 170.2
+    }
+   ]
+  },
+  {
+   "i": 64,
+   "text": "It skips the three finished steps and carries on from four, as if nothing happened.",
+   "start": 170.78,
+   "end": 175.81,
+   "words": [
+    {
+     "w": "It",
+     "n": "it",
+     "t": 170.84
+    },
+    {
+     "w": "skips",
+     "n": "skips",
+     "t": 171.08
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 171.48
+    },
+    {
+     "w": "three",
+     "n": "three",
+     "t": 171.64
+    },
+    {
+     "w": "finished",
+     "n": "finished",
+     "t": 171.96
+    },
+    {
+     "w": "steps",
+     "n": "steps",
+     "t": 172.36
+    },
+    {
+     "w": "and",
+     "n": "and",
+     "t": 172.76
+    },
+    {
+     "w": "carries",
+     "n": "carries",
+     "t": 172.92
+    },
+    {
+     "w": "on",
+     "n": "on",
+     "t": 173.4
+    },
+    {
+     "w": "from",
+     "n": "from",
+     "t": 173.773
+    },
+    {
+     "w": "four,",
+     "n": "four",
+     "t": 174.147
+    },
+    {
+     "w": "as",
+     "n": "as",
+     "t": 174.52
+    },
+    {
+     "w": "if",
+     "n": "if",
+     "t": 174.76
+    },
+    {
+     "w": "nothing",
+     "n": "nothing",
+     "t": 174.92
+    },
+    {
+     "w": "happened.",
+     "n": "happened",
+     "t": 175.32
+    }
+   ]
+  },
+  {
+   "i": 65,
+   "text": "He tests it once more.",
+   "start": 176.06,
+   "end": 177.66,
+   "words": [
+    {
+     "w": "He",
+     "n": "he",
+     "t": 176.12
+    },
+    {
+     "w": "tests",
+     "n": "tests",
+     "t": 176.36
+    },
+    {
+     "w": "it",
+     "n": "it",
+     "t": 176.84
+    },
+    {
+     "w": "once",
+     "n": "once",
+     "t": 177.0
+    },
+    {
+     "w": "more.",
+     "n": "more",
+     "t": 177.48
+    }
+   ]
+  },
+  {
+   "i": 66,
+   "text": "And once more.",
+   "start": 178.06,
+   "end": 179.17,
+   "words": [
+    {
+     "w": "And",
+     "n": "and",
+     "t": 178.12
+    },
+    {
+     "w": "once",
+     "n": "once",
+     "t": 178.36
+    },
+    {
+     "w": "more.",
+     "n": "more",
+     "t": 178.84
+    }
+   ]
+  },
+  {
+   "i": 67,
+   "text": "Then he does something new.",
+   "start": 179.58,
+   "end": 181.15,
+   "words": [
+    {
+     "w": "Then",
+     "n": "then",
+     "t": 179.64
+    },
+    {
+     "w": "he",
+     "n": "he",
+     "t": 179.88
+    },
+    {
+     "w": "does",
+     "n": "does",
+     "t": 180.04
+    },
+    {
+     "w": "something",
+     "n": "something",
+     "t": 180.36
+    },
+    {
+     "w": "new.",
+     "n": "new",
+     "t": 180.84
+    }
+   ]
+  },
+  {
+   "i": 68,
+   "text": "He closes the laptop and goes to bed.",
+   "start": 181.42,
+   "end": 183.92,
+   "words": [
+    {
+     "w": "He",
+     "n": "he",
+     "t": 181.48
+    },
+    {
+     "w": "closes",
+     "n": "closes",
+     "t": 181.64
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 182.12
+    },
+    {
+     "w": "laptop",
+     "n": "laptop",
+     "t": 182.28
+    },
+    {
+     "w": "and",
+     "n": "and",
+     "t": 182.92
+    },
+    {
+     "w": "goes",
+     "n": "goes",
+     "t": 183.16
+    },
+    {
+     "w": "to",
+     "n": "to",
+     "t": 183.4
+    },
+    {
+     "w": "bed.",
+     "n": "bed",
+     "t": 183.56
+    }
+   ]
+  },
+  {
+   "i": 69,
+   "text": "At three in the morning, the flat is dark.",
+   "start": 184.073,
+   "end": 186.79,
+   "words": [
+    {
+     "w": "At",
+     "n": "at",
+     "t": 184.133
+    },
+    {
+     "w": "three",
+     "n": "three",
+     "t": 184.707
+    },
+    {
+     "w": "in",
+     "n": "in",
+     "t": 185.28
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 185.44
+    },
+    {
+     "w": "morning,",
+     "n": "morning",
+     "t": 185.52
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 185.84
+    },
+    {
+     "w": "flat",
+     "n": "flat",
+     "t": 186.0
+    },
+    {
+     "w": "is",
+     "n": "is",
+     "t": 186.32
+    },
+    {
+     "w": "dark.",
+     "n": "dark",
+     "t": 186.56
+    }
+   ]
+  },
+  {
+   "i": 70,
+   "text": "The laptop is closed, but the machine keeps working.",
+   "start": 187.3,
+   "end": 190.73,
+   "words": [
+    {
+     "w": "The",
+     "n": "the",
+     "t": 187.36
+    },
+    {
+     "w": "laptop",
+     "n": "laptop",
+     "t": 187.6
+    },
+    {
+     "w": "is",
+     "n": "is",
+     "t": 188.16
+    },
+    {
+     "w": "closed,",
+     "n": "closed",
+     "t": 188.4
+    },
+    {
+     "w": "but",
+     "n": "but",
+     "t": 189.12
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 189.28
+    },
+    {
+     "w": "machine",
+     "n": "machine",
+     "t": 189.36
+    },
+    {
+     "w": "keeps",
+     "n": "keeps",
+     "t": 189.92
+    },
+    {
+     "w": "working.",
+     "n": "working",
+     "t": 190.507
+    }
+   ]
+  },
+  {
+   "i": 71,
+   "text": "Fifteen minutes, still fine.",
+   "start": 191.033,
+   "end": 192.817,
+   "words": [
+    {
+     "w": "Fifteen",
+     "n": "fifteen",
+     "t": 191.093
+    },
+    {
+     "w": "minutes,",
+     "n": "minutes",
+     "t": 191.68
+    },
+    {
+     "w": "still",
+     "n": "still",
+     "t": 192.08
+    },
+    {
+     "w": "fine.",
+     "n": "fine",
+     "t": 192.667
+    }
+   ]
+  },
+  {
+   "i": 72,
+   "text": "Thirty, still fine.",
+   "start": 193.193,
+   "end": 194.55,
+   "words": [
+    {
+     "w": "Thirty,",
+     "n": "thirty",
+     "t": 193.253
+    },
+    {
+     "w": "still",
+     "n": "still",
+     "t": 193.84
+    },
+    {
+     "w": "fine.",
+     "n": "fine",
+     "t": 194.16
+    }
+   ]
+  },
+  {
+   "i": 73,
+   "text": "At four, one step fails.",
+   "start": 194.633,
+   "end": 196.83,
+   "words": [
+    {
+     "w": "At",
+     "n": "at",
+     "t": 194.693
+    },
+    {
+     "w": "four,",
+     "n": "four",
+     "t": 195.227
+    },
+    {
+     "w": "one",
+     "n": "one",
+     "t": 195.76
+    },
+    {
+     "w": "step",
+     "n": "step",
+     "t": 196.0
+    },
+    {
+     "w": "fails.",
+     "n": "fails",
+     "t": 196.32
+    }
+   ]
+  },
+  {
+   "i": 74,
+   "text": "The watchman tries it again, quietly.",
+   "start": 197.14,
+   "end": 199.49,
+   "words": [
+    {
+     "w": "The",
+     "n": "the",
+     "t": 197.2
+    },
+    {
+     "w": "watchman",
+     "n": "watchman",
+     "t": 197.36
+    },
+    {
+     "w": "tries",
+     "n": "tries",
+     "t": 198.0
+    },
+    {
+     "w": "it",
+     "n": "it",
+     "t": 198.24
+    },
+    {
+     "w": "again,",
+     "n": "again",
+     "t": 198.48
+    },
+    {
+     "w": "quietly.",
+     "n": "quietly",
+     "t": 198.88
+    }
+   ]
+  },
+  {
+   "i": 75,
+   "text": "Done.",
+   "start": 199.94,
+   "end": 200.52,
+   "words": [
+    {
+     "w": "Done.",
+     "n": "done",
+     "t": 200.0
+    }
+   ]
+  },
+  {
+   "i": 76,
+   "text": "Nobody wakes up.",
+   "start": 200.9,
+   "end": 202.16,
+   "words": [
+    {
+     "w": "Nobody",
+     "n": "nobody",
+     "t": 200.96
+    },
+    {
+     "w": "wakes",
+     "n": "wakes",
+     "t": 201.52
+    },
+    {
+     "w": "up.",
+     "n": "up",
+     "t": 202.0
+    }
+   ]
+  },
+  {
+   "i": 77,
+   "text": "At seven, there is a new kind of light in the kitchen.",
+   "start": 202.493,
+   "end": 205.56,
+   "words": [
+    {
+     "w": "At",
+     "n": "at",
+     "t": 202.553
+    },
+    {
+     "w": "seven,",
+     "n": "seven",
+     "t": 203.107
+    },
+    {
+     "w": "there",
+     "n": "there",
+     "t": 203.66
+    },
+    {
+     "w": "is",
+     "n": "is",
+     "t": 203.82
+    },
+    {
+     "w": "a",
+     "n": "a",
+     "t": 203.9
+    },
+    {
+     "w": "new",
+     "n": "new",
+     "t": 204.06
+    },
+    {
+     "w": "kind",
+     "n": "kind",
+     "t": 204.22
+    },
+    {
+     "w": "of",
+     "n": "of",
+     "t": 204.38
+    },
+    {
+     "w": "light",
+     "n": "light",
+     "t": 204.54
+    },
+    {
+     "w": "in",
+     "n": "in",
+     "t": 204.86
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 205.02
+    },
+    {
+     "w": "kitchen.",
+     "n": "kitchen",
+     "t": 205.1
+    }
+   ]
+  },
+  {
+   "i": 78,
+   "text": "The smell of pancakes.",
+   "start": 205.84,
+   "end": 207.36,
+   "words": [
+    {
+     "w": "The",
+     "n": "the",
+     "t": 205.9
+    },
+    {
+     "w": "smell",
+     "n": "smell",
+     "t": 206.06
+    },
+    {
+     "w": "of",
+     "n": "of",
+     "t": 206.46
+    },
+    {
+     "w": "pancakes.",
+     "n": "pancakes",
+     "t": 206.62
+    }
+   ]
+  },
+  {
+   "i": 79,
+   "text": "Burnt ones, mostly.",
+   "start": 207.68,
+   "end": 209.14,
+   "words": [
+    {
+     "w": "Burnt",
+     "n": "burnt",
+     "t": 207.74
+    },
+    {
+     "w": "ones,",
+     "n": "ones",
+     "t": 208.22
+    },
+    {
+     "w": "mostly.",
+     "n": "mostly",
+     "t": 208.62
+    }
+   ]
+  },
+  {
+   "i": 80,
+   "text": "Ella stands on a chair and flips one onto the floor.",
+   "start": 209.28,
+   "end": 212.75,
+   "words": [
+    {
+     "w": "Ella",
+     "n": "ella",
+     "t": 209.34
+    },
+    {
+     "w": "stands",
+     "n": "stands",
+     "t": 210.06
+    },
+    {
+     "w": "on",
+     "n": "on",
+     "t": 210.3
+    },
+    {
+     "w": "a",
+     "n": "a",
+     "t": 210.46
+    },
+    {
+     "w": "chair",
+     "n": "chair",
+     "t": 210.62
+    },
+    {
+     "w": "and",
+     "n": "and",
+     "t": 211.02
+    },
+    {
+     "w": "flips",
+     "n": "flips",
+     "t": 211.26
+    },
+    {
+     "w": "one",
+     "n": "one",
+     "t": 211.66
+    },
+    {
+     "w": "onto",
+     "n": "onto",
+     "t": 211.9
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 212.22
+    },
+    {
+     "w": "floor.",
+     "n": "floor",
+     "t": 212.38
+    }
+   ]
+  },
+  {
+   "i": 81,
+   "text": "They both laugh.",
+   "start": 213.12,
+   "end": 214.33,
+   "words": [
+    {
+     "w": "They",
+     "n": "they",
+     "t": 213.18
+    },
+    {
+     "w": "both",
+     "n": "both",
+     "t": 213.42
+    },
+    {
+     "w": "laugh.",
+     "n": "laugh",
+     "t": 213.82
+    }
+   ]
+  },
+  {
+   "i": 82,
+   "text": "It is the first Saturday in six weeks.",
+   "start": 214.64,
+   "end": 217.02,
+   "words": [
+    {
+     "w": "It",
+     "n": "it",
+     "t": 214.7
+    },
+    {
+     "w": "is",
+     "n": "is",
+     "t": 214.86
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 215.1
+    },
+    {
+     "w": "first",
+     "n": "first",
+     "t": 215.26
+    },
+    {
+     "w": "Saturday",
+     "n": "saturday",
+     "t": 215.58
+    },
+    {
+     "w": "in",
+     "n": "in",
+     "t": 216.06
+    },
+    {
+     "w": "six",
+     "n": "six",
+     "t": 216.3
+    },
+    {
+     "w": "weeks.",
+     "n": "weeks",
+     "t": 216.62
+    }
+   ]
+  },
+  {
+   "i": 83,
+   "text": "On the table, his phone shows one line: finished, six of six.",
+   "start": 217.36,
+   "end": 221.4,
+   "words": [
+    {
+     "w": "On",
+     "n": "on",
+     "t": 217.42
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 217.66
+    },
+    {
+     "w": "table,",
+     "n": "table",
+     "t": 217.82
+    },
+    {
+     "w": "his",
+     "n": "his",
+     "t": 218.22
+    },
+    {
+     "w": "phone",
+     "n": "phone",
+     "t": 218.46
+    },
+    {
+     "w": "shows",
+     "n": "shows",
+     "t": 218.78
+    },
+    {
+     "w": "one",
+     "n": "one",
+     "t": 219.1
+    },
+    {
+     "w": "line:",
+     "n": "line",
+     "t": 219.34
+    },
+    {
+     "w": "finished,",
+     "n": "finished",
+     "t": 219.98
+    },
+    {
+     "w": "six",
+     "n": "six",
+     "t": 220.54
+    },
+    {
+     "w": "of",
+     "n": "of",
+     "t": 220.78
+    },
+    {
+     "w": "six.",
+     "n": "six",
+     "t": 221.02
+    }
+   ]
+  },
+  {
+   "i": 84,
+   "text": "Tom doesn't look at it.",
+   "start": 221.68,
+   "end": 223.09,
+   "words": [
+    {
+     "w": "Tom",
+     "n": "tom",
+     "t": 221.74
+    },
+    {
+     "w": "doesn't",
+     "n": "doesn't",
+     "t": 222.14
+    },
+    {
+     "w": "look",
+     "n": "look",
+     "t": 222.54
+    },
+    {
+     "w": "at",
+     "n": "at",
+     "t": 222.7
+    },
+    {
+     "w": "it.",
+     "n": "it",
+     "t": 222.94
+    }
+   ]
+  },
+  {
+   "i": 85,
+   "text": "He is busy with the pan.",
+   "start": 223.5,
+   "end": 225.19,
+   "words": [
+    {
+     "w": "He",
+     "n": "he",
+     "t": 223.56
+    },
+    {
+     "w": "is",
+     "n": "is",
+     "t": 223.88
+    },
+    {
+     "w": "busy",
+     "n": "busy",
+     "t": 224.04
+    },
+    {
+     "w": "with",
+     "n": "with",
+     "t": 224.44
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 224.68
+    },
+    {
+     "w": "pan.",
+     "n": "pan",
+     "t": 224.92
+    }
+   ]
+  },
+  {
+   "i": 86,
+   "text": "And ever since then, the machines work at night.",
+   "start": 225.9,
+   "end": 228.66,
+   "words": [
+    {
+     "w": "And",
+     "n": "and",
+     "t": 225.96
+    },
+    {
+     "w": "ever",
+     "n": "ever",
+     "t": 226.2
+    },
+    {
+     "w": "since",
+     "n": "since",
+     "t": 226.52
+    },
+    {
+     "w": "then,",
+     "n": "then",
+     "t": 226.84
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 227.24
+    },
+    {
+     "w": "machines",
+     "n": "machines",
+     "t": 227.4
+    },
+    {
+     "w": "work",
+     "n": "work",
+     "t": 228.04
+    },
+    {
+     "w": "at",
+     "n": "at",
+     "t": 228.28
+    },
+    {
+     "w": "night.",
+     "n": "night",
+     "t": 228.44
+    }
+   ]
+  },
+  {
+   "i": 87,
+   "text": "Tom still believes they will make her life better.",
+   "start": 229.1,
+   "end": 231.92,
+   "words": [
+    {
+     "w": "Tom",
+     "n": "tom",
+     "t": 229.16
+    },
+    {
+     "w": "still",
+     "n": "still",
+     "t": 229.64
+    },
+    {
+     "w": "believes",
+     "n": "believes",
+     "t": 229.88
+    },
+    {
+     "w": "they",
+     "n": "they",
+     "t": 230.44
+    },
+    {
+     "w": "will",
+     "n": "will",
+     "t": 230.68
+    },
+    {
+     "w": "make",
+     "n": "make",
+     "t": 230.84
+    },
+    {
+     "w": "her",
+     "n": "her",
+     "t": 231.08
+    },
+    {
+     "w": "life",
+     "n": "life",
+     "t": 231.32
+    },
+    {
+     "w": "better.",
+     "n": "better",
+     "t": 231.72
+    }
+   ]
+  },
+  {
+   "i": 88,
+   "text": "He just believes something else first.",
+   "start": 232.3,
+   "end": 234.34,
+   "words": [
+    {
+     "w": "He",
+     "n": "he",
+     "t": 232.36
+    },
+    {
+     "w": "just",
+     "n": "just",
+     "t": 232.52
+    },
+    {
+     "w": "believes",
+     "n": "believes",
+     "t": 232.76
+    },
+    {
+     "w": "something",
+     "n": "something",
+     "t": 233.32
+    },
+    {
+     "w": "else",
+     "n": "else",
+     "t": 233.56
+    },
+    {
+     "w": "first.",
+     "n": "first",
+     "t": 234.04
+    }
+   ]
+  },
+  {
+   "i": 89,
+   "text": "The best thing he can build for her future is a morning, right now, with him in it.",
+   "start": 234.62,
+   "end": 239.55,
+   "words": [
+    {
+     "w": "The",
+     "n": "the",
+     "t": 234.68
+    },
+    {
+     "w": "best",
+     "n": "best",
+     "t": 234.92
+    },
+    {
+     "w": "thing",
+     "n": "thing",
+     "t": 235.24
+    },
+    {
+     "w": "he",
+     "n": "he",
+     "t": 235.48
+    },
+    {
+     "w": "can",
+     "n": "can",
+     "t": 235.64
+    },
+    {
+     "w": "build",
+     "n": "build",
+     "t": 235.8
+    },
+    {
+     "w": "for",
+     "n": "for",
+     "t": 236.04
+    },
+    {
+     "w": "her",
+     "n": "her",
+     "t": 236.2
+    },
+    {
+     "w": "future",
+     "n": "future",
+     "t": 236.44
+    },
+    {
+     "w": "is",
+     "n": "is",
+     "t": 236.84
+    },
+    {
+     "w": "a",
+     "n": "a",
+     "t": 237.0
+    },
+    {
+     "w": "morning,",
+     "n": "morning",
+     "t": 237.16
+    },
+    {
+     "w": "right",
+     "n": "right",
+     "t": 237.88
+    },
+    {
+     "w": "now,",
+     "n": "now",
+     "t": 238.12
+    },
+    {
+     "w": "with",
+     "n": "with",
+     "t": 238.68
+    },
+    {
+     "w": "him",
+     "n": "him",
+     "t": 238.92
+    },
+    {
+     "w": "in",
+     "n": "in",
+     "t": 239.16
+    },
+    {
+     "w": "it.",
+     "n": "it",
+     "t": 239.4
+    }
+   ]
+  },
+  {
+   "i": 90,
+   "text": "On the fridge hangs a new drawing.",
+   "start": 239.82,
+   "end": 241.94,
+   "words": [
+    {
+     "w": "On",
+     "n": "on",
+     "t": 239.88
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 240.12
+    },
+    {
+     "w": "fridge",
+     "n": "fridge",
+     "t": 240.2
+    },
+    {
+     "w": "hangs",
+     "n": "hangs",
+     "t": 240.68
+    },
+    {
+     "w": "a",
+     "n": "a",
+     "t": 241.0
+    },
+    {
+     "w": "new",
+     "n": "new",
+     "t": 241.16
+    },
+    {
+     "w": "drawing.",
+     "n": "drawing",
+     "t": 241.4
+    }
+   ]
+  },
+  {
+   "i": 91,
+   "text": "Two people and one frying pan.",
+   "start": 242.3,
+   "end": 244.38,
+   "words": [
+    {
+     "w": "Two",
+     "n": "two",
+     "t": 242.36
+    },
+    {
+     "w": "people",
+     "n": "people",
+     "t": 242.76
+    },
+    {
+     "w": "and",
+     "n": "and",
+     "t": 243.0
+    },
+    {
+     "w": "one",
+     "n": "one",
+     "t": 243.24
+    },
+    {
+     "w": "frying",
+     "n": "frying",
+     "t": 243.48
+    },
+    {
+     "w": "pan.",
+     "n": "pan",
+     "t": 243.96
+    }
+   ]
+  },
+  {
+   "i": 92,
+   "text": "And in the corner, very small, a robot keeping watch.",
+   "start": 244.86,
+   "end": 248.489,
+   "words": [
+    {
+     "w": "And",
+     "n": "and",
+     "t": 244.92
+    },
+    {
+     "w": "in",
+     "n": "in",
+     "t": 245.16
+    },
+    {
+     "w": "the",
+     "n": "the",
+     "t": 245.32
+    },
+    {
+     "w": "corner,",
+     "n": "corner",
+     "t": 245.4
+    },
+    {
+     "w": "very",
+     "n": "very",
+     "t": 245.96
+    },
+    {
+     "w": "small,",
+     "n": "small",
+     "t": 246.2
+    },
+    {
+     "w": "a",
+     "n": "a",
+     "t": 246.76
+    },
+    {
+     "w": "robot",
+     "n": "robot",
+     "t": 247.0
+    },
+    {
+     "w": "keeping",
+     "n": "keeping",
+     "t": 247.56
+    },
+    {
+     "w": "watch.",
+     "n": "watch",
+     "t": 247.96
+    }
+   ]
+  }
+ ]
+}

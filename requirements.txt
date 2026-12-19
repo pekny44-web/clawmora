@@ -1,0 +1,11 @@
+# Core (lint-shots, build, stills, render)
+skia-python>=144
+numpy>=2.0
+opencv-python-headless>=4.10
+scipy>=1.13
+soundfile>=0.12
+Pillow>=10
+shapely>=2.0
+# Optional: voice (scripts/vo_kokoro.py) and word timing
+# kokoro-onnx
+# sherpa-onnx

@@ -1,0 +1,50 @@
+{
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "anthropic/claude-haiku-5-5"
+      },
+      "sandbox": {
+        "mode": "all",
+        "backend": "openshell",
+        "scope": "session",
+        "workspaceAccess": "rw"
+      }
+    }
+  },
+  "tools": {
+    "sandbox": {
+      "tools": {
+        "deny": [
+          "github_publish",
+          "github_read",
+          "github_search",
+          "sessions_spawn",
+          "subagents"
+        ]
+      }
+    },
+    "elevated": {
+      "enabled": false
+    }
+  },
+  "gateway": {
+    "mode": "local"
+  },
+  "plugins": {
+    "entries": {
+      "openshell": {
+        "enabled": true,
+        "config": {
+          "command": "/opt/oshell/usr/bin/openshell",
+          "from": "reachmora/sandbox-base:1",
+          "mode": "mirror",
+          "policy": "/root/.openclaw/policy.yaml",
+          "autoProviders": false,
+          "providers": [],
+          "timeoutSeconds": 180
+        }
+      }
+    }
+  }
+}

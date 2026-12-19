@@ -1,0 +1,96 @@
+[
+ {
+  "show": "openclaw sandbox explain",
+  "rc": 0,
+  "lines": [
+   [
+    8.37,
+    "  mode: all scope: session"
+   ],
+   [
+    8.37,
+    "  workspaceAccess: rw workspaceRoot: /root/.openclaw/sandboxes"
+   ],
+   [
+    8.37,
+    "  backend: openshell runtimeWorkdir: /sandbox workspaceSource: agent"
+   ],
+   [
+    8.37,
+    "Elevated:"
+   ]
+  ],
+  "at": "2026-12-19 20:54:30"
+ },
+ {
+  "show": "head tester/openclaw/TASK-ACT4.md",
+  "rc": 0,
+  "lines": [
+   [
+    0.0,
+    "# Task for the OpenClaw director agent: Tom & Ella, act 4 (sentences 42-51)"
+   ],
+   [
+    0.0,
+    ""
+   ],
+   [
+    0.0,
+    "Your repo copy is /sandbox/reachmora; cd there in every exec call. You may write ONLY"
+   ],
+   [
+    0.0,
+    "tester/episodes/tom-ella/shotlist.md (append rows after row 23; do not change rows 1-23, the header or Places)"
+   ]
+  ],
+  "at": "2026-12-19 20:54:30"
+ },
+ {
+  "show": "grep goal ~/.openclaw/gateway.log",
+  "rc": 0,
+  "lines": [
+   [
+    0.0,
+    "2026-12-19T20:42:50.629+01:00 [agent/embedded] tool-search: hydrated deferred directory tool update_goal"
+   ]
+  ],
+  "at": "2026-12-19 20:54:30"
+ },
+ {
+  "show": "python3 -m engine lint-shots tester/episodes/tom-ella",
+  "rc": 0,
+  "lines": [
+   [
+    1.52,
+    "SHOT LIST shots=50  minutes=4.14  scene_pct=100  file_pct=0  photo_pct=0  avg_s=5.0  min_s=1.6  max_s=9.0  max_plate=3  no_hero_s=18  no_hero_at=184"
+   ],
+   [
+    1.52,
+    "lint-shots: OK"
+   ]
+  ],
+  "at": "2026-12-19 20:54:31"
+ },
+ {
+  "show": "python3 -m engine build /tmp/te | grep gcheck",
+  "rc": 0,
+  "lines": [
+   [
+    48.63,
+    "gcheck: 0 ERROR(s), 0 WARN(s) -> /tmp/tchk/work/gcheck.json"
+   ]
+  ],
+  "at": "2026-12-19 20:55:20"
+ },
+ {
+  "show": "grep -c '^| [0-9]' shotlist.md   # rows",
+  "rc": 0,
+  "lines": [
+   [
+    0.0,
+    "50"
+   ]
+  ],
+  "at": "2026-12-19 20:55:20"
+ }
+]

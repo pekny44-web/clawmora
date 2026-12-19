@@ -1,0 +1,8 @@
+[
+ {"run": "openclaw sandbox explain 2>&1 | grep -E 'backend|mode:|workspaceRoot|Elevated' | head -4", "show": "openclaw sandbox explain"},
+ {"run": "sed -n '1,4p' tester/openclaw/TASK-ACT4.md | cut -c1-110", "show": "head tester/openclaw/TASK-ACT4.md"},
+ {"run": "grep -hE 'create_goal|update_goal' /tmp/ocgw.log | sed 's/\\x1b\\[[0-9;]*m//g' | cut -c1-120 | tail -2", "show": "grep goal ~/.openclaw/gateway.log"},
+ {"run": "python3 -m engine lint-shots tester/episodes/tom-ella 2>&1 | grep -E 'SHOT LIST|lint-shots'", "show": "python3 -m engine lint-shots tester/episodes/tom-ella"},
+ {"run": "rm -rf /tmp/tchk && cp -r tester/episodes/tom-ella /tmp/tchk && RM_GATE_OLD=1 python3 -m engine build /tmp/tchk 2>&1 | grep '^gcheck'", "show": "python3 -m engine build /tmp/te | grep gcheck"},
+ {"run": "grep -c '^| [0-9]' tester/episodes/tom-ella/shotlist.md", "show": "grep -c '^| [0-9]' shotlist.md   # rows"}
+]

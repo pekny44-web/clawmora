@@ -1,0 +1,198 @@
+{
+ "_note": "18. 12. 2026 petrov83 (his 15:11 'mimiku ... pokud chybí astra', 16:59 'Všechny'): Astra, docs/astra/petrov83-mimika (sheets petrov83/votintsev/ustinov, notes.txt). Expressions of every full-body (charfmt) figure; RM_MIMIKA_OLD=1 = none. Values as she wrote them.",
+ "_alias": {
+  "smile": "calm",
+  "happy": "confident",
+  "tender": "calm",
+  "proud": "confident",
+  "laugh": "confident",
+  "excited": "shocked",
+  "greedy": "confident",
+  "smug": "confident",
+  "sleepy": "tired",
+  "embarrassed": "nervous",
+  "surprised": "shocked",
+  "scared": "shocked",
+  "shout": "angry",
+  "hold": "neutral"
+ },
+ "_units": "Head-local px after face axes. No gain on expressions. brow_lift positive up. brow_tilt positive inner down, outer up by 0.7x. lid_top and lid_bottom are fractions of full aperture closed from each edge, negative opens. eye_size and mouth_w multiply identity. gaze positive right, gaze_y and corner_y positive down. brow_asym adds 0.65x lift on image left and subtracts it on right. mouth_gap is centre opening. Blink closes residual aperture. Lip sync overrides mouth opening while speaking.",
+ "_attachments": "Spectacles translate y by -0.16*brow_lift + 0.9*lid_bottom. Moustache tip follows 0.78*corner_y, root follows -0.2*mouth_gap.",
+ "neutral": {
+  "brow_lift": 0,
+  "brow_tilt": 0,
+  "lid_top": 0,
+  "lid_bottom": 0,
+  "eye_size": 1,
+  "gaze": 0,
+  "mouth": "closed",
+  "mouth_w": 1,
+  "corner_y": 1,
+  "extras": {
+   "brow_asym": 0,
+   "mouth_gap": 0,
+   "gaze_y": 0
+  }
+ },
+ "calm": {
+  "brow_lift": 1,
+  "brow_tilt": 0,
+  "lid_top": 0.24,
+  "lid_bottom": 0.08,
+  "eye_size": 1,
+  "gaze": 0,
+  "mouth": "closed",
+  "mouth_w": 1.04,
+  "corner_y": -1,
+  "extras": {
+   "brow_asym": 0,
+   "mouth_gap": 0,
+   "gaze_y": 0
+  }
+ },
+ "worried": {
+  "brow_lift": 6,
+  "brow_tilt": -11,
+  "lid_top": 0,
+  "lid_bottom": 0.19,
+  "eye_size": 1.08,
+  "gaze": -3,
+  "mouth": "pressed",
+  "mouth_w": 1.15,
+  "corner_y": 7,
+  "extras": {
+   "brow_asym": 0,
+   "mouth_gap": 0,
+   "gaze_y": 1
+  }
+ },
+ "nervous": {
+  "brow_lift": 4,
+  "brow_tilt": -4,
+  "lid_top": 0.04,
+  "lid_bottom": 0.16,
+  "eye_size": 1.07,
+  "gaze": 9,
+  "mouth": "parted",
+  "mouth_w": 0.84,
+  "corner_y": 2,
+  "extras": {
+   "brow_asym": 5,
+   "mouth_gap": 4,
+   "gaze_y": 0
+  }
+ },
+ "shocked": {
+  "brow_lift": 16,
+  "brow_tilt": -1,
+  "lid_top": -0.38,
+  "lid_bottom": -0.22,
+  "eye_size": 1.1,
+  "gaze": 0,
+  "mouth": "o",
+  "mouth_w": 0.72,
+  "corner_y": 0,
+  "extras": {
+   "brow_asym": 0,
+   "mouth_gap": 16,
+   "gaze_y": 0
+  }
+ },
+ "sad": {
+  "brow_lift": 2,
+  "brow_tilt": -8,
+  "lid_top": 0.29,
+  "lid_bottom": 0.01,
+  "eye_size": 1,
+  "gaze": -1,
+  "mouth": "closed",
+  "mouth_w": 0.95,
+  "corner_y": 9,
+  "extras": {
+   "brow_asym": 0,
+   "mouth_gap": 0,
+   "gaze_y": 3
+  }
+ },
+ "angry": {
+  "brow_lift": -2,
+  "brow_tilt": 8,
+  "lid_top": 0.28,
+  "lid_bottom": 0.19,
+  "eye_size": 0.98,
+  "gaze": 0,
+  "mouth": "pressed",
+  "mouth_w": 1.17,
+  "corner_y": 2,
+  "extras": {
+   "brow_asym": 0,
+   "mouth_gap": 0,
+   "gaze_y": 0
+  }
+ },
+ "tired": {
+  "brow_lift": -1,
+  "brow_tilt": -1,
+  "lid_top": 0.61,
+  "lid_bottom": 0.03,
+  "eye_size": 1,
+  "gaze": 1,
+  "mouth": "parted",
+  "mouth_w": 0.96,
+  "corner_y": 3,
+  "extras": {
+   "brow_asym": 1,
+   "mouth_gap": 3,
+   "gaze_y": 2
+  }
+ },
+ "thinking": {
+  "brow_lift": 2,
+  "brow_tilt": 1,
+  "lid_top": 0.15,
+  "lid_bottom": 0.12,
+  "eye_size": 1,
+  "gaze": -7,
+  "mouth": "pressed",
+  "mouth_w": 0.78,
+  "corner_y": 1,
+  "extras": {
+   "brow_asym": 11,
+   "mouth_gap": 0,
+   "gaze_y": -1
+  }
+ },
+ "relieved": {
+  "brow_lift": 4,
+  "brow_tilt": -2,
+  "lid_top": 0.85,
+  "lid_bottom": 0.15,
+  "eye_size": 1,
+  "gaze": 0,
+  "mouth": "closed",
+  "mouth_w": 1.16,
+  "corner_y": -5,
+  "extras": {
+   "brow_asym": 0,
+   "mouth_gap": 0,
+   "gaze_y": 0
+  }
+ },
+ "confident": {
+  "brow_lift": 1,
+  "brow_tilt": 2,
+  "lid_top": 0.15,
+  "lid_bottom": 0.06,
+  "eye_size": 1,
+  "gaze": 0,
+  "mouth": "closed",
+  "mouth_w": 1.12,
+  "corner_y": -2,
+  "extras": {
+   "brow_asym": 4,
+   "mouth_gap": 0,
+   "gaze_y": 0
+  }
+ },
+ "_geometry": "Use neutral controls on the identity anchors. At 35 degrees shift Petrov eyeN and its brow 9 local px left. Horizontal eye half-width 21 * sx * identity eye_size * emotion eye_size. Petrov width factor 0.92 except eyeN at 35 degrees 0.79. Brow midpoint 7 px above mean rig brow Y before lift. Brows use identity thickness. Extras brow_asym adds lift on viewer left. Positive corner_y turns corners down. Mouth enum closed, pressed, parted, o is the resting expression, independent of lip sync."
+}

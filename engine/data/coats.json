@@ -1,0 +1,981 @@
+{
+ "schema": "rm-coat/1",
+ "note": "10. 12. 2026: coat presets for full-body rm-char figures (engine/charfmt.py, references/char-format.md 'Kabaty'). Cast: \"char\": \"muz_a\", \"coat\": \"kufajka\". A char file names its default with \"coat\". palette = tokens laid over the char's palette (O = coat cloth, E = its shadow, N = buttons, U / V = fur light / dark, L = belt, M = metal). Units = the char's local units (trunk local y; hip joint 712, the bare trunk ends at ~908 = mid-thigh). lower: the knee-length lower coat (legs.skirt coat) with len; hem: the trunk is cut at this local y (short coats). buttons: positions along the front edge, 0 = lapel tip, 1 = hem. pockets: welt / patch / flap at +-pocket_phi deg round the body, pocket_t = from-to along the front. collar: stand (quilted jacket) / knit (zip jacket) instead of the lapels, cuffs: ribbed cuffs, R = rib colour, pocket_slant -1 = welt top toward the middle. quilt: body = vertical stitched channels (deg apart), sleeve = rings (units apart). belt: y, h (local). sheen: leather highlights. fur: fur collar. zip: zip front instead of a button edge. waistband: ribbed band at the hem (units high). 8. 12. 2026 (women's clothes): presets join with '+' (\"halenka+zastera+satek\"); a char's coat_tokens take the cloth O / E (zena_a cardigan C / C2); skirt: cloth = the skirt in O / E; hide = part ids not drawn; edge = where the front opening ends (0..1); apron = {top, waist (trunk y), len, phi, phi_w} in Ap / Ap2; headscarf in Sc / Sc2 (Sc3 dots). Presets without 'lower' are accessories (they keep the coat).",
+ "coats": {
+  "overcoat": {
+   "label": "kabat ke kolenum (reference 01)",
+   "palette": {
+    "O": "#737653",
+    "E": "#50533a",
+    "N": "#3a2f28"
+   },
+   "lower": true,
+   "len": 390,
+   "buttons": [
+    0.02,
+    0.17,
+    0.33,
+    0.49
+   ],
+   "button_r": 14,
+   "pockets": "welt",
+   "pocket_phi": 42,
+   "pocket_t": [
+    0.3,
+    0.52
+   ]
+  },
+  "kufajka": {
+   "label": "vatovana kufajka (telogrejka), do boku",
+   "palette": {
+    "O": "#4c5145",
+    "E": "#363a31",
+    "N": "#1d1f1b"
+   },
+   "lower": false,
+   "hem": 815,
+   "buttons": [
+    0.03,
+    0.24,
+    0.45,
+    0.66,
+    0.87
+   ],
+   "button_r": 13,
+   "pockets": "patch",
+   "pocket_phi": 42,
+   "pocket_t": [
+    0.55,
+    0.88
+   ],
+   "quilt": {
+    "body": 15,
+    "sleeve": 58
+   },
+   "collar": "stand"
+  },
+  "kozeny": {
+   "label": "kozeny plast s paskem",
+   "palette": {
+    "O": "#55392a",
+    "E": "#34231a",
+    "N": "#1c1410",
+    "L": "#3f2a1f",
+    "M": "#a39c8a"
+   },
+   "lower": true,
+   "len": 430,
+   "buttons": [
+    0.02,
+    0.13,
+    0.24
+   ],
+   "button_r": 14,
+   "pockets": "flap",
+   "pocket_phi": 42,
+   "pocket_t": [
+    0.36,
+    0.46
+   ],
+   "belt": {
+    "y": 640,
+    "h": 40
+   },
+   "sheen": 0.16
+  },
+  "bunda": {
+   "label": "kratka bunda na zip, do pasu",
+   "palette": {
+    "O": "#5f6670",
+    "E": "#454b54",
+    "N": "#22272c",
+    "M": "#b9ad86",
+    "R": "#3a3e45"
+   },
+   "lower": false,
+   "hem": 760,
+   "zip": true,
+   "waistband": 44,
+   "cuffs": true,
+   "collar": "knit",
+   "pockets": "welt",
+   "pocket_phi": 40,
+   "pocket_t": [
+    0.5,
+    0.74
+   ],
+   "pocket_slant": -1
+  },
+  "zimnik": {
+   "label": "zimnik s kozesinovym limcem",
+   "palette": {
+    "O": "#45403b",
+    "E": "#2f2b28",
+    "N": "#1f1b18",
+    "U": "#86694c",
+    "V": "#5c4630"
+   },
+   "lower": true,
+   "len": 410,
+   "buttons": [
+    0.06,
+    0.24,
+    0.42
+   ],
+   "button_r": 17,
+   "pockets": "flap",
+   "pocket_phi": 40,
+   "pocket_t": [
+    0.4,
+    0.5
+   ],
+   "fur": true
+  },
+  "kabat_d": {
+   "label": "damsky kabat ke kolenum s paskem (zena_a)",
+   "palette": {
+    "O": "#6e4642",
+    "E": "#4e302d",
+    "N": "#2a1c1a",
+    "L": "#5a3834",
+    "M": "#b8ae94"
+   },
+   "lower": true,
+   "len": 455,
+   "buttons": [
+    0.04,
+    0.17,
+    0.3
+   ],
+   "button_r": 13,
+   "pockets": "welt",
+   "pocket_phi": 42,
+   "pocket_t": [
+    0.36,
+    0.48
+   ],
+   "belt": {
+    "y": 600,
+    "h": 34
+   }
+  },
+  "plast": {
+   "label": "bily pracovni plast (prodavacka, lekarka)",
+   "palette": {
+    "O": "#e2dfd6",
+    "E": "#bdb8ab",
+    "N": "#d4cfc2"
+   },
+   "lower": true,
+   "len": 455,
+   "buttons": [
+    0.04,
+    0.2,
+    0.36,
+    0.52
+   ],
+   "button_r": 10,
+   "pockets": "patch",
+   "pocket_phi": 40,
+   "pocket_t": [
+    0.52,
+    0.68
+   ]
+  },
+  "saty": {
+   "label": "saty s paskem a knofliky do pasu",
+   "palette": {
+    "O": "#7d5a6a",
+    "E": "#5e4250",
+    "N": "#e8dcc4",
+    "L": "#5e4250",
+    "M": "#b8ae94"
+   },
+   "lower": false,
+   "hem": 650,
+   "skirt": "cloth",
+   "hide": [
+    "lapel"
+   ],
+   "buttons": [
+    0.06,
+    0.2,
+    0.34
+   ],
+   "button_r": 7,
+   "edge": 0.42,
+   "belt": {
+    "y": 610,
+    "h": 32
+   }
+  },
+  "kostym": {
+   "label": "kostym: sako + sukne z jedne latky",
+   "palette": {
+    "O": "#4f5a6e",
+    "E": "#3a4354",
+    "N": "#1f242c"
+   },
+   "lower": false,
+   "skirt": "cloth",
+   "buttons": [
+    0.08,
+    0.36,
+    0.64
+   ],
+   "button_r": 11,
+   "pockets": "flap",
+   "pocket_phi": 40,
+   "pocket_t": [
+    0.72,
+    0.8
+   ]
+  },
+  "halenka": {
+   "label": "halenka zastrcena do sukne (bez svetru)",
+   "palette": {
+    "O": "#e6dfcf",
+    "E": "#c4bba7",
+    "N": "#f2ede2"
+   },
+   "lower": false,
+   "hem": 650,
+   "hide": [
+    "lapel"
+   ],
+   "buttons": [
+    0.08,
+    0.3,
+    0.52,
+    0.74
+   ],
+   "button_r": 6
+  },
+  "zastera": {
+   "label": "zastera s naprsnikem (doplnek: halenka+zastera)",
+   "palette": {
+    "Ap": "#c9b48c",
+    "Ap2": "#a8946e"
+   },
+   "apron": {
+    "top": 300,
+    "waist": 600,
+    "len": 360,
+    "phi": 30,
+    "phi_w": 50
+   }
+  },
+  "satek": {
+   "label": "satek na hlavu uvazany pod bradou (doplnek: kabat_d+satek)",
+   "palette": {
+    "Sc": "#8a3b36",
+    "Sc2": "#6a2b27",
+    "Sc3": "#d9c7a4"
+   },
+   "hide": [
+    "bun",
+    "ear",
+    "ear2",
+    "earin",
+    "earin2"
+   ],
+   "headscarf": true
+  },
+  "sako": {
+   "label": "sako po boky s klopami (muz_a; reference muz_front 11. 12.)",
+   "palette": {
+    "O": "#5f6141",
+    "E": "#43452e",
+    "N": "#2a2620"
+   },
+   "lower": false,
+   "hem": 880,
+   "buttons": [
+    0.42,
+    0.62
+   ],
+   "button_r": 12,
+   "pockets": "patch",
+   "pocket_phi": 40,
+   "pocket_t": [
+    0.7,
+    0.9
+   ],
+   "shirt": "#b9cbd6"
+  },
+  "kabat_r": {
+   "label": "damsky kabat ke kolenum bez pasku (zena_a; reference zena_front 11. 12.)",
+   "palette": {
+    "O": "#5d6d7c",
+    "E": "#435160",
+    "N": "#2a323b"
+   },
+   "lower": true,
+   "len": 455,
+   "buttons": [
+    0.04,
+    0.17,
+    0.3
+   ],
+   "button_r": 13,
+   "pockets": "patch",
+   "pocket_phi": 40,
+   "pocket_t": [
+    0.4,
+    0.56
+   ]
+  },
+  "uniforma53": {
+   "label": "vojenská blůza 1953 s koženým opaskem a klopovými kapsami (Hranice, jeho poznámka 12. 12. 19:48; tvar zatím ze sako, upřesní reference Muse)",
+   "palette": {
+    "O": "#465034",
+    "E": "#323a24",
+    "N": "#2a2a1e",
+    "L": "#5a3a22",
+    "M": "#b8a060"
+   },
+   "lower": false,
+   "hem": 880,
+   "buttons": [
+    0.42,
+    0.62
+   ],
+   "button_r": 12,
+   "pockets": "flap",
+   "pocket_phi": 40,
+   "pocket_t": [
+    0.7,
+    0.9
+   ],
+   "shirt": "#6a7050",
+   "belt": {
+    "y": 640,
+    "h": 42
+   }
+  },
+  "telnyashka": {
+   "label": "telnyashka, pruhované námořnické tričko (B-59, 14. 12.)",
+   "palette": {
+    "O": "#eeeee6",
+    "E": "#c4c8cc",
+    "N": "#2c4a8a"
+   },
+   "lower": false,
+   "hem": 880,
+   "stripes": {
+    "d": 34,
+    "col": "#2c4a8a"
+   }
+  },
+  "ltcol_field_A": {
+   "label": "ltcol_field_A: Soviet field tunic 1983, version A (plain boards) - Astra, docs/astra/petrov83-cast/uniforms.json; engine keys trousers / boots added 18. 12.",
+   "palette": {
+    "O": "#686e4c",
+    "E": "#424937",
+    "N": "#bfc09a",
+    "L": "#664433",
+    "M": "#bfc09a"
+   },
+   "lower": false,
+   "hem": 880,
+   "buttons": [
+    0.16,
+    0.33,
+    0.5,
+    0.67,
+    0.84
+   ],
+   "button_r": 12,
+   "button_columns": 1,
+   "pockets": "flap",
+   "pocket_phi": 40,
+   "pocket_t": [
+    0.72,
+    0.88
+   ],
+   "shirt": null,
+   "belt": {
+    "y": 640,
+    "h": 42,
+    "width_cm": 5
+   },
+   "collar": {
+    "type": "closed_turn_down",
+    "colour": "#686e4c",
+    "tab": "#686e4c",
+    "embroidery": null
+   },
+   "shoulder_boards": {
+    "colour": "#686e4c",
+    "piping": null,
+    "stripes": 2,
+    "stripe_colour": "#b23537",
+    "width_cm": 6,
+    "length_cm": 15,
+    "stars_cm": [],
+    "star_diameter_cm": 0,
+    "star_colour": "#bfc09a",
+    "star_edge": null
+   },
+   "cap": {
+    "type": "peaked",
+    "band_colour": "#686e4c",
+    "crown_colour": "#686e4c",
+    "piping": "#686e4c",
+    "worn": false
+   },
+   "trouser_stripe": null,
+   "tie": null,
+   "footwear": "black tall boots",
+   "medals": 0,
+   "version": "A",
+   "trousers": "cloth",
+   "boots": {
+    "col": "#141a20",
+    "top": 0.1
+   }
+  },
+  "lt_field_A": {
+   "label": "lt_field_A: Soviet field tunic 1983, version A (plain boards) - Astra, docs/astra/petrov83-cast/uniforms.json; engine keys trousers / boots added 18. 12.",
+   "palette": {
+    "O": "#686e4c",
+    "E": "#424937",
+    "N": "#bfc09a",
+    "L": "#664433",
+    "M": "#bfc09a"
+   },
+   "lower": false,
+   "hem": 880,
+   "buttons": [
+    0.16,
+    0.33,
+    0.5,
+    0.67,
+    0.84
+   ],
+   "button_r": 12,
+   "button_columns": 1,
+   "pockets": "flap",
+   "pocket_phi": 40,
+   "pocket_t": [
+    0.72,
+    0.88
+   ],
+   "shirt": null,
+   "belt": {
+    "y": 640,
+    "h": 42,
+    "width_cm": 5
+   },
+   "collar": {
+    "type": "closed_turn_down",
+    "colour": "#686e4c",
+    "tab": "#686e4c",
+    "embroidery": null
+   },
+   "shoulder_boards": {
+    "colour": "#686e4c",
+    "piping": null,
+    "stripes": 1,
+    "stripe_colour": "#b23537",
+    "width_cm": 6,
+    "length_cm": 15,
+    "stars_cm": [],
+    "star_diameter_cm": 0,
+    "star_colour": "#bfc09a",
+    "star_edge": null
+   },
+   "cap": {
+    "type": "peaked",
+    "band_colour": "#686e4c",
+    "crown_colour": "#686e4c",
+    "piping": "#686e4c",
+    "worn": false
+   },
+   "trouser_stripe": null,
+   "tie": null,
+   "footwear": "black tall boots",
+   "medals": 0,
+   "version": "A",
+   "trousers": "cloth",
+   "boots": {
+    "col": "#141a20",
+    "top": 0.1
+   }
+  },
+  "ltcol_daily_A": {
+   "label": "ltcol_daily_A: Soviet uniform 1983, version A (no stars) - Astra, docs/astra/petrov83-cast/uniforms.json; engine keys trousers / shoes / boots added 18. 12.",
+   "palette": {
+    "O": "#747755",
+    "E": "#50543f",
+    "N": "#e0b766",
+    "L": "#664433",
+    "M": "#e0b766"
+   },
+   "lower": false,
+   "hem": 880,
+   "buttons": [
+    0.36,
+    0.49,
+    0.61,
+    0.77
+   ],
+   "button_r": 12,
+   "button_columns": 1,
+   "pockets": "flap",
+   "pocket_phi": 40,
+   "pocket_t": [
+    0.72,
+    0.88
+   ],
+   "shirt": "#bfc09a",
+   "belt": null,
+   "collar": {
+    "type": "open_turn_down",
+    "colour": "#747755",
+    "tab": "#25272a",
+    "embroidery": null
+   },
+   "shoulder_boards": {
+    "colour": "#747755",
+    "piping": null,
+    "stripes": 2,
+    "stripe_colour": "#b23537",
+    "width_cm": 6,
+    "length_cm": 15,
+    "stars_cm": [],
+    "star_diameter_cm": 0,
+    "star_colour": "#e0b766",
+    "star_edge": null
+   },
+   "cap": {
+    "type": "peaked",
+    "band_colour": "#25272a",
+    "crown_colour": "#747755",
+    "piping": "#b23537",
+    "worn": false
+   },
+   "trouser_stripe": null,
+   "tie": "#50543f",
+   "footwear": "black low shoes",
+   "medals": 0,
+   "version": "A",
+   "trousers": "cloth",
+   "shoes": "#1c2026"
+  },
+  "lt_daily_A": {
+   "label": "lt_daily_A: Soviet uniform 1983, version A (no stars) - Astra, docs/astra/petrov83-cast/uniforms.json; engine keys trousers / shoes / boots added 18. 12.",
+   "palette": {
+    "O": "#747755",
+    "E": "#50543f",
+    "N": "#e0b766",
+    "L": "#664433",
+    "M": "#e0b766"
+   },
+   "lower": false,
+   "hem": 880,
+   "buttons": [
+    0.36,
+    0.49,
+    0.61,
+    0.77
+   ],
+   "button_r": 12,
+   "button_columns": 1,
+   "pockets": "flap",
+   "pocket_phi": 40,
+   "pocket_t": [
+    0.72,
+    0.88
+   ],
+   "shirt": "#bfc09a",
+   "belt": null,
+   "collar": {
+    "type": "open_turn_down",
+    "colour": "#747755",
+    "tab": "#25272a",
+    "embroidery": null
+   },
+   "shoulder_boards": {
+    "colour": "#747755",
+    "piping": null,
+    "stripes": 1,
+    "stripe_colour": "#b23537",
+    "width_cm": 6,
+    "length_cm": 15,
+    "stars_cm": [],
+    "star_diameter_cm": 0,
+    "star_colour": "#e0b766",
+    "star_edge": null
+   },
+   "cap": {
+    "type": "peaked",
+    "band_colour": "#25272a",
+    "crown_colour": "#747755",
+    "piping": "#b23537",
+    "worn": false
+   },
+   "trouser_stripe": null,
+   "tie": "#50543f",
+   "footwear": "black low shoes",
+   "medals": 0,
+   "version": "A",
+   "trousers": "cloth",
+   "shoes": "#1c2026"
+  },
+  "colgen_daily_A": {
+   "label": "colgen_daily_A: Soviet uniform 1983, version A (no stars) - Astra, docs/astra/petrov83-cast/uniforms.json; engine keys trousers / shoes / boots added 18. 12.",
+   "palette": {
+    "O": "#747755",
+    "E": "#50543f",
+    "N": "#e0b766",
+    "L": "#664433",
+    "M": "#e0b766"
+   },
+   "lower": false,
+   "hem": 880,
+   "buttons": [
+    0.44,
+    0.61,
+    0.78
+   ],
+   "button_r": 12,
+   "button_columns": 2,
+   "pockets": "flap",
+   "pocket_phi": 40,
+   "pocket_t": [
+    0.72,
+    0.88
+   ],
+   "shirt": "#bfc09a",
+   "belt": null,
+   "collar": {
+    "type": "open_turn_down",
+    "colour": "#747755",
+    "tab": null,
+    "embroidery": "#e0b766"
+   },
+   "shoulder_boards": {
+    "colour": "#747755",
+    "piping": "#b23537",
+    "stripes": 0,
+    "stripe_colour": null,
+    "width_cm": 6.5,
+    "length_cm": 15,
+    "stars_cm": [],
+    "star_diameter_cm": 0,
+    "star_colour": "#e0b766",
+    "star_edge": null
+   },
+   "cap": {
+    "type": "peaked",
+    "band_colour": "#25272a",
+    "crown_colour": "#747755",
+    "piping": "#b23537",
+    "worn": false
+   },
+   "trouser_stripe": {
+    "colour": "#b23537",
+    "width_cm": 2.5,
+    "count": 2,
+    "centre_piping_cm": 0.25
+   },
+   "tie": "#50543f",
+   "footwear": "brown low shoes",
+   "medals": 0,
+   "version": "A",
+   "trousers": "cloth",
+   "shoes": "#5a3a26"
+  },
+  "armygen_daily_A": {
+   "label": "armygen_daily_A: Soviet uniform 1983, version A (no stars) - Astra, docs/astra/petrov83-cast/uniforms.json; engine keys trousers / shoes / boots added 18. 12.",
+   "palette": {
+    "O": "#747755",
+    "E": "#50543f",
+    "N": "#e0b766",
+    "L": "#664433",
+    "M": "#e0b766"
+   },
+   "lower": false,
+   "hem": 880,
+   "buttons": [
+    0.44,
+    0.61,
+    0.78
+   ],
+   "button_r": 12,
+   "button_columns": 2,
+   "pockets": "flap",
+   "pocket_phi": 40,
+   "pocket_t": [
+    0.72,
+    0.88
+   ],
+   "shirt": "#bfc09a",
+   "belt": null,
+   "collar": {
+    "type": "open_turn_down",
+    "colour": "#747755",
+    "tab": null,
+    "embroidery": "#e0b766"
+   },
+   "shoulder_boards": {
+    "colour": "#747755",
+    "piping": "#b23537",
+    "stripes": 0,
+    "stripe_colour": null,
+    "width_cm": 6.5,
+    "length_cm": 15,
+    "stars_cm": [],
+    "star_diameter_cm": 0,
+    "star_colour": "#e0b766",
+    "star_edge": "#b23537"
+   },
+   "cap": {
+    "type": "peaked",
+    "band_colour": "#b23537",
+    "crown_colour": "#747755",
+    "piping": "#b23537",
+    "worn": false
+   },
+   "trouser_stripe": {
+    "colour": "#b23537",
+    "width_cm": 2.5,
+    "count": 2,
+    "centre_piping_cm": 0.25
+   },
+   "tie": "#50543f",
+   "footwear": "brown low shoes",
+   "medals": 0,
+   "version": "A",
+   "trousers": "cloth",
+   "shoes": "#5a3a26"
+  },
+  "marshal_daily_A": {
+   "label": "marshal_daily_A: Soviet uniform 1983, version A (no stars) - Astra, docs/astra/petrov83-cast/uniforms.json; engine keys trousers / shoes / boots added 18. 12.",
+   "palette": {
+    "O": "#747755",
+    "E": "#50543f",
+    "N": "#e0b766",
+    "L": "#664433",
+    "M": "#e0b766"
+   },
+   "lower": false,
+   "hem": 880,
+   "buttons": [
+    0.44,
+    0.61,
+    0.78
+   ],
+   "button_r": 12,
+   "button_columns": 2,
+   "pockets": "flap",
+   "pocket_phi": 40,
+   "pocket_t": [
+    0.72,
+    0.88
+   ],
+   "shirt": "#bfc09a",
+   "belt": null,
+   "collar": {
+    "type": "open_turn_down",
+    "colour": "#747755",
+    "tab": null,
+    "embroidery": "#e0b766"
+   },
+   "shoulder_boards": {
+    "colour": "#747755",
+    "piping": "#b23537",
+    "stripes": 0,
+    "stripe_colour": null,
+    "width_cm": 6.5,
+    "length_cm": 15,
+    "stars_cm": [],
+    "star_diameter_cm": 0,
+    "star_colour": "#e0b766",
+    "star_edge": "#b23537"
+   },
+   "cap": {
+    "type": "peaked",
+    "band_colour": "#b23537",
+    "crown_colour": "#747755",
+    "piping": "#b23537",
+    "worn": false
+   },
+   "trouser_stripe": {
+    "colour": "#b23537",
+    "width_cm": 2.5,
+    "count": 2,
+    "centre_piping_cm": 0.25
+   },
+   "tie": "#50543f",
+   "footwear": "brown low shoes",
+   "medals": 0,
+   "version": "A",
+   "trousers": "cloth",
+   "shoes": "#5a3a26"
+  },
+  "lt_parade_A": {
+   "label": "lt_parade_A: Soviet uniform 1983, version A (no stars) - Astra, docs/astra/petrov83-cast/uniforms.json; engine keys trousers / shoes / boots added 18. 12.",
+   "palette": {
+    "O": "#305454",
+    "E": "#203b40",
+    "N": "#e0b766",
+    "L": "#e0b766",
+    "M": "#e0b766"
+   },
+   "lower": false,
+   "hem": 880,
+   "buttons": [
+    0.36,
+    0.49,
+    0.61,
+    0.77
+   ],
+   "button_r": 12,
+   "button_columns": 1,
+   "pockets": "flap",
+   "pocket_phi": 40,
+   "pocket_t": [
+    0.72,
+    0.88
+   ],
+   "shirt": "#e8e7df",
+   "belt": {
+    "y": 640,
+    "h": 42,
+    "width_cm": 5
+   },
+   "collar": {
+    "type": "open_turn_down",
+    "colour": "#305454",
+    "tab": "#25272a",
+    "embroidery": null
+   },
+   "shoulder_boards": {
+    "colour": "#e0b766",
+    "piping": "#b23537",
+    "stripes": 1,
+    "stripe_colour": "#b23537",
+    "width_cm": 6,
+    "length_cm": 15,
+    "stars_cm": [],
+    "star_diameter_cm": 0,
+    "star_colour": "#e0b766",
+    "star_edge": null
+   },
+   "cap": {
+    "type": "peaked",
+    "band_colour": "#25272a",
+    "crown_colour": "#305454",
+    "piping": "#b23537",
+    "worn": false
+   },
+   "trouser_stripe": {
+    "colour": "#b23537",
+    "width_cm": 0.25,
+    "count": 1
+   },
+   "tie": "#101a21",
+   "footwear": "black tall boots",
+   "medals": 2,
+   "version": "A",
+   "trousers": "cloth",
+   "boots": {
+    "col": "#141a20",
+    "top": 0.1
+   }
+  },
+  "ltcol_parade_A": {
+   "label": "ltcol_parade_A: Soviet uniform 1983, version A (no stars) - Astra, docs/astra/petrov83-cast/uniforms.json; engine keys trousers / shoes / boots added 18. 12.",
+   "palette": {
+    "O": "#305454",
+    "E": "#203b40",
+    "N": "#e0b766",
+    "L": "#e0b766",
+    "M": "#e0b766"
+   },
+   "lower": false,
+   "hem": 880,
+   "buttons": [
+    0.36,
+    0.49,
+    0.61,
+    0.77
+   ],
+   "button_r": 12,
+   "button_columns": 1,
+   "pockets": "flap",
+   "pocket_phi": 40,
+   "pocket_t": [
+    0.72,
+    0.88
+   ],
+   "shirt": "#e8e7df",
+   "belt": {
+    "y": 640,
+    "h": 42,
+    "width_cm": 5
+   },
+   "collar": {
+    "type": "open_turn_down",
+    "colour": "#305454",
+    "tab": "#25272a",
+    "embroidery": null
+   },
+   "shoulder_boards": {
+    "colour": "#e0b766",
+    "piping": "#b23537",
+    "stripes": 2,
+    "stripe_colour": "#b23537",
+    "width_cm": 6,
+    "length_cm": 15,
+    "stars_cm": [],
+    "star_diameter_cm": 0,
+    "star_colour": "#e0b766",
+    "star_edge": null
+   },
+   "cap": {
+    "type": "peaked",
+    "band_colour": "#25272a",
+    "crown_colour": "#305454",
+    "piping": "#b23537",
+    "worn": false
+   },
+   "trouser_stripe": {
+    "colour": "#b23537",
+    "width_cm": 0.25,
+    "count": 1
+   },
+   "tie": "#101a21",
+   "footwear": "black tall boots",
+   "medals": 2,
+   "version": "A",
+   "trousers": "cloth",
+   "boots": {
+    "col": "#141a20",
+    "top": 0.1
+   }
+  },
+  "pyzamo": {
+   "label": "pyzamo: halenka s knofliky pres boky, bez limce (19. 12. 2026 tester tom-ella)",
+   "palette": {
+    "O": "#A9CBE6",
+    "E": "#86A9C6",
+    "N": "#F4F1E8"
+   },
+   "lower": false,
+   "hem": 760,
+   "hide": [
+    "lapel"
+   ],
+   "buttons": [
+    0.1,
+    0.32,
+    0.54,
+    0.76
+   ],
+   "button_r": 6
+  }
+ }
+}
