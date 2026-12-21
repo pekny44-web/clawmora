@@ -110,8 +110,8 @@ On another machine, change those paths first.
 - **AI assistance:** Claude (Anthropic) set up the environment, wrote the task files and the engine additions, and
   reviewed the stills; the owner approved each step. Step-by-step log (Czech): `tester/episodes/tom-ella/LOG.md`.
 - **Other AI tools:** the character and vehicle reference sheets in `postavy-vozidla/ref_*` were generated with ChatGPT
-  (OpenAI) and used as drawing references. "Astra" and "Muse" in the logs are two more AI assistants run by the author,
-  not people: Astra drew the pilot's sets (`engine/tom_ella/hall.py`, `warehouse.py`, `props.py`, delivered 19 Dec), Muse
+  (OpenAI) and used as drawing references. "Astra" (ChatGPT, OpenAI) and "Muse" (Meta AI, Meta) in the logs are two more AI
+  assistants run by the author, not people: Astra drew the pilot's sets (`engine/tom_ella/hall.py`, `warehouse.py`, `props.py`, delivered 19 Dec), Muse
   supplied the character reference sheets the two figures are built from.
 - **Known limits:** the agent did not view every final contact sheet (image budget of the sandboxed session);
   `AGENT-LOG.md` marks each case ("did NOT look"). The pilot is at stage S2 of the production gates (voice not yet

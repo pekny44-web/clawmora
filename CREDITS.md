@@ -21,4 +21,7 @@ Not included: the Adobe Mixamo clips the engine can also read (`mixamo:` prefix)
 files inside a project team only, so they are not in this repository or its history.
 
 Models used by the agent: Anthropic Claude Opus 5.5 and Claude Sonnet 5.5 through the Anthropic API.
+Other AI tools used by the author outside the agent run: Claude (Anthropic) for the setup, the task files and the engine
+additions; ChatGPT (OpenAI) for the reference sheets and, as the assistant called "Astra" in the logs, the pilot's sets;
+Meta AI (Meta), called "Muse" in the logs, for the character reference sheets.
 Sandbox: NVIDIA OpenShell 0.1.12. Agent runtime: OpenClaw 2026.12.16 with @openclaw/openshell-sandbox.

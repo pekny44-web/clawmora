@@ -8,7 +8,7 @@ filled and checked automatically. It is not ComradeYou: modern objects (laptop, 
 - The shot table is filled exactly like `comradeyou/episodes/petrov83/shotlist.md` (his standard): columns and syntax
   `references/OVLADANI.md`, checks `engine/shotlint.py`, craft `comradeyou/A-OBRAZ.md` §5-6 and the `cy-grammar` skill.
 - Sound only from `comradeyou/zvuky/ZVUKY-KATALOG.md`.
-- Character references: branch `muse/reference-postavy`, `docs/muse/reference/` (shaped onto rigs with
-  `scripts/ref_to_char.py`). Sets: commissioned from Astra, on her own branch.
+- Character references (Muse = the author's Meta AI assistant): branch `muse/reference-postavy`, `docs/muse/reference/` (shaped onto rigs with
+  `scripts/ref_to_char.py`). Sets: commissioned from Astra (the author's ChatGPT assistant), on her own branch.
 - Never write into `comradeyou/`. Push only after his yes.
 - Log of every step: `tester/episodes/<slug>/LOG.md`.
