@@ -1,5 +1,7 @@
 # OpenClaw Challenge: Round 2 (DEV) – pravidla, ověřeno 19. 12. 2026
 
+*The author's working notes on the contest rules, in Czech. The entry itself is described in English in the repository README.*
+
 Zdroje: https://dev.to/challenges/openclaw-2026-12-16 a https://dev.to/page/openclaw-2026-12-16-contest-rules
 (čteno přes WebFetch, uložené kopie 17. a 19. 12.). Při rozporu platí Official Rules.
 
@@ -31,5 +33,3 @@ Zdroje: https://dev.to/challenges/openclaw-2026-12-16 a https://dev.to/page/open
 ## Ceny
 - 3 vítězové tracků: 1 000 USD v kreditech Requesty, DEV++, odznak; Best Overall +2 000 USD Requesty.
 
-## Rozpor k vyřešení (Lukas)
-- Chat 19. 12. 09:28: "skill do soutěže = vyplnění tabulky záběrů". Musin příspěvek (19. 12.) = Clawmora render guard. Jeden příspěvek na účastníka: buď jedno, nebo obojí jako jeden workflow.

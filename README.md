@@ -6,7 +6,10 @@ with every tool call sandboxed by NVIDIA OpenShell.**
 Entry for the [OpenClaw Challenge: Round 2](https://dev.to/challenges/openclaw-2026-12-16) (Workshop Wonders,
 North Pole Security). Demo video: https://youtu.be/gR14PJRhwmo · Post: https://dev.to/lukas_hudek/an-openclaw-director-agent-that-turns-a-narrated-script-into-a-checked-50-shot-table-sandboxed-by-28mb
 
-![All 50 shots of the pilot film, built from the agent's table](tester/openclaw/evidence/2026-12-19_full_film_sheet_2.jpg)
+![Shots 24-47 of the pilot film, built from the agent's table](tester/openclaw/evidence/2026-12-21_film_shots24-47_clean.jpg)
+
+*Stills of rows 24-47 from the current table (rendered 21 Dec 2026 with `engine stills`, no rulers). The sheets the agent
+worked from, with scale rulers and the defects it fixed, are in `tester/openclaw/evidence/`.*
 
 ## What it does
 
@@ -27,7 +30,7 @@ What the engine cannot draw, it reports as a `LACK` with the file, instead of wo
 | `lint-shots` | OK, 0 errors |
 | `gcheck` (shot grammar) | 0 errors, 0 warnings |
 | Average shot | 5.0 s (1.6-9.0 s), at most 3 shots per set view |
-| Engine additions made from the agent's LACK list | 6, each behind an `RM_*_OLD` switch, engine selftest 29/0 |
+| Engine additions made from the agent's LACK list | 6, each behind an `RM_*_OLD` switch; engine selftest 29/0 in the development repository (its scene list and some motion clips are not in this public copy, so it cannot be re-run here) |
 | Metered API cost | $12.73 (Claude Opus 5.5 / Sonnet 5.5); background goal turns not metered |
 
 ## How it works
@@ -83,6 +86,11 @@ The full agent run (Linux, Docker, Node 24, an Anthropic API key):
 3. Copy this repository into the agent workspace (`~/.openclaw/workspace/clawmora`) and run an act:
    `openclaw agent --agent main --model anthropic/claude-opus-5-5 --message-file tester/openclaw/TASK-ACT1.md`.
 
+Only the checks above are reproducible exactly as written. `openshell_up.sh` and `openclaw.json` are the files used in
+the author's cloud workspace: they run as root and expect an HTTPS proxy (`HTTPS_PROXY`, `/root/.ccr/ca-bundle.crt`),
+the API key in `/root/.config/anthropic_key`, and the absolute paths `/opt/oshell/...` and `/root/.openclaw/policy.yaml`.
+On another machine, change those paths first.
+
 ## Repository layout
 
 | Path | What |
@@ -101,7 +109,14 @@ The full agent run (Linux, Docker, Node 24, an Anthropic API key):
   files, the OpenShell policy and setup, the agent's 50-row table and log, and the 6 engine additions.
 - **AI assistance:** Claude (Anthropic) set up the environment, wrote the task files and the engine additions, and
   reviewed the stills; the owner approved each step. Step-by-step log (Czech): `tester/episodes/tom-ella/LOG.md`.
-- **Known limits:** rows 1-2 were written before the progress-bar and lamp keys existed and still show a plain laptop;
+- **Other AI tools:** the character and vehicle reference sheets in `postavy-vozidla/ref_*` were generated with ChatGPT
+  (OpenAI) and used as drawing references. "Astra" and "Muse" in the logs are two more AI assistants run by the author,
+  not people: Astra drew the pilot's sets (`engine/tom_ella/hall.py`, `warehouse.py`, `props.py`, delivered 19 Dec), Muse
+  supplied the character reference sheets the two figures are built from.
+- **Known limits:** the agent did not view every final contact sheet (image budget of the sandboxed session);
+  `AGENT-LOG.md` marks each case ("did NOT look"). The pilot is at stage S2 of the production gates (voice not yet
+  approved), so the entry is the table, its checks and stills, not a full render of the film.
+  Rows 1-2 were written before the progress-bar and lamp keys existed and still show a plain laptop;
   Node 24.19 predates a December Node security release; `openclaw agent exec` (embedded mode) does not use the sandbox,
   only runs through the Gateway do.
 

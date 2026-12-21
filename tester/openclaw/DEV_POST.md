@@ -4,6 +4,8 @@ published: false
 tags: openclawchallenge, ai, animation, security
 ---
 
+<!-- Working draft kept for reference. The published post is linked at the top of the repository README; the placeholders in this draft (REPO_URL, SURVEY_DONE, AGENT_SESSION_EMBED, `published: false`) were filled in or dropped there. -->
+
 *This is a submission for the [OpenClaw Challenge: Round 2](https://dev.to/challenges/openclaw-2026-12-16).*
 
 ## What it does

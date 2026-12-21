@@ -2,7 +2,7 @@
 Every terminal line shown is real output recorded by rec.py (rec_shell.json, rec_claw.json) or copied from files in the repo.
 Usage: python3 scenes.py <scene> <out.mp4>   (scene: title, inputs, claw, rows, checks, sheets, shell, end)
 """
-import json, subprocess, sys, math
+import json, os, subprocess, sys, math
 import cairocffi as cairo
 import cv2, numpy as np
 
@@ -10,7 +10,7 @@ W, H, FPS = 1920, 1080, 30
 BG = (0.07, 0.08, 0.11); FG = (0.88, 0.90, 0.93); DIM = (0.55, 0.58, 0.64)
 GREEN = (0.45, 0.82, 0.52); RED = (0.93, 0.36, 0.33); BLUE = (0.48, 0.74, 1.0); AMBER = (1.0, 0.76, 0.35)
 MONO, SANS = "DejaVu Sans Mono", "DejaVu Sans"
-REPO = "/home/claude/lukynmora"
+REPO = os.environ.get("CLAWMORA_REPO") or os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", ".."))  # the repository root (was a path in the author's workspace)
 
 
 def enc(out, n_frames, draw, audio=None):

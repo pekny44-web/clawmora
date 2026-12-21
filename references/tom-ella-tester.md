@@ -1,6 +1,6 @@
 # Tom & Ella | Neutral tester assets
 
-This replaces the previous commission. Apply only this patch on a clean branch from pekny44-web/lukynmora 81889703887ba93dfef36f71b90735a498619412. Do not stack with the earlier flat_kitchen patch. The local branch uses a selected-file snapshot. The two modified tracked files match upstream byte for byte before patching. The archive includes a git-format patch for git am. No push.
+This replaces the previous commission. Apply only this patch on a clean branch from the private development repository at 81889703887ba93dfef36f71b90735a498619412. Do not stack with the earlier flat_kitchen patch. The local branch uses a selected-file snapshot. The two modified tracked files match upstream byte for byte before patching. The archive includes a git-format patch for git am. No push.
 
 ## Files
 - engine/__init__.py loads engine/curtain_tom_ella.py after existing sets.

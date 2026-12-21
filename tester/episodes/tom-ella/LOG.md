@@ -150,7 +150,7 @@ Cíl pilotu: neutrální 5min klip, na kterém se ověří, jestli skill (režie
 
 **11:33–12:27 – agent OpenClaw, dějství 1 (věty 0-11), přes API**
 - Běh 1 (Opus 5.5, 2,03 USD): řádky 1-6 v shotlist.md, zapisoval jen shotlist.md; ukončil tah před závěrečnou kontrolou a zprávou.
-- Předplatné (claude-cli) zkoušeno 12:04-12:12: přihlášení OK (Max 5x), ale API odmítá požadavky z tohoto prostředí ("x-api-key header is required") → odhlášeno, credentials smazány. Strop zvýšen na 30 USD (jeho "Jo" 12:12).
+- Předplatné (claude-cli) zkoušeno 12:04-12:12: přihlášení OK, ale API odmítá požadavky z tohoto prostředí ("x-api-key header is required") → odhlášeno, credentials smazány. Strop zvýšen na 30 USD (jeho "Jo" 12:12).
 - Opravné kolo (Sonnet 5.5, 1,24 USD): 4 vady z mé kontroly snímků; příčiny dohledány na soubor:řádek (ověřeno: render.py:499 popisek = shot.kind; recipes.py:84 _num jen skaláry), řádky 1,2,4,5,6 upraveny, LACK zapsány v AGENT-LOG.md (ukazatel postupu na obrazovce, vypnutí světel flat_kitchen, sit neumí close, popisek velikosti). Snímky: tester/openclaw/act1_fix1_sheet.jpg (pov a closeup už fungují).
 - Útrata celkem ~3,30 USD ze 30.
 
